@@ -691,4 +691,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Ilustracja na okładce powstała z pomocą AI na podstawie zdjęcia Andrzeja Remusa z 2011 roku. Krajobraz i postać są wyobrażone. Fotografia i ilustracja są dostępne na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Zobacz zdjęcie źródłowe.
+**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Ilustracja na okładce powstała z pomocą AI na podstawie zdjęcia Andrzeja Remusa z 2011 roku. Krajobraz i postać są wyobrażone. Fotografia i ilustracja są dostępne na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Zobacz zdjęcie źródłowe. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
