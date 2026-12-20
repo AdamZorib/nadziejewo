@@ -1,0 +1,694 @@
+# Nadziejewo. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## 1374–1699 · Sołtys z poprawionym nazwiskiem
+
+Władze zakonu wystawiły dokument dla Nadziejewa w Człuchowie, w święto apostołów Szymona i Judy. W przeliczeniu na nasz kalendarz świąt był to 28 października 1374 roku. Kto czyta wydanie Paula Panskego od góry, najpierw musi przebrnąć przez umowę o młyn. Właściwa historia zaczyna się na samym dole strony 116, pod numerem 102. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Dokument numer 102](assets/p134.jpg)
+
+Paul Panske, wydanie z 1921 r., s. 116. Pod nagłówkiem Hansfelde widnieje data i imię wystawcy, komtura człuchowskiego Heinricha von Grobitz. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Co skreślił pisarz
+
+Na następnej stronie stoją obok siebie dawna nazwa wsi, *Hannusfelde*, i imię sołtysa, Petir. Według przypisu wydawcy pisarz dwukrotnie wpisał mu nazwisko *Hofemans*, dwukrotnie je skreślił i własną ręką poprawił na marginesie. Panske wydrukował warianty *Heynemans* i *Heyneman*. Czytelnik widzi wynik tej pracy i objaśnienie pod tekstem. Same skreślenia pozostały w rękopisie. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Dwie poprawki na marginesie](assets/p135.jpg)
+
+Na początku strony nadanie 75 włók. Na dole przypis o nazwisku sołtysa. Tu kończy się dokument, dalej zaczyna się przywilej dla innej wsi. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Wieś miała się urządzić na prawie chełmińskim. Z 75 włók cztery przeznaczono dla plebana, siedem wolnych wiązało się z dziedzicznym sołectwem, pozostawały 64. Zastrzeżono także cztery włóki na wypas w miejscach nienadających się pod orkę. Tekst mówi o wydzieleniu ich z wymienionych gruntów. Nie należy dodawać ich ponownie do 75. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Od włóki obciążonej czynszem należało oddać czternaście skojców oraz dwie kury, z możliwością rozliczenia ptaków w pieniądzu. Termin płatności przypadał na święto Matki Boskiej Gromnicznej. Sołtysowi przyznano część wpływów z karczem i sądu. Jednym ze świadków był Clawko z sąsiednich Wyczechów. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Skąd wzięło się 70 włók?
+
+Gmina wspomina starszy dokument z 1351 roku na 70 włók. Nie udało się potwierdzić jego treści. Wydany przywilej z 1374 roku mówi wyraźnie o 75, a 70 rzeczywiście odnajdujemy w późniejszym rejestrze z 1570 roku. Czy wystawiono dwa przywileje, pozostaje pytaniem otwartym. [1](https://czarne.pl/solectwo-nadziejewo.html) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+Dzieje osadnictwa są starsze. W wykazie archeologicznym dla obrębu Nadziejewo figurują m.in. osada neolityczna 25-28/42, stanowisko kultury wielbarskiej 25-28/36 i osady wczesnośredniowieczne. Zachowany układ wsi tworzą dwie pierzeje zagród wokół wspólnego placu, czyli nawsia. Nie można z samego układu zabudowy wywieść ciągłości osady od pradziejów. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+### Ludzie, którzy znali granicę
+
+W opisie pogranicza księstwa słupskiego i komturstwa człuchowskiego obok rycerzy, rajców i mierniczego znaleźli się bartnicy z Nadziejewa i Wyczechów. Zaprzysięgli przebieg granicy. Badacze datują niedatowany zapis na lata 1382–1405. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
+
+![Hannsfelt obok Geilenfelt](assets/bartnicy.webp)
+
+Fragment dokumentu 4 w edycji W. Długokęckiego i R. Simińskiego, s. 187. Świadków z obu wsi identyfikują przypisy 23 i 24. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
+
+### Dwie karczmy i jeden rzemieślnik
+
+Po pokoju toruńskim z 1466 roku wieś należała do dóbr królewskich starostwa hamersztyńskiego. W 1499 roku występuje wśród wsi oddanych w dożywotnią dzierżawę Kasprowi Knutowi. W XVI wieku mieszkańcy uprawiali len i zakładali sady wiśniowe. Sołtysi mieli przewozić miód do Gdańska. [1](https://czarne.pl/solectwo-nadziejewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+W rejestrze z 1570 roku *Hanszweldt* sąsiaduje na papierze z Sokołem i Domisławiem. Z siedemdziesięciu łanów cztery przypadały plebanowi, trzydzieści jeden zapisano przy folwarku razem z pustkami, a trzydzieści pięć jako osiadłe. Zapisano też dwie karczmy dziedziczne i rzemieślnika. Wydawca w przypisie podał „Stary Dwór, Janpole”. Słownik nazw miejscowych wiąże ten konkretny wpis z Nadziejewem. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
+
+Stawki z rejestru dają 746 groszy. Przy przeliczniku 30 groszy za floren to 24 floreny i 26 groszy, o 16 groszy więcej, niż wynosi suma w druku. Skąd ta różnica? Warto byłoby porównać wydanie z rękopisem. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [61](https://repozytorium.uni.lodz.pl/bitstream/handle/11089/38791/8346-Tekst_artykulu-21587-1-10-20200927.pdf?isAllowed=y&sequence=1#page=4)
+
+![Hanszweldt na stronie 230](assets/pobor.jpg)
+
+W środku akapitu starosta Feliks Konarski. W ostatnim wierszu suma podana przez wydawcę. Na pełnej stronie u dołu przypis o nazwach. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+### Dwa kościoły i dwie różne wojny
+
+11 marca 1591 roku Joachim Fabricius ze Słupska otrzymał ordynację do posługi w Hansfelde i Domslaff. Wykaz przytoczony przez Hermanna Freytaga dokumentuje protestancką posługę. Sam nie rozstrzyga, kto i kiedy dysponował miejscowym budynkiem kościelnym. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
+
+![Jeden duchowny dla dwóch wsi](assets/pastor.jpg)
+
+Hermann Freytag, s. 75. W dolnej części akapitu można odczytać nazwisko Fabricius i obie miejscowości. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
+
+W kwietniu 1627 roku pod Czarnem wojska Stanisława Koniecpolskiego pokonały oddziały zaciągnięte dla Szwecji. O tym, jak mieszkańcy Nadziejewa zapamiętali miejsce walk, opowiadał po stuleciach Jerzy Terechów. Do jego wspomnień wracamy w ostatnim rozdziale. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
+
+Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Po wojnie zostało pięć gospodarstw chłopskich, a według przywołanej przez gminę lustracji z 1664 roku ziemia folwarczna nadal leżała odłogiem. W wykazie powinności ocalały dwie podróże do Gdańska, jedna z miodem, druga z wełną. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+## 1700–1822 · Dzwon, który ma dwie daty
+
+Najstarszy z dokładnie datowanych przez konserwatorkę elementów wyposażenia kościoła jest starszy od samego budynku. To antepedium z 1720 roku, ozdobna osłona przodu ołtarza wykonana z kurdybanu, czyli dekorowanej skóry. W galerii Narodowego Instytutu Dziedzictwa można je obejrzeć z bliska. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
+
+### Jak czytać drewniane ściany
+
+Pionowe deski kryją szkielet z drewnianych słupów i rygli. Przestrzenie pomiędzy nimi, zwane fachami, wypełniał szachulec. Część pól z czasem wymurowano cegłą. Nawa kończy się trójbocznie. Od zachodu znajduje się empora, a obok kościoła stoi osobna dzwonnica. Przy świątyni zachował się według opisu z 2015 roku krzyż nagrobny z 1927 roku. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
+
+![Kościół św. Andrzeja i dzwonnica](assets/kosciol.webp)
+
+Fot. Andrzej Remus, 28 maja 2011 r., Wikimedia Commons, [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Zmniejszono i zapisano jako WebP. Do okładki posłużył widok od tej strony. [11](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_w_Nadziejewie.JPG) [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
+
+Narodowy Instytut Dziedzictwa datuje świątynię na **1753** i tak odczytuje rok na chorągiewce. Diecezja podaje również dzień poświęcenia, **17 listopada 1754 roku**. Gminna historia przypisuje odbudowę wsparciu ks. Marcina Teofila Brossa i podaje rok 1755. Ten sam rok przypisuje dzwonowi, który w karcie NID ma datę 1775. Tę ostatnią różnicę mogłaby rozstrzygnąć czytelna fotografia inskrypcji na spiżu. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola) [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+### Domy zapisane w pruskim katastrze
+
+W 1766 roku Stanisław August miał potwierdzić przywileje mieszkańców. Po pierwszym rozbiorze opis gminny wymienia po sześć gospodarstw czynszowych i szarwarkowych. Pierwsze płaciły czynsz, na drugich ciążyła praca na rzecz zwierzchności. Łukasz Sikorra podaje dla roku 1773 liczbę 210 mieszkańców, wszystkich wyznania ewangelickiego. Jest to informacja z opracowania, osobna od indeksu katastru. [1](https://czarne.pl/solectwo-nadziejewo.html) [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
+
+W indeksie Reubena Drefsa wyszukanie samego słowa *Hansfelde* prowadzi również w okolice Wałcza. Dla naszej wsi muszą się zgadzać kolejne pola *Hammerstein* i *Schlochau*. W tak wybranym zestawie jest 41 wierszy. Powtarza się wpis Michel Werner, w dwóch miejscach zamiast imienia widnieje pytajnik. Liczba wierszy nie daje pewnej liczby gospodarstw. [13](https://www.odessa3.org/collections/land/wprussia/) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt)
+
+Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraima, Catharinę Wernerin i wdowę zapisaną jako Fetkenauerin. Indeks informuje, że na mikrofilmie można szukać także rubryk dotyczących dzieci i służby. Tych rubryk w internetowym wykazie nazwisk nie zamieszczono. [14](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [13](https://www.odessa3.org/collections/land/wprussia/)
+
+### Nauczyciel bez opału
+
+Według gminnej historii w prywatnym domu pierwsze lekcje prowadziła kobieta. Nie podano jej imienia. Około 1776 roku uczyć miał Kretschmer, któremu powierzono 34 dzieci. Gdy poróżnił się z gospodarzami, ci nie dowieźli mu drewna na zimę. Po jego odejściu nauczanie przejął krawiec. To przekaz o początkach szkoły, którego nie potwierdzają jeszcze odnalezione akta z epoki. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali na własność połowę uprawianych gruntów, a łąki nad Czernicą i leśne pastwiska nadal użytkowali wspólnie. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+## 1840–1895 · Jak daleko sięgała wieś
+
+W 1840 roku administracyjnie wydzielono Wronkowo i Wierzbnik. Przynależność gruntów i zasięg urzędowych jednostek jeszcze wielokrotnie miały się zmieniać. Wronkowo powraca w historii wsi w spisach rolnych, w przebiegu drogi do szosy i w dzisiejszym planie wspólnych wydatków. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [58](https://bip.czarne.pl/pobierz/14108#page=6)
+
+### 108 budynków, 41 domów
+
+W wydanym w 1868 roku podręczniku Jacobsona nazwę wsi i liczby rozdziela grzbiet książki. Na stronie 132 szukamy numeru 113, a na sąsiedniej odpowiedniego wiersza pomiędzy dobrami w Czarnem i następną pozycją. Miejscowa szkoła miała własny obwód. Poczta była w Czarnem. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
+
+![Po lewej nazwa wsi](assets/jacob214.jpg)
+
+Jacobson, s. 132. Hansfelde ma numer 113 i status Dorf. W kolejnych kolumnach urząd domenalny i parafie. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
+
+![Po prawej domy i mieszkańcy](assets/jacob215.jpg)
+
+Jacobson, s. 133. Wiersz zaczyna się od Hansfelde jako obwodu szkolnego. Po polu z powierzchnią w morgach następują dane o budynkach. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
+
+Wśród 108 budynków wyodrębniono 41 mieszkalnych. Wieś liczyła 357 osób. Dwie widoczne rubryki wyznaniowe dają 268 ewangelików i 85 katolików, razem 353. Z tej tabeli nie dowiemy się, do jakiej wspólnoty należały pozostałe cztery osoby. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
+
+### Cegielnia w ogłoszeniu z Poznania
+
+9 lipca 1874 roku Posener Zeitung zamieściła ofertę sprzedaży sześciu majątków należących do dóbr Hammerstein. Listę otwiera Hansfelde. Na 1296 mórg składało się 500 mórg ciężkiej ziemi pod pszenicę, 666 ziemi średniej, 80 lżejszej, 30 łąk i 20 ogrodu. W dwóch ostatnich słowach opisu odnotowano cegielnię. Oferty do 27 lipca przyjmował Johannes Otzen. Ogłoszenie dotyczy majątku, nie całej wsi. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
+
+![Ziemia pszenna, łąki i cegielnia](assets/sprzed5.jpg)
+
+Dodatek do Posener Zeitung, 9 lipca 1874. Na końcu pierwszej oferty słowa Ziegelei vorhanden. Dokument potwierdza zamiar sprzedaży. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
+
+### Pierwszego grudnia 1885
+
+Spis wykazał 49 domów mieszkalnych i 72 gospodarstwa domowe. Na 421 osób przypadało 199 mężczyzn i 222 kobiety. Tym razem wydawcy wyodrębnili w tabeli czworo mieszkańców wyznania mojżeszowego. Nie ma podstaw, by utożsamiać ich z czterema osobami z poprzedniego zestawienia. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Hansfelde zamyka tabelę](assets/s167.jpg)
+
+Gemeindelexikon, s. 158. Wiersz 37. Przy nazwie widać krzyżyk oraz powierzchnię 984 ha. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![49 domów i 72 gospodarstwa](assets/s168.jpg)
+
+S. 159, ten sam numer na prawym skraju. W kolumnach wyznaniowych 338 ewangelików, 79 katolików i czworo Żydów. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Sto dziesięcioro dzieci
+
+W 1887 roku wykaz szkół wymienia w Nadziejewie jedną klasę, jednego nauczyciela i 110 uczniów. Dla Friedricha Draheima podaje datę urodzenia 11 listopada 1817 roku oraz seminarium w Tucholi z rokiem 1837. Określenie „jednoklasowa” opisuje organizację szkoły. Z tej rubryki nie wynika, że wszystkie dzieci siedziały w izbie jednocześnie. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+
+![Friedrich Draheim](assets/pom133.jpg)
+
+B. Pompecki, s. 125, pozycja 26. Skrót Sem. Tuchel odsyła do seminarium w Tucholi. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+
+W rocznym sprawozdaniu gimnazjum w Szczecinku odnajdujemy ucznia z Hansfelde. Nosił nazwisko Schülke. We wrześniu 1894 roku otrzymał nagrodę książkową z fundacji von Zastrowa. Notatka podaje jego klasę, pomija imię i tytuł książki. [23](https://kpbc.umk.pl/Content/235387/1678_Neustettin_programm_1895_001.pdf#page=43)
+
+![Nagroda książkowa](assets/press43.jpg)
+
+Rok szkolny 1894/95, drukowana s. 41. Szukaj słowa Bücherprämien i nazwy powiatu Schlochau. [23](https://kpbc.umk.pl/Content/235387/1678_Neustettin_programm_1895_001.pdf#page=43)
+
+## 1903–1939 · Telegram z Hansfelde
+
+Wiosną 1903 roku w jednej grupie absolwentów szczecineckiego gimnazjum znaleźli się urodzony w Domisławiu Hugo Nitz i Walter Dogs z Nadziejewa. Pierwszy wybrał filologię, drugi chemię. Przy nazwisku Waltera zapisano datę 24 maja 1881 roku, wyznanie ewangelickie i zajęcie ojca, właściciela majątku w Hansfelde. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
+
+![Dwaj absolwenci z sąsiednich wsi](assets/perf20.jpg)
+
+Sprawozdanie wydane w 1904 roku. Na s. 20 grupa a obejmuje maturzystów z Wielkanocy poprzedniego roku. Przy Dogsie ostatnia kolumna brzmi Chemie. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
+
+### Jeden punkt, trzy usługi
+
+W bydgoskiej gazecie z 19 maja 1904 roku pomiędzy drobnymi wiadomościami zamieszczono zapowiedź uruchomienia placówki telegraficznej z datą 18 maja. Miały jej towarzyszyć telefon dostępny dla publiczności i punkt zgłaszania wypadków. Redakcja dopisała zarówno nazwę powiatu, jak i pobliskiego miasta. Wiadomo, o które Hansfelde chodzi. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
+
+![Telefon i zgłoszenia wypadków](assets/m19045.jpg)
+
+Ostdeutsche Presse, dodatek do numeru 116 z 19 maja. Krótka wiadomość w górze drugiej kolumny. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
+
+W rodzinnej kronice Luykenów widnieje Franz Gustav Dogs, urodzony 21 sierpnia 1878 roku w tej samej wsi. W 1923 roku był dyrektorem telegrafu w Düsseldorfie. Jego ojciec Friedrich, właściciel majątku, urodził się i zmarł w Hansfelde. Matka Albertine z domu Jäckel zmarła tu w 1919 roku. Nic w tych zapisach nie łączy Franza zawodowo z miejscową placówką. Także pokrewieństwo z Walterem pozostaje do sprawdzenia. [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
+
+### Dwa spisy, różne granice
+
+W 1910 roku w Nadziejewie spisano 155 mężczyzn i 179 kobiet, łącznie 334 osoby. W rubryce mieszkańców o niemieckim języku ojczystym widnieje również 334. Język zadeklarowany na użytek spisu nie wystarcza do ustalenia narodowości każdej rodziny. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![Numer 38 w powiecie Schlochau](assets/l62.jpg)
+
+S. 52. Przy nazwie widać 988,3 ha, następnie 45 budynków mieszkalnych i w dalszych kolumnach 334 osoby. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![Parafie i urząd stanu cywilnego](assets/l63.jpg)
+
+S. 53. Numer 38 z prawej. Hammerstein pojawia się przy obu parafiach i przy urzędzie stanu cywilnego. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+Dla 1925 roku dwa internetowe zestawienia podają 330 osób. W pruskim leksykonie wydanym w 1930 roku wiersz 35 zawiera 474 mieszkańców, 73 domy, 97 gospodarstw domowych i 1540,6 ha. Zmieniła się skala jednostki. Wiadomo, że w 1927 roku przyłączono do niej 3,3421 ha z Wyczechów. Taki fragment nie wystarcza do wyjaśnienia całej różnicy powierzchni. W tabeli porównawczej pozostawiamy obie wartości ludności. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+![Liczba 474 i jej kontekst](assets/lex.jpg)
+
+S. 18, wiersz 35. Zwróć uwagę na dwie daty w nagłówkach. Spis ludności z 1925 roku i stan gruntów w 1930 roku. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+### Trzy wsie o tej samej nazwie
+
+W wykazie pruskich szkół z 1 maja 1927 roku wiersze 152, 153 i 154 zaczynają się tak samo. Pierwsze Hansfelde znajdowało się w powiecie Deutsch Krone, drugie w Netzekreis, dopiero trzecie w Schlochau. Tu uczyło się 17 chłopców i 22 dziewczynki. W szkole ewangelickiej łącznie było 20 uczniów ewangelickich i 19 katolickich. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+
+![Trzeba zejść o dwa wiersze](assets/klasa.jpg)
+
+Die öffentlichen Volksschulen in Preußen, s. 73. Czytaj od numeru 154 przez nazwę powiatu do liczb w kolumnach Knaben, Mädchen i zusammen, a następnie do danych o wyznaniach. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+
+### Przy szosie z Czarnego
+
+Na arkuszu Ruthenberg od głównej drogi odchodzi wąski klin wsi. Wzdłuż zagród biegnie niebieska kreska. Przy większych zabudowaniach widnieje słowo *Gut*. Na południe od domów linia kolejowa przecina drogi polne. Do stacji opisanej jako *Bf. Domslaff* trzeba dalej śledzić tory na południowy wschód. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [34](https://www.oldmapsonline.org/en/catalog/9dcdb1bb-3c56-44cf-ac83-5d4257438a95)
+
+![Zagrody i woda w środku wsi](assets/mapa.webp)
+
+Arkusz 2368, wycinek w skali oryginału 1∶25 000. Na dole tor kolejowy. W atlasie poniżej można odszukać cztery punkty. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+W zestawieniach administracyjnych dla 1933 roku widnieje 481 mieszkańców, a dla 1939 roku 492. Po rozwiązaniu prowincji Marchia Graniczna Poznańskie–Prusy Zachodnie w 1938 roku powiat człuchowski znalazł się w prowincji Pomorze. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412)
+
+## 1939–1989 · Nadziejewo w dwóch urzędowych wykazach
+
+W czasie wojny w niemieckich gospodarstwach Nadziejewa pracowali robotnicy przymusowi. Gmina podaje, że odzyskali wolność w 1945 roku. W pobliskim Czarnem działał niemiecki obóz jeniecki Stalag II B Hammerstein. Losy jeńców i cywilów wymagają odrębnych ustaleń. Nie znamy nazwisk ani statusu prawnego wszystkich osób skierowanych do pracy w samej wsi. [1](https://czarne.pl/solectwo-nadziejewo.html) [35](https://czarne.pl/obozy-jenieckie-w-czarnem.html)
+
+### Zmiana mieszkańców
+
+W 1945 roku i w kolejnych latach ucieczki i wysiedlenia Niemców oraz osiedlanie się polskich rodzin zmieniły wieś. Dla samego Nadziejewa w wykorzystanych materiałach brakuje imiennej listy pierwszych powojennych mieszkańców. Zachowało się za to świadectwo zmiany w parafii. W spisie proboszczów Czarnego przy ks. Franciszku Rissie widnieje data 26 lutego 1945 roku, a przy ks. Alojzym Körnerze lata 1945–1947. W 1947 roku pojawiają się księża Teodor Jankowiak i Edmund Malich. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+### Prośba o fotografię
+
+Trzy wpisy w dawnej niemieckiej księdze gości powiatu człuchowskiego zachowały historie rodzin związanych z Hansfelde. Wpis z 30 października 2002 roku, podpisany S. Möller, mówi o ucieczce przodkini, Agnes Peters, w 1945 roku. 4 stycznia 2006 roku pojawiło się pytanie o rodzinę Karla Stolpmanna. W sierpniu Monika Wiseman z domu Pawlaczyk, urodzona w Hansfelde w 1942 roku, szukała zdjęć wsi. Pisała z Kanady. Wymieniła rodziców, Luise z domu Raske i Waltera, który nie wrócił z wojny. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+### Stary Dwór, potem Nadziejewo
+
+Przejściową nazwę Stary Dwór odnotowuje także słownik nazw miejscowych. Samorząd podaje 1 listopada 1946 roku jako początek urzędowego użycia nazwy Nadziejewo. Dwa odnalezione druki z 1947 roku potwierdzają jej użycie wiosną i ogólnokrajowe rozporządzenie latem. Nie rozstrzygają, kiedy po raz pierwszy pojawiła się na miejscu. [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331) [1](https://czarne.pl/solectwo-nadziejewo.html) [36](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5)
+
+![Wiersz 31 w wykazie powiatowym](assets/nazwa47.webp)
+
+Na s. 251 Szczecińskiego Dziennika Wojewódzkiego, blisko dolnej krawędzi, zestawiono Nadziejewo z Hansfelde. [36](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
+
+![Nadziejewo i przymiotnik nadziejewski](assets/nazwa5.jpg)
+
+Monitor Polski nr 111, poz. 719, s. 5. Rozporządzenie nosi datę 1 lipca, a numer ukazał się 22 sierpnia. [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5)
+
+### Od Łoży przez Wyczechy do Czarnego
+
+Do 1954 roku wieś znajdowała się w gminie Łoża. Po reformie nowa gromada Wyczechy złączyła pięć dotychczasowych gromad. Oprócz Nadziejewa i Wyczechów znalazły się w niej Raciniewo, Łoża i Zalesie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+![Siedziba rady w Wyczechach](assets/gromada54.webp)
+
+Wydruk uchwały nr 43/54. W punkcie 3 wyliczono wsie z dotychczasowej gminy Łoża. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+5 kwietnia 1960 roku kościół wraz z otoczeniem wpisano do rejestru zabytków. Gminny wykaz pozwala połączyć dawny numer 85 z obecnym A-174. Dla wyposażenia świątyni istnieje osobny wpis z 25 lipca 1994 roku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
+
+### Dwie formy gospodarowania
+
+6 października 1969 roku odbiorcy energii w Nadziejewie mogli przeczytać o planowanej na następny dzień przerwie od siódmej do piętnastej. Ten sam komunikat obejmował m.in. zabudowania przy stacji Domisław i gospodarstwo w Sokolu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
+
+Gminny opis dla 1970 roku podaje 437 mieszkańców, 717 ha w posiadaniu PGR i 333 ha w rękach indywidualnych rolników. W latach siedemdziesiątych działały szkoła, kółko rolnicze, koło Związku Młodzieży Wiejskiej oraz Ludowy Zespół Sportowy. Mieszkańcy z pomocą władz wybudowali stadion. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+![Dwie gromady w jedną](assets/gromada71.webp)
+
+Paragraf 2 pkt 5 uchwały z 29 września. Z obszarów Sierpowa i Wyczechów powstaje gromada Czarne. [40](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
+![Nadziejewo w gminie Czarne](assets/gmina72.webp)
+
+Uchwała z 9 grudnia 1972 roku, wykaz sołectw. Nazwa wsi jest rozdzielona między dwa wiersze. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+### Stoły, drogi i pokaz wideo
+
+Na dożynkach w Czarnem w 1986 roku własne stoisko miały gospodynie z Nadziejewa. Wśród stołów kilku wsi reporter oglądał hafty, wełniane swetry, warzywa i owoce. Dwa lata później urzędowy spis dróg połączył Nadziejewo z fermą we Wronkowie, Sokołem oraz przez Janowiec z Zadębiem. 31 maja 1989 roku Głos Pomorza zaprosił dzieci do świetlicy wiejskiej na bezpłatny pokaz wideo następnego dnia o jedenastej. Za zaproszeniem stali kandydujący do Sejmu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
+
+## 1990–2026 · Co się stało z czterema pucharami?
+
+W 2001 roku Nadziejewo miało cztery turniejowe puchary, jeden sklep i zamkniętą świetlicę. Można dziś zapytać, gdzie stoją trofea. Zachował się podpis pod zdjęciem z wręczenia jednego z nich. Obok starosty człuchowskiego Aleksandra Gappy stoi sołtys Zdzisław Orzłowski. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4)
+
+### Cmentarze przy szosie i wśród pól
+
+We wrześniu 1992 roku inwentaryzowano nieczynny cmentarz ewangelicki przy wjeździe od strony szosy. Według omówienia karty miał 0,77 ha, wciąż rozpoznawalne granice i ponad sto mogił. Rosły tam m.in. lipy, dęby, świerki i klony. Program gminny wymienia kwatery rodzinne i dziecięce. Opisy różnią się w ocenie stanu nagrobków. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+W centrum, na rozwidleniu dróg, gmina odnotowała dawny cmentarz katolicki z dwiema mogiłami i drewnianym krzyżem. Osobno NID wspomina dawny pochówek przy kościele. Przy porównywaniu opisów warto pamiętać jeszcze o cmentarzu ewangelickim między Wronkowem a Grabowcem. To inna lokalizacja niż cmentarz przy szosie nr 201. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
+
+### Listonosz z Wyczechów
+
+W lipcu 1994 roku Głos Czarnego przedstawił Dariusza Kownackiego. Jego urząd pocztowy obsługiwał Wyczechy, Łożę, Domisław i Nadziejewo. W tej samej gazecie odnotowano spotkanie domu kultury z dziećmi z Nadziejewa 13 lipca. Wronkowo przechodziło wówczas inną zmianę. Według programu gminnego tamtejsze gospodarstwo państwowe zlikwidowano w 1994 roku. [45](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+W lipcu 2000 roku na przetarg w Przechlewie wystawiono 34,5618 ha w obrębie Nadziejewo po zlikwidowanym PGR Wyczechy. Działkę 303/2 wyceniono na starcie na 70 850 zł. Ogłoszenie pozwala wskazać konkretny grunt, ale nie mówi, czy znalazł nabywcę. [46](https://bibliotekacyfrowa.eu/Content/32734/34349-0001.pdf#page=14)
+
+### Dziesięcioro dzieci do dziesiątego roku życia
+
+Tylu najmłodszych zawodników wymagał skład reprezentacji opisany w 2001 roku. W Krzemieniewie Nadziejewo wygrało pięć z dwunastu konkurencji. Sołtys martwił się, czy w przyszłości zbierze drużynę. Sprzedawczyni pamiętała wakacje, gdy za pieniądze z jagód można było wyposażyć dzieci do szkoły i spłacić zakupy na kredyt. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4)
+
+W 2002 roku organizację przejął Domisław. Grażyna Jastrzębowska tłumaczyła, że zwycięzcom sprzed roku brakowało warunków do przyjęcia gości. Nadziejewo zajęło drugie miejsce. W 2003 roku wygrało w Bińczu, a w 2004 roku gościło dożynki u siebie i ponownie zwyciężyło. Najpiękniejszy wieniec przyjechał wtedy z Sokola. [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) [49](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) [50](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5)
+
+### Świetlica otwiera się na nowo
+
+We wrześniu 2020 roku gmina ogłosiła zamówienie na przebudowę pomieszczeń świetlicy. 23 marca 2021 roku rada powołała w Nadziejewie klub Senior+. Od pierwszego roku współpracowały z nim miejscowe gospodynie, stowarzyszenie Inspiracja i centrum kultury. W 2024 roku piętnaścioro uczestników z gminy spotykało się m.in. na zajęciach z makramy, robienia świec z wosku sojowego i wspólnego gotowania. [51](https://bip.czarne.pl/zamowienia/pokaz/5786) [52](https://ops.czarne.pl/161-projekty-i-programy.html) [55](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html)
+
+### Głaz, który pamiętał Jerzy Terechów
+
+W 2023 roku Jerzy Terechów opowiadał o granitowym głazie zapamiętanym z dzieciństwa na obrzeżach Nadziejewa. Wspominał napisy po niemiecku i szwedzku. W rozmowie wymienił Mariusza Birosza jako współpomysłodawcę tablicy informacyjnej i mówił o wykonanym stelażu. Tablica miała stanąć przy przystanku. Odsłonięty w samym Czarnem pomnik hetmana to osobne upamiętnienie. [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html) [54](https://dziendobrypomorze.pl/pl/14_kultura/56604_pomnik-hetmana-koniecpolskiego-w-czarnem-odsloniety-zdjecia-.html)
+
+### Dwie trasy do szkoły
+
+31 grudnia 2025 roku w samej wsi było 181 osób zameldowanych na stałe lub czasowo. W wykazie dowozów z 30 września Nadziejewo trzeba odszukać dwa razy. Dziewięcioro dzieci jeździło do Wyczechów, dwoje do szkoły im. Danuty Siedzikówny ps. Inka w Czarnem. Rok wcześniej odpowiednio dziewięcioro i troje. [57](https://bip.czarne.pl/pobierz/13669#page=14)
+
+![O jedną osobę więcej](assets/gmina14.jpg)
+
+Raport o stanie gminy, s. 12. Meldunki na początku i na końcu roku. Wronkowo, Grabowiec, Janowiec i Wierzbnik mają odrębne wiersze. [57](https://bip.czarne.pl/pobierz/13669#page=14)
+
+![Jedna wieś, dwie szkoły](assets/gmina149.jpg)
+
+Raport gminny, s. 147. Nazwa wsi pojawia się w dwóch częściach tabeli 10.8. Dane dotyczą dowozów organizowanych przez gminę. [57](https://bip.czarne.pl/pobierz/13669#page=14)
+
+Gmina wymienia w Nadziejewie trzy miejsca do rekreacji – boisko, plac zabaw i siłownię plenerową. [56](https://czarne.pl/wykaz-miejsc-i-terenow-rekreacyjnych.html)
+
+W planie funduszu sołeckiego po zmianach z 4 grudnia 2026 roku zapisano 34 899,03 zł. Wśród zadań są ławki i palenisko przy świetlicy, materiały na zajęcia, progi zwalniające w Nadziejewie i Wronkowie, remont dróg w Wierzbniku oraz tysiąc złotych na podstawę pod obelisk poświęcony bitwie ze Szwedami. Stan realizacji tych prac wymaga osobnego potwierdzenia. [58](https://bip.czarne.pl/pobierz/14108#page=6)
+
+![Co zaplanowało sołectwo](assets/bud6.jpg)
+
+Załącznik nr 3, część II, osiem zadań. Niektóre pozycje rozłożono na kilka wierszy budżetowych. [58](https://bip.czarne.pl/pobierz/14108#page=6)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**1374** — Przywilej dla Petira, 75 włók i poprawka w rękopisie. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1382–1405** — Bartnicy zaprzysięgają przebieg granicy. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
+
+**1570** — Rejestr poborowy podaje 70 łanów. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+**1591** — Joachim Fabricius dla Nadziejewa i Domisławia. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
+
+**1627** — Bitwa pod Czarnem w kwietniu. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77)
+
+**1664** — Folwark po potopie nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**1753–1754** — Budowa i poświęcenie dzisiejszego kościoła. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
+
+**1772–1773** — Pruski kataster i pierwsze tropy rodzinne. [13](https://www.odessa3.org/collections/land/wprussia/)
+
+**ok. 1776** — Przekaz o nauczycielu Kretschmerze. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**1822** — Podział gruntów, wspólne łąki i pastwiska. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**1840** — Wydzielenie Wronkowa i Wierzbnika. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+**1868** — Publikacja podręcznika Jacobsona. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
+
+**1874** — Ogłoszenie o sprzedaży majątku z cegielnią. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
+
+**1885** — 421 mieszkańców i 72 gospodarstwa domowe. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+**1887** — 110 uczniów i jeden nauczyciel w wykazie szkół. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+
+**1903** — Walter Dogs z maturą w Szczecinku. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
+
+**1904** — Wiadomość o telegrafie i publicznym telefonie. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
+
+**1927** — 39 uczniów w szkole w powiecie Schlochau. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+
+**1934–1935** — Mapa wsi, pól i kolei na arkuszu Ruthenberg. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+**1945** — Koniec pracy przymusowej w gospodarstwach. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**1947** — Nadziejewo w dwóch wykazach urzędowych. [36](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5)
+
+**1954** — W gromadzie Wyczechy. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**1960** — Wpis do rejestru zabytków. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
+
+**1970** — PGR, gospodarstwa indywidualne i 437 mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**1972** — Uchwała o utworzeniu gminy Czarne. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**1989** — Zapowiedź pokazu wideo dla dzieci. [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
+
+**1992** — Inwentaryzacja cmentarza przy szosie. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
+
+**1994** — Poczta w Wyczechach i jej doręczyciel. [45](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
+
+**2001–2004** — Turnieje od Krzemieniewa po własne dożynki. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4) [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) [49](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) [50](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5)
+
+**2021** — Powołanie klubu Senior+. [55](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html)
+
+**2023** — Wspomnienie o zaginionym głazie. [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
+
+**2025** — 181 meldunków na koniec roku. [57](https://bip.czarne.pl/pobierz/13669#page=14)
+
+**2026** — Fundusz sołecki po zmianach z grudnia. [58](https://bip.czarne.pl/pobierz/14108#page=6)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Nadziejewie?
+
+*Poszczególne wykazy obejmują różne obszary i kategorie mieszkańców.*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1773 | 210 | Liczba podana w opracowaniu Łukasza Sikorry. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) |
+| 1868 | 357 | Rok publikacji podręcznika, 41 budynków mieszkalnych. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
+| 1885 | 421 | Spis 1 grudnia, 49 domów i 72 gospodarstwa. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1910 | 334 | Spis 1 grudnia, 988,3 ha. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 330 / 474 | Zestawienia internetowe oraz leksykon wydany w 1930 r. W leksykonie 1540,6 ha. [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
+| 1933 | 481 | Zestawienia dla gminy wiejskiej. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) |
+| 1939 | 492 | Zestawienia dla gminy wiejskiej. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) |
+| 1970 | 437 | Liczba podana przez gminę. [1](https://czarne.pl/solectwo-nadziejewo.html) |
+| 2025 | 180 → 181 | Meldunki we wsi 1 stycznia i 31 grudnia. [57](https://bip.czarne.pl/pobierz/13669#page=14) |
+
+### Imiona i nazwiska
+
+**Petir Heynemans** — Sołtys · 1374
+
+**Heinrich von Grobitz** — Komtur · 1374
+
+**Kasper Knut** — Dzierżawa · 1499
+
+**Feliks Konarski** — Starosta · 1570
+
+**Joachim Fabricius** — Ordynacja · 1591
+
+**Marcin Teofil Bross** — Historia kościoła
+
+**Martin i Michel Dorau** — Kataster · 1772/73
+
+**Catharina Wernerin** — Kataster · 1772/73
+
+**Kretschmer** — Nauczanie · ok. 1776
+
+**Friedrich Draheim** — Szkoła · 1887
+
+**Schülke** — Nagroda · 1894
+
+**Walter Dogs** — Matura · 1903
+
+**Franz Gustav Dogs** — Telegraf · 1923
+
+**Agnes Peters** — Ucieczka · 1945
+
+**Monika Wiseman** — List z Kanady · 2006
+
+**Dariusz Kownacki** — Poczta · 1994
+
+**Zdzisław Orzłowski** — Sołtys · 2001
+
+**Grażyna Jastrzębowska** — Turniej · 2002
+
+**Jerzy Terechów** — Wspomnienie o głazie
+
+**Mariusz Birosz** — Pomysł tablicy
+
+### Gdzie szukać śladów rodziny?
+
+W niemieckich wykazach szukaj zestawu *Hansfelde, Kreis Schlochau, Hammerstein*. Wieś podlegała urzędowi stanu cywilnego w Czarnem. Tam też prowadzą obie rubryki parafialne spisu z 1910 roku. Dla wcześniejszych wieków uwzględnij pisownie Hannusfelde, Hanusfeld i Hanszweldt. [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
+
+W wykazie katolickich metryk z Czarnego są księgi chrztów, ślubów i pogrzebów od 1715 roku. Zajrzyj do części Diözesanarchiv Köslin. Przy rocznikach z XVIII wieku warto porównać opis mikrofilmów i zbiorów w Koszalinie. Katalog obejmuje całą parafię. [18](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639)
+
+W Pile są trzy tropy do historii szkolnej. W zespole 55/907/0, w serii 2.1.2.5, znajdziesz teczki 5572 o szkole w latach 1844–1878, 5573 o budynkach z lat 1884–1930 i 5574 o organizacji nauki i nauczycielach z lat 1850–1927. W sieci sprawdzono opisy. Zawartość teczek wymaga odrębnej kwerendy. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Fotografia dawnego głazu, podpisane zdjęcie klasy po 1945 roku, świadectwo szkolne, program zawodów albo zdjęcie świetlicy z lat osiemdziesiątych pomogą uzupełnić kronikę. Przy skanowaniu zachowaj odwrotną stronę, datę, nazwisko autora i informację, kto rozpoznał osoby na zdjęciu.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Nadziejewem. Możesz przełączać polskie i niemieckie podpisy.
+
+### Nadziejewo (Hansfelde)
+
+Zabudowania schodzą od szosy w kierunku południowo-wschodnim. Pod większym powiększeniem widać drogi po obu stronach wody. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+### Wyczechy (Geglenfelde)
+
+Stąd przychodził do Nadziejewa listonosz, tu też gmina dowozi część dzieci do szkoły. [45](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) [57](https://bip.czarne.pl/pobierz/13669#page=14)
+
+### Łoża (Loosen)
+
+Leży dalej przy tej samej drodze. Przed reformą z 1954 roku Nadziejewo należało do gminy Łoża. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+### Raciniewo (Ruthenberg)
+
+Od tej miejscowości pochodzi tytuł całego arkusza mapy. Raciniewo i Nadziejewo znalazły się w 1954 roku w gromadzie Wyczechy. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+### Stacja Domisław (Bf. Domslaff)
+
+Tor od strony Czarnego omija wieś Nadziejewo od południa. Literami Bf. oznaczono stację kolejową. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+### Folwark (Vorwerk)
+
+Między stacją a wsią Domisław kartograf zaznaczył czworobok zabudowań z podpisem Vorwerk. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+### Domisław (Domslaff)
+
+We wspólnym zapisie z 1591 roku występują obie wsie. Ponad cztery stulecia później Nadziejewo pojechało tu na turniej. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
+
+**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [DomisÅaw](https://adamzorib.github.io/domislaw/)
+
+## Od szosy do torów
+
+Wybierz numer lub rozwiń opis. Punkty wskazują okolice znaków na historycznej mapie. Północ jest u góry.
+
+### Droga do Wyczechów (Chaussee)
+
+U góry arkusza widać szosę z Czarnego. W prawo biegnie do Wyczechów. Przy wjeździe do Nadziejewa gmina opisuje dawny cmentarz ewangelicki. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+### W środku owalnicy (Dorf)
+
+Śledź dwie linie zagród. Między nimi pozostała wąska przestrzeń z zaznaczoną na niebiesko wodą. To dobry punkt wyjścia do porównania z dzisiejszym nawsiem. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+### Zabudowania majątku (Gut)
+
+Po wschodniej stronie wsi stoi większa grupa budynków wokół dziedzińca. Kartograf odróżnia ją podpisem od sąsiednich zagród. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+### Tor poza wsią (Eisenbahn)
+
+Podwójna czarna linia z poprzecznymi kreskami przecina dolny brzeg wycinka. Na większym arkuszu można prześledzić ją dalej do stacji Domisław. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+## Hansfelde im Kreis Schlochau
+
+Das heutige Nadziejewo liegt östlich von Czarne, dem früheren Hammerstein. Am 28. Oktober 1374 stellte der Schlochauer Komtur Heinrich von Grobitz eine Handfeste über 75 Hufen aus. Im Text heißt der Ort Hannusfelde. Paul Panske erklärt in seiner Ausgabe, warum der Name des Schulzen am Rand berichtigt wurde. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Die katholische Filialkirche St. Andreas wurde 1753 erbaut und am 17. November 1754 geweiht. Der alte evangelische Friedhof liegt an der Zufahrt zur Ortschaft. Zur Familienforschung empfehlen sich die Angaben zum Standesamt Hammerstein und das Ortsverzeichnis für den Kreis Schlochau. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola) [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412)
+
+Im Schulverzeichnis von 1927 folgen drei Orte namens Hansfelde unmittelbar aufeinander. Nur Nr. 154 gehört zum Kreis Schlochau. Die Schule zählte 39 Kinder. In den Berichten des Gymnasiums in Neustettin begegnen uns ein Schüler namens Schülke und der Abiturient Walter Dogs. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) [23](https://kpbc.umk.pl/Content/235387/1678_Neustettin_programm_1895_001.pdf#page=43) [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
+
+Während des Zweiten Weltkriegs mussten auf den Höfen Zwangsarbeiter arbeiten. Nach Kriegsende veränderten Flucht, Vertreibung und die Ankunft polnischer Familien das Dorf. 1947 wurde der polnische Ortsname Nadziejewo amtlich veröffentlicht. Im alten Gästebuch des Heimatkreises erinnert ein Beitrag an die Flucht von Agnes Peters. 2006 bat die 1942 in Hansfelde geborene Monika Wiseman aus Kanada um Bilder ihres Geburtsortes. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) Die polnischen Berichte über den Ort erzählen auch vom Staatsgut, vom Dorfwettbewerb und vom heutigen Seniorenklub. [1](https://czarne.pl/solectwo-nadziejewo.html) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5) [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4) [55](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Gmina Czarne, Sołectwo Nadziejewo](https://czarne.pl/solectwo-nadziejewo.html) · PL  
+   Dwie daty lokacji, lustracje, nauka w prywatnym domu, podział gruntów, praca przymusowa, szkoła i rolnictwo w 1970 r. Rozbieżności opisano w kronice. — Opracowanie gminy · XII 2026
+
+2. [Program opieki nad zabytkami miasta i gminy Czarne na lata 2015–2018](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) · PL  
+   Dz. Urz. Woj. Pomorskiego 2016, poz. 317. S. 17, 23, 29–30, 33, 35, 42, 45, 47 i 50. Układ wsi, Wronkowo, wykazy zabytków i stanowisk archeologicznych. — Odczyt dokumentu · XII 2026
+
+3. [Nazwy miejscowe Polski. Historia, pochodzenie, zmiany, t. VII](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331) · PL  
+   Hasło Nadziejewo, część o wsi pod Czarnem. Obrazy 331–332. Formy od Hannusfelde po Stary Dwór, odsyłacz do rejestru z 1570 r. i Monitora Polskiego. — Odczyt hasła · XII 2026
+
+4. [Paul Panske, Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
+   Gdańsk 1921. Nr 102, s. 116–117, obrazy 134–135. Hansfelde, Człuchów, 28 X 1374. Tekst i uwaga wydawcy dotycząca imienia i nazwiska sołtysa. KPBC. — Odczyt obu stron · XII 2026
+
+5. [W. Długokęcki i R. Simiński, Opisy granicy państwa zakonu krzyżackiego w Prusach z Księstwem Słupskim z XIV i XV wieku](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19) · PL  
+   Zapiski Historyczne 83 (2018), z. 2, DOI 10.15762/ZH.2018.27. Dokument 4, s. 186–187, przyp. 23–24. Uzasadnienie datowania na s. 174–175. — Tekst i przypisy · XII 2026
+
+6. [I. T. Baranowski (wyd.), Prusy Królewskie, część I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) · PL  
+   Źródła dziejowe, t. XXIII, s. 230. Łaciński tekst poboru z 1570 r., hasło Hanszweldt, przypis wydawcy i suma. Porównaj pozycję 3. — Odczyt ze skanu · XII 2026
+
+7. [Hermann Freytag, Die Reformation in der Starostei Schlochau](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) · DE  
+   Zeitschrift des Westpreußischen Geschichtsvereins, z. 48, 1905, s. 75. Wykaz ordynowanych w Słupsku. Hansfelde i Domslaff przy dacie 11 III 1591. — Odczyt ze skanu · XII 2026
+
+8. [Grzegorz Jacek Brzustowicz, Przemarsz najemnej armii szwedzkiej…](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) · PL  
+   Nowa Marchia, zeszyt 12. Przemarsz w kierunku Hammerstein, walki i ich finał w kwietniu 1627 r. Kontekst regionalny. — Artykuł historyczny · XII 2026
+
+9. [Beata Dygulska, Kościół filialny pw. św. Andrzeja Apostoła](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola) · PL  
+   Narodowy Instytut Dziedzictwa, 16 XI 2015. Opis konstrukcji, wyposażenia i otoczenia. W galerii zdjęcia chorągiewki, antepedium i wnętrza. Data dzwonu różni się od gminnej. — Karta zabytku · XII 2026
+
+10. [Diecezja Koszalińsko-Kołobrzeska, parafia w Czarnem](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) · PL  
+   Wpis dla kościoła filialnego w Nadziejewie. Budowa, poświęcenie 17 XI 1754, wpis A-174 i odpust. Lista proboszczów dotyczy całej parafii. — Opis diecezjalny · XII 2026
+
+11. [Andrzej Remus, Kościół w Nadziejewie](https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_w_Nadziejewie.JPG) · PL  
+   Fotografia z 28 V 2011 r., Wikimedia Commons, CC BY-SA 3.0 PL. W czytelni zmniejszona kopia WebP. Na jej podstawie powstała osobna ilustracja na okładkę. — Zdjęcie i licencja · XII 2026
+
+12. [Łukasz Sikorra, Hansfelde (Nadziejewo) – evangelischer Friedhof](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) · DE  
+   Poewangelicku.pl. Dane dla roku 1773, szkoła, kościół i streszczenie karty cmentarza z września 1992 r. Dla średniowiecza pierwszeństwo ma edycja Panskego. — Opracowanie · XII 2026
+
+13. [Reuben R. Drefs, West Prussian Land Register 1772/73](https://www.odessa3.org/collections/land/wprussia/) · DE  
+   Odessa Digital Library. Angielski opis indeksu pruskiego katastru i pliki alfabetyczne. Kryterium wyboru to Hansfelde, Hammerstein, Schlochau. Mikrofilm 18113045, dalsze pola 6041, 50, 24. — Indeks · XII 2026
+
+14. [Kataster, plik C–D](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) · DE  
+   Indeks niemieckich wpisów. Dillian oraz Martin i Michel Dorau. Wyszukaj Hansfelde, następnie sprawdź nazwę urzędu. — Indeks nazwisk · XII 2026
+
+15. [Kataster, plik W](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) · DE  
+   Werner i Wernerin. Dwa identyczne wiersze z imieniem Michel. Witwe oznacza wdowę. — Indeks nazwisk · XII 2026
+
+16. [Kataster, plik E–F](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) · DE  
+   Ephraim, Faerber, Fetkenauer i Fetkenauerin. W tym samym pliku występuje inne Hansfelde podległe urzędowi Crone. — Indeks nazwisk · XII 2026
+
+17. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) · DE  
+   1868, powiat Schlochau, s. 132–133, nr 113. Nazwa i status wsi po lewej, zabudowa, ludność i wyznania po prawej. — Odczyt obu stron · XII 2026
+
+18. [Księgi katolickiej parafii Hammerstein, karta 639](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) · AKTA  
+   Westpreussen.de. Spis zachowanych serii dla Czarnego. W wykazie Archiwum Diecezjalnego w Koszalinie chrzty, śluby i pogrzeby od 1715 r. — Inwentarz · XII 2026
+
+19. [Westpreussen.de, Hansfelde, karta 2412](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) · DE  
+   Właściwość parafii, urzędu stanu cywilnego i sądu. Odmienne dane o ludności w 1925 r. oraz zmiany administracyjne. — Katalog miejscowości · XII 2026
+
+20. [Archiwum Państwowe w Poznaniu, Oddział w Pile. Akta szkoły w Hansfelde](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Seria 486208. Sygn. 55/907/0/2.1.2.5/5572, 5573 i 5574. Daty graniczne 1844–1930. W katalogu brak skanów tych teczek. — Tylko opisy · XII 2026
+
+21. [Gemeindelexikon für die Provinz Westpreussen](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) · DE  
+   Spis 1 XII 1885, Kreis Schlochau, s. 158–159, nr 37. Pomorska Biblioteka Cyfrowa. — Odczyt obu stron · XII 2026
+
+22. [B. Pompecki, Schul-Schematismus der Provinz Westpreußen](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133) · DE  
+   Gdańsk 1887, s. 125, nr 26. Szkoła ewangelicka, Friedrich Draheim i liczba uczniów. Biblioteka Elbląska. — Odczyt ze skanu · XII 2026
+
+23. [Königliches Fürstin-Hedwig-Gymnasium zu Neustettin, 1894/95](https://kpbc.umk.pl/Content/235387/1678_Neustettin_programm_1895_001.pdf#page=43) · DE  
+   S. 41, obraz 43. Nagroda książkowa dla ucznia Schülke z Hansfelde, Kreis Schlochau. KPBC. — Odczyt ze skanu · XII 2026
+
+24. [Jahresbericht des Königlichen Fürstin-Hedwig-Gymnasiums zu Neustettin, 1903/04](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) · DE  
+   S. 20, część C, grupa a, poz. 3. Walter Dogs oraz Hugo Nitz w grupie absolwentów z Wielkanocy 1903 r. — Odczyt ze skanu · XII 2026
+
+25. [Ostdeutsche Presse, Bydgoszcz, 19 V 1904, nr 116](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5) · DE  
+   Dodatek, obraz 5, druga kolumna. Telegraphenbetriebsstelle w Hansfelde koło Hammerstein. Wzmianka wskazuje 18 maja. — Odczyt ze skanu · XII 2026
+
+26. [Familie Luyken, Chronikblätter 1923](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) · DE  
+   Poz. X 63, małżeństwo Marii Luyken i Franza Gustava Dogsa. Daty i miejsca życia rodziców, zawód syna. Zachowano oryginalną pisownię nazwisk. — Kronika rodzinna · XII 2026
+
+27. [Genealogie, Franz Gustav Dogs i Maria Luyken](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm) · DE  
+   Transkrypcja genealogiczna. Potwierdza odczyt daty urodzenia i podaje kolejne stanowisko w Düsseldorfie w 1927 r. — Opracowanie rodzinne · XII 2026
+
+28. [Gemeindelexikon, zeszyt 3, Regierungsbezirk Marienwerder](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   Spis 1 XII 1910, s. 52–53, nr 38. Podział według języka ojczystego, gmina i parafie. Pomorska Biblioteka Cyfrowa, kopia Internet Archive. — Odczyt obu stron · XII 2026
+
+29. [Gemeindelexikon für den Freistaat Preußen, t. V, Grenzmark Posen-Westpreußen](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) · DE  
+   Berlin 1930, s. 18, nr 35. Wyniki spisu z 16 VI 1925 w układzie terytorialnym wydania. Pod wierszem 35 widnieje Heinrichswalde. — Odczyt ze skanu · XII 2026
+
+30. [Michael Rademacher, Deutsche Verwaltungsgeschichte, Kreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Poz. 33. Liczby dla 1925, 1933 i 1939 r. W 1925 r. rozbieżność z późniejszym wydaniem pruskiego leksykonu. — Zestawienie · XII 2026
+
+31. [Rolf Jehke, Amtsbezirk Loosen](https://www.territorial.de/pommern/schlocha/loosen.htm) · DE  
+   7 IV 1927, przeniesienie części Geglenfelde do Hansfelde w okręgu Hammerstein, przyp. 2. — Kalendarium · XII 2026
+
+32. [Die öffentlichen Volksschulen in Preußen, stan 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) · DE  
+   Część 2, s. 73, obraz 80, nr 154. Trzy kolejne miejscowości Hansfelde. Właściwy jest powiat Schlochau. — Odczyt ze skanu · XII 2026
+
+33. [Reichsamt für Landesaufnahme, Meßtischblatt 2368 (976), Ruthenberg](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) · DE  
+   1∶25 000, wydanie z 1934 r. z uzupełnieniami z 1935 r. Zbiory Leibniz-Institut für Länderkunde w Lipsku, skan Archiwum Map WIG. Dwa wycinki. — Odczyt mapy · XII 2026
+
+34. [OldMapsOnline, Ruthenberg, arkusz 2368](https://www.oldmapsonline.org/en/catalog/9dcdb1bb-3c56-44cf-ac83-5d4257438a95) · DE  
+   Opis katalogowy kartograficznego źródła z 1935 r. Alternatywny dostęp do mapy. — Katalog · XII 2026
+
+35. [Gmina Czarne, Obozy jenieckie w Czarnem](https://czarne.pl/obozy-jenieckie-w-czarnem.html) · PL  
+   Stalag II B Hammerstein i przymusowa praca jeńców w regionie. Materiał nie ustala losów robotników w poszczególnych gospodarstwach Nadziejewa. — Historia regionalna · XII 2026
+
+36. [Szczeciński Dziennik Wojewódzki, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) · PL  
+   28 IV 1947, ogłoszenie z 6 III. S. 251, wiersz 31. Nadziejewo w wykazie powiatu człuchowskiego. — Odczyt ze skanu · XII 2026
+
+37. [Monitor Polski z 22 VIII 1947, nr 111, poz. 719](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5) · PL  
+   Rozporządzenie Ministrów Administracji Publicznej i Ziem Odzyskanych z 1 VII 1947. Strona 5, lewa kolumna. Nadziejewo, przymiotnik i Hansfelde. — Odczyt ze skanu · XII 2026
+
+38. [Uchwała nr 43/54 WRN w Koszalinie](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   Dz. Urz. WRN 1954, nr 17, s. 96, powiat człuchowski, pkt 3. Siedziba w Wyczechach i obszar nowej gromady. — Odczyt ze skanu · XII 2026
+
+39. [Głos Słupski, 6 X 1969, nr 265](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4) · PL  
+   S. 4. Ogłoszenie Zakładu Energetycznego Słupsk, Rejon Człuchów. Zapowiedziana przerwa w dostawie energii. — Tekst cyfrowy · XII 2026
+
+40. [Uchwała WRN w Koszalinie nr XIII/39/71 z 29 IX 1971](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
+   Dz. Urz. WRN nr 9, poz. 82, § 2 pkt 5. Utworzenie gromady Czarne z gromad Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
+
+41. [Uchwała WRN w Koszalinie nr XXIII/77/72 z 9 XII 1972](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) · PL  
+   Dz. Urz. WRN nr 13, poz. 76, § 3 pkt 2. Nadziejewo wśród sołectw gminy Czarne. — Odczyt ze skanu · XII 2026
+
+42. [Dożynki – Czarne 86, Głos Pomorza, 5 IX 1986](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) · PL  
+   S. 8. Stoiska kół gospodyń z Nadziejewa i sąsiednich miejscowości. — Tekst cyfrowy · XII 2026
+
+43. [Dziennik Urzędowy Województwa Słupskiego, 11 VII 1988](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) · PL  
+   Obraz 11. Trasy z Nadziejewa do drogi nr 201, do Sokola i przez Janowiec, pozycje 22, 23 i 38. — Tekst cyfrowy · XII 2026
+
+44. [Kandydaci na posłów – dzieciom, Głos Pomorza, 31 V 1989](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7) · PL  
+   S. 7. Zapowiedź bezpłatnych seansów na Dzień Dziecka. Godzina dla świetlicy wiejskiej w Nadziejewie. — Tekst cyfrowy · XII 2026
+
+45. [Ludzie listy piszą…, Głos Czarnego, 27 VII 1994](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) · PL  
+   Dodatek do Głosu Słupskiego, obraz 6. Doręczyciel z poczty w Wyczechach i wybudowania. Na tej samej stronie wakacyjne spotkania z dziećmi. — Tekst cyfrowy · XII 2026
+
+46. [Ogłoszenie o przetargu, 20 VII 2000](https://bibliotekacyfrowa.eu/Content/32734/34349-0001.pdf#page=14) · PL  
+   Obraz 14. Grunty po PGR Wyczechy w obrębie Nadziejewo, numer działki 303/2. Przetarg wyznaczono na 26 lipca. — Tekst cyfrowy · XII 2026
+
+47. [Najlepsi dostają puchar, Dziennik Człuchowski, 27 VII 2001](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4) · PL  
+   Obraz 4. Reportaż podpisany deef, fot. Dorota Fudala. Sołtys Zdzisław Orzłowski i sprzedawczyni o wsi, sklepie, świetlicy i dojazdach. — Relacja prasowa · XII 2026
+
+48. [Butelki ze smoczkiem dla sołtysów, Dziennik Człuchowski, 26 VII 2002](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) · PL  
+   Obraz 8. Wypowiedź Grażyny Jastrzębowskiej o zmianie gospodarza imprezy i wyniki z Domisławia. — Relacja prasowa · XII 2026
+
+49. [Dożynki z turniejem, Dziennik Człuchowski, 19 IX 2003](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) · PL  
+   Nr 38/255. Zapowiedź na pierwszej stronie i relacja z Bińcza na s. 6. Pierwsze miejsce Nadziejewa. — Tekst cyfrowy · XII 2026
+
+50. [Cierznie, Nadziejewo. Dożynki w gminie Debrzno i Czarne, 1 X 2004](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5) · PL  
+   Dziennik Człuchowski, obraz 5. Zawody w Nadziejewie i wybór wieńca. — Relacja prasowa · XII 2026
+
+51. [Gmina Czarne, zamówienie PPiZP.271.1.12.2020.RS](https://bip.czarne.pl/zamowienia/pokaz/5786) · PL  
+   Przebudowa pomieszczeń świetlicy w Nadziejewie na potrzeby klubu Senior+. Dokumentacja zamówienia z września 2020 r. — Ogłoszenie · XII 2026
+
+52. [OPS Czarne, Działalność Klubu Senior+ w Nadziejewie w 2021 roku](https://ops.czarne.pl/161-projekty-i-programy.html) · PL  
+   W zbiorze projektów i programów. Partnerstwo z miejscowym kołem gospodyń, centrum kultury i stowarzyszeniem Inspiracja. — Sprawozdanie · XII 2026
+
+53. [Mariusz Sieraczkiewicz, Terechów. W Czarnem pomnik, w Nadziejewie tablica](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html) · PL  
+   Dzień Dobry Pomorze, 5 IX 2023, aktualizacja 21 X 2025. Wspomnienie Jerzego Terechowa o głazie i wypowiedź o przygotowaniu stelaża tablicy. — Wypowiedź mieszkańca · XII 2026
+
+54. [Pomnik hetmana Koniecpolskiego w Czarnem odsłonięty](https://dziendobrypomorze.pl/pl/14_kultura/56604_pomnik-hetmana-koniecpolskiego-w-czarnem-odsloniety-zdjecia-.html) · PL  
+   Dzień Dobry Pomorze. Rozróżnienie pomnika w mieście i obchodów w Nadziejewie. — Relacja prasowa · XII 2026
+
+55. [OPS Czarne, Działalność Klubu Senior+ w Nadziejewie w 2024 r.](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html) · PL  
+   Uchwała nr 0007.15.2021, liczebność grupy i program zajęć, m.in. makrama, świece i wspólne gotowanie. — Sprawozdanie · XII 2026
+
+56. [Gmina Czarne, Wykaz miejsc i terenów rekreacyjnych](https://czarne.pl/wykaz-miejsc-i-terenow-rekreacyjnych.html) · PL  
+   W Nadziejewie wymieniono boisko, plac zabaw i siłownię plenerową. — Wykaz gminny · XII 2026
+
+57. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669#page=14) · PL  
+   S. 12 i 147, w PDF 14 i 149. Meldunki stałe i czasowe oraz tabela 10.8. Nadziejewo pojawia się dwukrotnie w wykazie dowozów. — Odczyt ze skanu · XII 2026
+
+58. [Burmistrz Gminy Czarne, zarządzenie nr 0050.141.2026 z 4 XII 2026](https://bip.czarne.pl/pobierz/14108#page=6) · PL  
+   Załącznik nr 3, część II, Fundusz Sołecki 2026. Plan po zmianach, obraz 6. Dokument nie poświadcza wykonania zadań. — Odczyt ze skanu · XII 2026
+
+59. [Verkauf von Landgütern im Kreise Schlochau, Westpreußen](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5) · DE  
+   Posener Zeitung, nr 469, dodatek z 9 VII 1874. Poz. 1, oferta sprzedaży Hansfelde. Liczby, wzmianka o cegielni i podpis Johannesa Otzena. — Odczyt ze skanu · XII 2026
+
+60. [Heimatkreis Schlochau, Altes Gästebuch](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) · DE  
+   Wpisy rodzinne z 30 X 2002, 4 I 2006 i 11 VIII 2006. Szukaj słów Agnes Peters, Karl Stolpmann i Monika Wiseman. Informacje pochodzą od autorów wpisów. — Relacje rodzinne · XII 2026
+
+61. [Biuletyn Szadkowski, materiały o dochodach i czynszach](https://repozytorium.uni.lodz.pl/bitstream/handle/11089/38791/8346-Tekst_artykulu-21587-1-10-20200927.pdf?isAllowed=y&sequence=1#page=4) · PL  
+   Przypis 6, obraz 4. Przeliczenie florena na trzydzieści groszy w nowożytnym polskim systemie pieniężnym. Tylko do rachunku z 1570 r. — Przelicznik · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Ilustracja na okładce powstała z pomocą AI na podstawie zdjęcia Andrzeja Remusa z 2011 roku. Krajobraz i postać są wyobrażone. Fotografia i ilustracja są dostępne na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Zobacz zdjęcie źródłowe.
