@@ -20,7 +20,7 @@ Na początku strony nadanie 75 włók. Na dole przypis o nazwisku sołtysa. Tu 
 
 Wieś miała się urządzić na prawie chełmińskim. Z 75 włók cztery przeznaczono dla plebana, siedem wolnych wiązało się z dziedzicznym sołectwem, pozostawały 64. Zastrzeżono także cztery włóki na wypas w miejscach nienadających się pod orkę. Tekst mówi o wydzieleniu ich z wymienionych gruntów. Nie należy dodawać ich ponownie do 75. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Od włóki obciążonej czynszem należało oddać czternaście skojców oraz dwie kury, z możliwością rozliczenia ptaków w pieniądzu. Termin płatności przypadał na święto Matki Boskiej Gromnicznej. Sołtysowi przyznano część wpływów z karczem i sądu. Jednym ze świadków był Clawko z sąsiednich Wyczechów. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Od włóki obciążonej czynszem należało oddać czternaście skojców oraz dwie kury, z możliwością rozliczenia ptaków w pieniądzu. Termin płatności przypadał na święto Matki Boskiej Gromnicznej. Sołtysowi przyznano część wpływów z karczem i sądu. Jednym ze świadków był Clawko z sąsiednich Wyczech. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ### Skąd wzięło się 70 włók?
 
@@ -30,7 +30,7 @@ Dzieje osadnictwa są starsze. W wykazie archeologicznym dla obrębu Nadziejewo
 
 ### Ludzie, którzy znali granicę
 
-W opisie pogranicza księstwa słupskiego i komturstwa człuchowskiego obok rycerzy, rajców i mierniczego znaleźli się bartnicy z Nadziejewa i Wyczechów. Zaprzysięgli przebieg granicy. Badacze datują niedatowany zapis na lata 1382–1405. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
+W opisie pogranicza księstwa słupskiego i komturstwa człuchowskiego obok rycerzy, rajców i mierniczego znaleźli się bartnicy z Nadziejewa i Wyczech. Zaprzysięgli przebieg granicy. Badacze datują niedatowany zapis na lata 1382–1405. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
 
 ![Hannsfelt obok Geilenfelt](assets/bartnicy.webp)
 
@@ -170,7 +170,7 @@ S. 52. Przy nazwie widać 988,3 ha, następnie 45 budynków mieszkalnych i w d
 
 S. 53. Numer 38 z prawej. Hammerstein pojawia się przy obu parafiach i przy urzędzie stanu cywilnego. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Dla 1925 roku dwa internetowe zestawienia podają 330 osób. W pruskim leksykonie wydanym w 1930 roku wiersz 35 zawiera 474 mieszkańców, 73 domy, 97 gospodarstw domowych i 1540,6 ha. Zmieniła się skala jednostki. Wiadomo, że w 1927 roku przyłączono do niej 3,3421 ha z Wyczechów. Taki fragment nie wystarcza do wyjaśnienia całej różnicy powierzchni. W tabeli porównawczej pozostawiamy obie wartości ludności. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
+Dla 1925 roku dwa internetowe zestawienia podają 330 osób. W pruskim leksykonie wydanym w 1930 roku wiersz 35 zawiera 474 mieszkańców, 73 domy, 97 gospodarstw domowych i 1540,6 ha. Zmieniła się skala jednostki. Wiadomo, że w 1927 roku przyłączono do niej 3,3421 ha z Wyczech. Taki fragment nie wystarcza do wyjaśnienia całej różnicy powierzchni. W tabeli porównawczej pozostawiamy obie wartości ludności. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 ![Liczba 474 i jej kontekst](assets/lex.jpg)
 
@@ -220,7 +220,7 @@ Monitor Polski nr 111, poz. 719, s. 5. Rozporządzenie nosi datę 1 lipca, a nu
 
 ### Od Łoży przez Wyczechy do Czarnego
 
-Do 1954 roku wieś znajdowała się w gminie Łoża. Po reformie nowa gromada Wyczechy złączyła pięć dotychczasowych gromad. Oprócz Nadziejewa i Wyczechów znalazły się w niej Raciniewo, Łoża i Zalesie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+Do 1954 roku wieś znajdowała się w gminie Łoża. Po reformie nowa gromada Wyczechy złączyła pięć dotychczasowych gromad. Oprócz Nadziejewa i Wyczech znalazły się w niej Raciniewo, Łoża i Zalesie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 ![Siedziba rady w Wyczechach](assets/gromada54.webp)
 
@@ -236,7 +236,7 @@ Gminny opis dla 1970 roku podaje 437 mieszkańców, 717 ha w posiadaniu PGR i 
 
 ![Dwie gromady w jedną](assets/gromada71.webp)
 
-Paragraf 2 pkt 5 uchwały z 29 września. Z obszarów Sierpowa i Wyczechów powstaje gromada Czarne. [40](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+Paragraf 2 pkt 5 uchwały z 29 września. Z obszarów Sierpowa i Wyczech powstaje gromada Czarne. [40](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 ![Nadziejewo w gminie Czarne](assets/gmina72.webp)
 
@@ -256,7 +256,7 @@ We wrześniu 1992 roku inwentaryzowano nieczynny cmentarz ewangelicki przy wjeź
 
 W centrum, na rozwidleniu dróg, gmina odnotowała dawny cmentarz katolicki z dwiema mogiłami i drewnianym krzyżem. Osobno NID wspomina dawny pochówek przy kościele. Przy porównywaniu opisów warto pamiętać jeszcze o cmentarzu ewangelickim między Wronkowem a Grabowcem. To inna lokalizacja niż cmentarz przy szosie nr 201. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
 
-### Listonosz z Wyczechów
+### Listonosz z Wyczech
 
 W lipcu 1994 roku Głos Czarnego przedstawił Dariusza Kownackiego. Jego urząd pocztowy obsługiwał Wyczechy, Łożę, Domisław i Nadziejewo. W tej samej gazecie odnotowano spotkanie domu kultury z dziećmi z Nadziejewa 13 lipca. Wronkowo przechodziło wówczas inną zmianę. Według programu gminnego tamtejsze gospodarstwo państwowe zlikwidowano w 1994 roku. [45](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
@@ -278,7 +278,7 @@ W 2023 roku Jerzy Terechów opowiadał o granitowym głazie zapamiętanym z d
 
 ### Dwie trasy do szkoły
 
-31 grudnia 2025 roku w samej wsi było 181 osób zameldowanych na stałe lub czasowo. W wykazie dowozów z 30 września Nadziejewo trzeba odszukać dwa razy. Dziewięcioro dzieci jeździło do Wyczechów, dwoje do szkoły im. Danuty Siedzikówny ps. Inka w Czarnem. Rok wcześniej odpowiednio dziewięcioro i troje. [57](https://bip.czarne.pl/pobierz/13669#page=14)
+31 grudnia 2025 roku w samej wsi było 181 osób zameldowanych na stałe lub czasowo. W wykazie dowozów z 30 września Nadziejewo trzeba odszukać dwa razy. Dziewięcioro dzieci jeździło do Wyczech, dwoje do szkoły im. Danuty Siedzikówny ps. Inka w Czarnem. Rok wcześniej odpowiednio dziewięcioro i troje. [57](https://bip.czarne.pl/pobierz/13669#page=14)
 
 ![O jedną osobę więcej](assets/gmina14.jpg)
 
@@ -476,9 +476,9 @@ We wspólnym zapisie z 1591 roku występują obie wsie. Ponad cztery stulecia p
 
 Wybierz numer lub rozwiń opis. Punkty wskazują okolice znaków na historycznej mapie. Północ jest u góry.
 
-### Droga do Wyczechów (Chaussee)
+### Droga do Wyczech (Chaussee)
 
-U góry arkusza widać szosę z Czarnego. W prawo biegnie do Wyczechów. Przy wjeździe do Nadziejewa gmina opisuje dawny cmentarz ewangelicki. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+U góry arkusza widać szosę z Czarnego. W prawo biegnie do Wyczech. Przy wjeździe do Nadziejewa gmina opisuje dawny cmentarz ewangelicki. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 ### W środku owalnicy (Dorf)
 
