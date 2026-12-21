@@ -186,6 +186,18 @@ Wydanie z 1902 r., s. 58. Nagłówek drukuje 1 lutego 1901 r., ale liczby uczni
 
 Wiek Franza Gustava Dogsa z rodzinnej kroniki Luykenów pasuje do wieku ucznia z Debrzna. Spis szkolny nie zawiera jednak daty urodzenia ani imienia ojca. Nie znamy też dokumentu, który potwierdzałby pokrewieństwo Franza i Waltera. Najwięcej mówi o nich na razie wspólna droga z jednej wsi do tej samej szkoły. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
 
+### Viehstaedt starszy i młodszy
+
+Księga adresowa majątków z 1903 roku ma dla wsi jeden wiersz: *Hansfelde, Gut, zur Gem. Hansfelde gehörig*. Właścicielem był Gustav Viehstaedt, a dzierżawcą Viehstaedt młodszy. Z 336 hektarów 301 zajmowały pola i ogrody, 19 las, 13 pastwiska, a 2 łąki. W stajniach stało 18 koni, w oborach 82 sztuki bydła, w tym 52 krowy. Było też 240 owiec. Przy świniach wydrukowano kreskę. Czysty dochód gruntowy wyceniono na 2068 marek. Cegielni, o której mówiło ogłoszenie z 1874 roku, księga nie wymienia. [79](https://archive.org/details/WestPrussia-AddressBooks)
+
+Obszar prawie się nie zmienił. 1296 mórg z ogłoszenia to około 331 hektarów. Przeliczenie jest nasze i zakłada morgę pruską. Do poczty i stacji w Czarnem było pięć kilometrów, do stacji w Domisławiu dwa. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5) [79](https://archive.org/details/WestPrussia-AddressBooks)
+
+![Majątek Hansfelde w księdze adresowej z 1903 roku](assets/gab1903.jpg)
+
+Strony 142 i 143. Hansfelde to drugi wiersz, pod majątkiem Hammerstein należącym do skarbu państwa. Wycinki zestawiono z nagłówkami tabel. [79](https://archive.org/details/WestPrussia-AddressBooks)
+
+Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Waltera zapisano właśnie jako właściciela majątku w Hansfelde. Mógł mieć inne gospodarstwo we wsi, ale dokumentu na to nie znamy. Osobny wiersz ma Idashof, wtedy jeszcze część obszaru dworskiego w Czarnem: 163 hektary, właściciel Otto Müller, 14 koni, 40 sztuk bydła, 60 owiec i 10 świń. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) [79](https://archive.org/details/WestPrussia-AddressBooks)
+
 ### Jeden punkt, trzy usługi
 
 W bydgoskiej gazecie z 19 maja 1904 roku pomiędzy drobnymi wiadomościami zamieszczono zapowiedź uruchomienia placówki telegraficznej z datą 18 maja. Miały jej towarzyszyć telefon dostępny dla publiczności i punkt zgłaszania wypadków. Redakcja dopisała zarówno nazwę powiatu, jak i pobliskiego miasta. Wiadomo, o które Hansfelde chodzi. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
@@ -442,6 +454,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1903** — Walter Dogs z maturą w Szczecinku. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
 
+**1903** — Gustav Viehstaedt właścicielem majątku, 336 hektarów. [79](https://archive.org/details/WestPrussia-AddressBooks)
+
 **1904** — Wiadomość o telegrafie i publicznym telefonie. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
 
 **1927** — 39 uczniów w szkole w powiecie Schlochau. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
@@ -553,6 +567,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Schülke** — Nagroda · 1894
 
 **Walter Dogs** — Matura · 1903
+
+**Gustav Viehstaedt** — Właściciel majątku · 1903
+
+**Otto Müller** — Właściciel Idashof · 1903
 
 **Franz Gustav Dogs** — Telegraf · 1923
 
@@ -901,6 +919,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Uchwała Rady Miejskiej w Czarnem nr XII/79/07 z 21 XI 2007 r.](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77) · PL  
    Dz. Urz. Woj. Pomorskiego nr 34 z 8 V 2008 r., poz. 1051. Załącznik nr 10, § 1 ust. 2 na s. 3569 (obraz 77). Źródło historyczne. — Odczyt ze skanu · XII 2026
+
+79. [Westpreussisches Güter-Adressbuch, wyd. Paul Niekammer](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+   Szczecin 1903, s. 142–143. Hansfelde, Gut, oraz Idashof. W zbiorze plik z 1903 r., strony 178–179. Zestawiono nagłówki i wiersze dwóch stron. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
