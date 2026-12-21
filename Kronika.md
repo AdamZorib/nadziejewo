@@ -52,13 +52,13 @@ W środku akapitu starosta Feliks Konarski. W ostatnim wierszu suma podana prz
 
 ### Dwa kościoły i dwie różne wojny
 
-11 marca 1591 roku Joachim Fabricius ze Słupska otrzymał ordynację do posługi w Hansfelde i Domslaff. Wykaz przytoczony przez Hermanna Freytaga dokumentuje protestancką posługę. Sam nie rozstrzyga, kto i kiedy dysponował miejscowym budynkiem kościelnym. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
+11 marca 1591 roku Joachim Fabricius ze Słupska otrzymał ordynację do posługi w Hansfelde i Domslaff. Wykaz przytoczony przez Hermanna Freytaga dokumentuje protestancką posługę. Freytag przytacza tę ordynację jako przykład przechodzenia kościołów w ręce ewangelików. Konserwatorski opis zabytku twierdzi, że świątynia pozostała katolicka. Tych dwóch przekazów nie umiemy pogodzić. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
 
 ![Jeden duchowny dla dwóch wsi](assets/pastor.jpg)
 
 Hermann Freytag, s. 75. W dolnej części akapitu można odczytać nazwisko Fabricius i obie miejscowości. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
-W kwietniu 1627 roku pod Czarnem wojska Stanisława Koniecpolskiego pokonały oddziały zaciągnięte dla Szwecji. O tym, jak mieszkańcy Nadziejewa zapamiętali miejsce walk, opowiadał po stuleciach Jerzy Terechów. Do jego wspomnień wracamy w ostatnim rozdziale. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
+W kwietniu 1627 roku pod Czarnem wojska Stanisława Koniecpolskiego pokonały oddziały zaciągnięte dla Szwecji. Pogląd, że walczono na dzisiejszych gruntach Nadziejewa, zapisał w naszych czasach Jerzy Terechów. Do jego wspomnień wracamy w ostatnim rozdziale. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
 
 Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Po wojnie zostało pięć gospodarstw chłopskich, a według przywołanej przez gminę lustracji z 1664 roku ziemia folwarczna nadal leżała odłogiem. W wykazie powinności ocalały dwie podróże do Gdańska, jedna z miodem, druga z wełną. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
@@ -182,7 +182,7 @@ Dlaczego przy Hugonie brakuje nazwy Domisław? Nagłówek wyjaśnia, że rubryka
 
 ![Walther Dogs i Hugo Nitz w klasie UI](assets/walther01.jpg)
 
-Wydanie z 1902 r., s. 58. Nagłówek podaje 1 lutego 1901 r. Pisownia imienia różni się od tej w wykazie absolwentów. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
+Wydanie z 1902 r., s. 58. Nagłówek drukuje 1 lutego 1901 r., ale liczby uczniów w klasach odpowiadają tabeli z 1 lutego 1902 r. Rok w nagłówku to najpewniej błąd druku. Pisownia imienia różni się od tej w wykazie absolwentów. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
 
 Wiek Franza Gustava Dogsa z rodzinnej kroniki Luykenów pasuje do wieku ucznia z Debrzna. Spis szkolny nie zawiera jednak daty urodzenia ani imienia ojca. Nie znamy też dokumentu, który potwierdzałby pokrewieństwo Franza i Waltera. Najwięcej mówi o nich na razie wspólna droga z jednej wsi do tej samej szkoły. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
 
@@ -208,7 +208,7 @@ S. 52. Przy nazwie widać 988,3 ha, następnie 45 budynków mieszkalnych i w d
 
 S. 53. Numer 38 z prawej. Hammerstein pojawia się przy obu parafiach i przy urzędzie stanu cywilnego. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Dla 1925 roku dwa internetowe zestawienia podają 330 osób. W pruskim leksykonie wydanym w 1930 roku wiersz 35 zawiera 474 mieszkańców, 73 domy, 97 gospodarstw domowych i 1540,6 ha. Zmieniła się skala jednostki. Wiadomo, że w 1927 roku przyłączono do niej 3,3421 ha z Wyczech. Taki fragment nie wystarcza do wyjaśnienia całej różnicy powierzchni. W tabeli porównawczej pozostawiamy obie wartości ludności. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
+Dla 1925 roku dwa internetowe zestawienia podają 330 osób. W pruskim leksykonie wydanym w 1930 roku wiersz 35 zawiera 474 mieszkańców, 73 domy, 97 gospodarstw domowych i 1540,6 ha. Zmieniła się skala jednostki. Wiadomo, że w 1927 roku przyłączono do niej 3,3421 ha z Wyczech. Taki fragment nie wystarcza do wyjaśnienia całej różnicy powierzchni. Leksykon podaje jednak stan z 1930 roku i oznacza go jako szacunkowy. Do jednostki zalicza też majątki Franzenhof i Idashof, leśniczówkę i młyny. To najpewniej tłumaczy dużą część różnicy. W tabeli porównawczej pozostawiamy obie wartości ludności. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 ![Liczba 474 i jej kontekst](assets/lex.jpg)
 
@@ -244,11 +244,11 @@ W 1945 roku i w kolejnych latach ucieczki i wysiedlenia Niemców oraz osiedl
 
 Trzy wpisy w dawnej niemieckiej księdze gości powiatu człuchowskiego zachowały historie rodzin związanych z Hansfelde. Wpis z 30 października 2002 roku, podpisany S. Möller, mówi o ucieczce przodkini, Agnes Peters, w 1945 roku. 4 stycznia 2006 roku pojawiło się pytanie o rodzinę Karla Stolpmanna. W sierpniu Monika Wiseman z domu Pawlaczyk, urodzona w Hansfelde w 1942 roku, szukała zdjęć wsi. Pisała z Kanady. Wymieniła rodziców, Luise z domu Raske i Waltera, który nie wrócił z wojny. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
-### Jedna lista dla Hansfelde
+### Jeden plan, brak listy
 
-W niemieckim wykazie miejscowości, dla których powstały powojenne listy dawnych mieszkańców, nazwa Hansfelde pojawia się kilka razy. Dla Nadziejewa właściwa jest strona 49, powiat Schlochau, pozycja 33. Odnotowano jedną listę. Rubryka przy planie wsi pozostała pusta. [66](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+W niemieckim wykazie miejscowości, dla których powstały powojenne listy dawnych mieszkańców, nazwa Hansfelde pojawia się kilka razy. Dla Nadziejewa właściwa jest strona 49, powiat Schlochau, pozycja 33. Rubryka przy listach mieszkańców jest pusta. Odnotowano za to jeden plan miejscowości. [66](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
-Do porównania z tą listą mamy już kilka nazwisk. Warto szukać osobno rodziny Peters, nazwiska Stolpmann i dwóch nazwisk z kanadyjskiego listu Moniki, Pawlaczyk oraz Raske. Powojenny wpis potomka mówi o tym, czego poszukiwał. Dopiero odczytanie listy pokaże, czy da się którąś rodzinę powiązać z domem lub gospodarstwem. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [66](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+Plan warto odszukać i sprawdzić, czy podpisano na nim domy nazwiskami. Tego wykaz nie mówi. W innych aktach warto szukać osobno rodziny Peters, nazwiska Stolpmann i dwóch nazwisk z kanadyjskiego listu Moniki, Pawlaczyk oraz Raske. Powojenny wpis potomka mówi o tym, czego poszukiwał. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [66](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
 ### Stary Dwór, potem Nadziejewo
 
@@ -282,7 +282,7 @@ Po reformie kolejne dokumenty trafiały do Wyczech. Z działalności prezydium 
 
 ### Od Łoży przez Wyczechy do Czarnego
 
-Do 1954 roku wieś znajdowała się w gminie Łoża. Po reformie nowa gromada Wyczechy złączyła pięć dotychczasowych gromad. Oprócz Nadziejewa i Wyczech znalazły się w niej Raciniewo, Łoża i Zalesie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+Do 1954 roku wieś znajdowała się w gminie Łoża z siedzibą w Biskupnicy. Po reformie nowa gromada Wyczechy złączyła pięć dotychczasowych gromad. Oprócz Nadziejewa i Wyczech znalazły się w niej Raciniewo, Łoża i Zalesie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 ![Siedziba rady w Wyczechach](assets/gromada54.webp)
 
@@ -316,11 +316,11 @@ W Nadziejewie sołtys Zdzisław Kozioł opowiedział, jak wygląda taki użytek
 
 Siedem lat później korespondent gminnego pisma mógł przedstawić Zdzisława Kozioła w kilku słowach. Gospodarował z rodziną w Nadziejewie. Jako radny zasiadał w Komisji Rolnictwa i Ochrony Środowiska. W jesiennym numerze „Głosu Czarnego” wieś wróciła przy okazji wyborów sołtysów. W wyliczeniu ośmiu sołectw Łoża i Wyczechy występują jeszcze razem. [73](https://bibliotekacyfrowa.eu/Content/51240/29124.pdf#page=6) [74](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7)
 
-Na dożynkach opisanych we wrześniu 1995 roku Z. Kozioł z Nadziejewa i B. Trzebiatowska z Krzemieniewa pełnili honory starostów. W tej samej relacji Zdzisław Kozioł figuruje wśród trzech osób wyróżnionych tytułem honorowego obywatela gminy. Marian Nowak otwiera listę laureatów konkursu wiedzy o rolnictwie, obok Haliny Bodnar z Bińcza i Jana Radzikowskiego z Domisławia. Za wystawę rękodzieła pierwszą nagrodę dostało Nadziejewo, a drugą Sokole. [75](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
+Na dożynkach opisanych we wrześniu 1995 roku Z. Kozioł z Nadziejewa i B. Trzebiatowska z Krzemieniewa pełnili honory starostów. W tej samej relacji Zdzisław Kozioł figuruje wśród trzech osób wyróżnionych tytułem honorowego obywatela gminy. Marian Nowak otwiera listę laureatów konkursu wiedzy o rolnictwie, obok Haliny Bodnar z Bińcza i Jana Radzikowskiego z Domisławia. Najpiękniejszy wieniec przywieźli mieszkańcy Nadziejewa. Także za wystawę rękodzieła pierwszą nagrodę dostało Nadziejewo, a drugą Sokole. [75](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
 
 ### Stoły, drogi i pokaz wideo
 
-Na dożynkach w Czarnem w 1986 roku własne stoisko miały gospodynie z Nadziejewa. Wśród stołów kilku wsi reporter oglądał hafty, wełniane swetry, warzywa i owoce. Dwa lata później urzędowy spis dróg połączył Nadziejewo z fermą we Wronkowie, Sokołem oraz przez Janowiec z Zadębiem. 31 maja 1989 roku Głos Pomorza zaprosił dzieci do świetlicy wiejskiej na bezpłatny pokaz wideo następnego dnia o jedenastej. Za zaproszeniem stali kandydujący do Sejmu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
+Na miejsko-gminnych dożynkach w Bińczu w 1986 roku własne stoisko miały gospodynie z Nadziejewa. Wśród stołów kilku wsi reporter oglądał hafty, wełniane swetry, warzywa i owoce. Dwa lata później urzędowy spis dróg połączył Nadziejewo z fermą we Wronkowie, Sokołem oraz przez Janowiec z Zadębiem. 31 maja 1989 roku Głos Pomorza zaprosił dzieci do świetlicy wiejskiej na bezpłatny pokaz wideo następnego dnia o jedenastej. Za zaproszeniem stali kandydujący do Sejmu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
 
 ## 1990–2026 · Co się stało z czterema pucharami?
 
@@ -438,7 +438,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1897–1921** — Dzierżawa gruntów parafii w aktach z Piły. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
-**1 II 1901** — Walther Dogs i Hugo Nitz w składzie klasy UI. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
+**1 II 1902** — Walther Dogs i Hugo Nitz w składzie klasy UI. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
 
 **1903** — Walter Dogs z maturą w Szczecinku. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
 
@@ -468,7 +468,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1972** — Uchwała o utworzeniu gminy Czarne. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
-**1986** — Stoisko gospodyń na dożynkach w Czarnem. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
+**1986** — Stoisko gospodyń na dożynkach w Bińczu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
 **II 1986** — Wiadomość o zebraniu kółka rolniczego. [71](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
 
@@ -660,7 +660,7 @@ Im Schulverzeichnis von 1927 folgen drei Orte namens Hansfelde unmittelbar aufei
 
 Während des Zweiten Weltkriegs mussten auf den Höfen Zwangsarbeiter arbeiten. Nach Kriegsende veränderten Flucht, Vertreibung und die Ankunft polnischer Familien das Dorf. 1947 wurde der polnische Ortsname Nadziejewo amtlich veröffentlicht. Im alten Gästebuch des Heimatkreises erinnert ein Beitrag an die Flucht von Agnes Peters. 2006 bat die 1942 in Hansfelde geborene Monika Wiseman aus Kanada um Bilder ihres Geburtsortes. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) Die polnischen Berichte über den Ort erzählen auch vom Staatsgut, vom Dorfwettbewerb und vom heutigen Seniorenklub. [1](https://czarne.pl/solectwo-nadziejewo.html) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5) [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4) [55](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html)
 
-Die Schülerlisten aus Preußisch Friedland nennen Franz Dogs im Schuljahr 1891/92 und Walter Dogs zu Ostern 1896. In der Klassenliste des Gymnasiums in Neustettin vom 1. Februar 1901 steht die Schreibweise Walther. Die abgebildeten Ausschnitte ermöglichen den Vergleich mit dem Druck. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
+Die Schülerlisten aus Preußisch Friedland nennen Franz Dogs im Schuljahr 1891/92 und Walter Dogs zu Ostern 1896. In der Klassenliste des Gymnasiums in Neustettin vom 1. Februar 1902 (im Druck steht 1901) steht die Schreibweise Walther. Die abgebildeten Ausschnitte ermöglichen den Vergleich mit dem Druck. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
 
 Am 9. Juni 1987 traf ein Berichterstatter bei der Heuernte in Nadziejewo den Ortsvorsteher Zdzisław Kozioł. Im September 1995 berichtete die Lokalzeitung über seine Rolle beim Erntedankfest in Czarne. [72](https://bibliotekacyfrowa.eu/Content/6273/Image001.pdf#page=8) [75](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
 
@@ -858,13 +858,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Obraz 12. Prawa kolumna, Quinta. Druk wskazuje na Dogs, choć tekst rozpoznany automatycznie podaje Bogs. KPBC. — Odczyt ze skanu · XII 2026
 
 64. [Königliches Fürstin-Hedwig-Gymnasium zu Neustettin, Programm Nr. 155](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60) · DE  
-   Szczecinek 1902, s. 58, obraz 60. Część D, data w nagłówku 1 II 1901, klasa UI, zapis Walther Dogs. KPBC. — Odczyt ze skanu · XII 2026
+   Szczecinek 1902, s. 58, obraz 60. Część D, klasa UI, data w nagłówku 1 II 1901. Liczebność klas zgadza się z tabelą stanu z 1 II 1902 (s. 56), zapis Walther Dogs. KPBC. — Odczyt ze skanu · XII 2026
 
 65. [Kościół w Hansfelde, seria 55/907/0/2.2.2.5](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
    Archiwum Państwowe w Poznaniu, Oddział w Pile. Jednostki 8999–9003 obejmują m.in. remonty, sprawy parafii, rachunki i dzierżawę ziemi. W wykazie brak skanów. — Opis archiwalny · XII 2026
 
 66. [K.-D. Kreplin, Gemeindeseelenlisten und Ortspläne, Ost-Dok 3](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) · AKTA  
-   S. 49, Kreis Schlochau, wiersz 33. Jedna lista, bez zaznaczonego planu. Wykaz udostępnia Pommerscher Greif. Treści samej listy nie ustalono. — Opis archiwalny · XII 2026
+   S. 49, Kreis Schlochau, wiersz 33. Jeden plan miejscowości, bez listy mieszkańców. Wykaz udostępnia Pommerscher Greif. Treści planu nie ustalono. — Opis archiwalny · XII 2026
 
 67. [Szczeciński Dziennik Wojewódzki, nr 13, poz. 103, 5 VIII 1948 r.](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) · PL  
    Obwieszczenie wojewody z 1 VII. Obraz 18, gmina wiejska Łoża, gromada nr 8. Wykaz polskich i dawnych niemieckich nazw. — Odczyt ze skanu · XII 2026
