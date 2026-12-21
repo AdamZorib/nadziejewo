@@ -6,6 +6,8 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 Władze zakonu wystawiły dokument dla Nadziejewa w Człuchowie, w święto apostołów Szymona i Judy. W przeliczeniu na nasz kalendarz świąt był to 28 października 1374 roku. Kto czyta wydanie Paula Panskego od góry, najpierw musi przebrnąć przez umowę o młyn. Właściwa historia zaczyna się na samym dole strony 116, pod numerem 102. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+> **W tej kronice**Dwie litery D w szkolnym wykazie z DebrznaW którym młynie mieszkał dziadek?Sianokosy w 1987 roku i sołtys Zdzisław KoziołJanowiec w granicach sołectwa
+
 ![Dokument numer 102](assets/p134.jpg)
 
 Paul Panske, wydanie z 1921 r., s. 116. Pod nagłówkiem Hansfelde widnieje data i imię wystawcy, komtura człuchowskiego Heinricha von Grobitz. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -92,6 +94,16 @@ W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali 
 
 W 1840 roku administracyjnie wydzielono Wronkowo i Wierzbnik. Przynależność gruntów i zasięg urzędowych jednostek jeszcze wielokrotnie miały się zmieniać. Wronkowo powraca w historii wsi w spisach rolnych, w przebiegu drogi do szosy i w dzisiejszym planie wspólnych wydatków. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [58](https://bip.czarne.pl/pobierz/14108#page=6)
 
+### Kto uprawiał kościelną ziemię
+
+Przy drodze stoi kościół, ale granic należącej do niego ziemi nie widać dziś z drogi. W Pile zachował się opis teczki o dzierżawach gruntów parafialnych w Hansfelde z lat 1897–1921. W niemieckim tytule numeru 9003 najważniejsze jest słowo *Pfarrland*. Od niego warto zacząć, jeśli w rodzinie pamięta się, że dziadek uprawiał pole przydzielone przez parafię. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Rachunkom poświęcono odrębną jednostkę 9002 z lat 1879–1929. W jeszcze innej, pod numerem 8999, zebrano materiały o naprawach katolickiego kościoła. Pierwsza data w opisie to 1821 rok, ostatnia 1936. Umowa i rachunek mogłyby kiedyś połączyć nazwisko dzierżawcy z konkretnym kawałkiem ziemi. W publicznym katalogu tych nazwisk nie ma. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+### Gdzie szukać nazwisk nauczycieli
+
+W tym samym oddziale archiwum osobny dział dotyczy szkoły. Najstarsza z trzech teczek, 5572, obejmuje lata 1844–1878. Jeżeli w rodzinnych przekazach pojawia się budowa albo naprawa szkolnego budynku, właściwy będzie numer 5573 z lat 1884–1930. Żeby sprawdzić, kto uczył po Friedrichu Draheimie, trzeba sięgnąć do 5574. Akta o zatrudnianiu nauczycieli sięgają roku 1927. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+
 ### 108 budynków, 41 domów
 
 W wydanym w 1868 roku podręczniku Jacobsona nazwę wsi i liczby rozdziela grzbiet książki. Na stronie 132 szukamy numeru 113, a na sąsiedniej odpowiedniego wiersza pomiędzy dobrami w Czarnem i następną pozycją. Miejscowa szkoła miała własny obwód. Poczta była w Czarnem. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
@@ -147,6 +159,32 @@ Wiosną 1903 roku w jednej grupie absolwentów szczecineckiego gimnazjum znale�
 ![Dwaj absolwenci z sąsiednich wsi](assets/perf20.jpg)
 
 Sprawozdanie wydane w 1904 roku. Na s. 20 grupa a obejmuje maturzystów z Wielkanocy poprzedniego roku. Przy Dogsie ostatnia kolumna brzmi Chemie. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
+
+### Franz w jednej kolumnie, Walter w drugiej księdze
+
+Dwie kartki ze szkolnych sprawozdań prowadzą z Nadziejewa do Debrzna. W roku szkolnym 1891/92 wśród uczniów klasy *Unter-Tertia* znalazł się Franz Dogs z Hansfelde. Jego nazwisko można odszukać między Ernstem Doehringiem i Ulrichem Dyesem. W tabeli miejsce po myślniku odróżnia przyjezdnych od licznych chłopców z samego Debrzna. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
+
+![Franz Dogs z Hansfelde](assets/franz92.jpg)
+
+Debrzno, rok szkolny 1891/92. W prawej kolumnie trzecie nazwisko pod nagłówkiem klasy. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
+
+Cztery lata później na liście młodszej klasy, *Quinta*, widnieje Walter Dogs. Wśród wyników automatycznego odczytu tej strony można znaleźć formę „Bogs”. Powiększmy pierwszą literę nazwiska i porównajmy ją z pierwszą literą w następnym wierszu, przy Walterze Drechslerze. Obaj Walterowie stoją tuż pod sobą. [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12)
+
+![Dwaj Walterowie](assets/walter96.jpg)
+
+Debrzno, sprawozdanie wielkanocne z 1896 roku. Przy pierwszym nazwisku wpisano Hansfelde, przy drugim Pr. Friedland. [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12)
+
+### Dwa adresy jednego ucznia
+
+W sprawozdaniu gimnazjum w Szczecinku z 1902 roku pojawia się inna pisownia imienia. Tu uczeń ma na imię *Walther*, z dodatkowym h. Przy nim znowu jest Hansfelde. Po prawej stronie składu tej samej klasy widzimy Hugona Nitza. Tym razem przypisano mu miejscowość Nass-Glienke. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
+
+Dlaczego przy Hugonie brakuje nazwy Domisław? Nagłówek wyjaśnia, że rubryka *Heimatsort* oznaczała rodzinne strony ucznia. W wykazie maturzystów obok daty urodzenia Hugona zapisano Domslaff, za to Nass-Glienke stoi przy jego ojcu, nauczycielu. Dopiero dwie strony ułożone obok siebie pokazują, jak czytać adresy obu chłopców. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60) [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
+
+![Walther Dogs i Hugo Nitz w klasie UI](assets/walther01.jpg)
+
+Wydanie z 1902 r., s. 58. Nagłówek podaje 1 lutego 1901 r. Pisownia imienia różni się od tej w wykazie absolwentów. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
+
+Wiek Franza Gustava Dogsa z rodzinnej kroniki Luykenów pasuje do wieku ucznia z Debrzna. Spis szkolny nie zawiera jednak daty urodzenia ani imienia ojca. Nie znamy też dokumentu, który potwierdzałby pokrewieństwo Franza i Waltera. Najwięcej mówi o nich na razie wspólna droga z jednej wsi do tej samej szkoły. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
 
 ### Jeden punkt, trzy usługi
 
@@ -206,6 +244,12 @@ W 1945 roku i w kolejnych latach ucieczki i wysiedlenia Niemców oraz osiedl
 
 Trzy wpisy w dawnej niemieckiej księdze gości powiatu człuchowskiego zachowały historie rodzin związanych z Hansfelde. Wpis z 30 października 2002 roku, podpisany S. Möller, mówi o ucieczce przodkini, Agnes Peters, w 1945 roku. 4 stycznia 2006 roku pojawiło się pytanie o rodzinę Karla Stolpmanna. W sierpniu Monika Wiseman z domu Pawlaczyk, urodzona w Hansfelde w 1942 roku, szukała zdjęć wsi. Pisała z Kanady. Wymieniła rodziców, Luise z domu Raske i Waltera, który nie wrócił z wojny. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
+### Jedna lista dla Hansfelde
+
+W niemieckim wykazie miejscowości, dla których powstały powojenne listy dawnych mieszkańców, nazwa Hansfelde pojawia się kilka razy. Dla Nadziejewa właściwa jest strona 49, powiat Schlochau, pozycja 33. Odnotowano jedną listę. Rubryka przy planie wsi pozostała pusta. [66](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
+Do porównania z tą listą mamy już kilka nazwisk. Warto szukać osobno rodziny Peters, nazwiska Stolpmann i dwóch nazwisk z kanadyjskiego listu Moniki, Pawlaczyk oraz Raske. Powojenny wpis potomka mówi o tym, czego poszukiwał. Dopiero odczytanie listy pokaże, czy da się którąś rodzinę powiązać z domem lub gospodarstwem. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [66](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
 ### Stary Dwór, potem Nadziejewo
 
 Przejściową nazwę Stary Dwór odnotowuje także słownik nazw miejscowych. Samorząd podaje 1 listopada 1946 roku jako początek urzędowego użycia nazwy Nadziejewo. Dwa odnalezione druki z 1947 roku potwierdzają jej użycie wiosną i ogólnokrajowe rozporządzenie latem. Nie rozstrzygają, kiedy po raz pierwszy pojawiła się na miejscu. [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331) [1](https://czarne.pl/solectwo-nadziejewo.html) [36](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5)
@@ -217,6 +261,24 @@ Na s. 251 Szczecińskiego Dziennika Wojewódzkiego, blisko dolnej krawędzi, zes
 ![Nadziejewo i przymiotnik nadziejewski](assets/nazwa5.jpg)
 
 Monitor Polski nr 111, poz. 719, s. 5. Rozporządzenie nosi datę 1 lipca, a numer ukazał się 22 sierpnia. [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5)
+
+### Siedem adresów pod numerem ósmym
+
+Otwórzmy wydany w Szczecinie dziennik wojewódzki z 5 sierpnia 1948 roku. Na stronie z nagłówkiem Łoża numer ósmy stoi obok słowa „gromada”. Nadziejewo jest na pierwszym miejscu. Do następnego numeru trzeba zejść o siedem wierszy. Każdy z nich ma własną nazwę i określenie rodzaju osiedla. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+![Od Nadziejewa do Zamczysk](assets/adres48.jpg)
+
+Wykaz wojewody z 1948 roku. Po prawej stronie dawne nazwy, po lewej polskie. Numer 9 należy już do Zalesia. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+Obok wsi znalazły się dwa majątki, Frankowo i Idaszów, dwie leśniczówki, Janowiec i Zamczyska, kolonia Orzechówka oraz wybudowanie Janowski Młyn. Kto zapamiętał z opowieści babci tylko młyn albo leśniczówkę, ma teraz znacznie krótszą listę miejsc do sprawdzenia. W ostatniej kolumnie przy Janowcu widnieje zapis *Hausfelderbruck*. Tak wydrukowano go w tym zestawieniu. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+### Kto obejmował gospodarstwa po wojnie
+
+Polskich rodzin przybyłych po wojnie trzeba szukać w innych dokumentach niż dawnych sąsiadów z Hansfelde. W słupskim archiwum po gminie Łoża pozostało 76 jednostek. Dla pierwszych lat szczególnie przydatne mogą być sprawozdania sytuacyjne i zestawienia dla poszczególnych gromad. Przy każdej liczbie trzeba sprawdzić, czy obejmuje siedem pozycji z wykazu, czy wyłącznie samą wieś. [69](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+Drugi ślad prowadzi do Starostwa Powiatowego w Człuchowie. W aktach z lat 1945–1947 są materiały o zmianach nazw miejscowości. Dla kogoś, kto pamięta Stary Dwór, to szansa na odnalezienie przejściowego adresu. Wśród jednostek 39–43 inwentarz wymienia wykazy ludności z lat 1946–1948. Nie wiadomo jeszcze, w których wykazach Nadziejewo ma odrębną rubrykę. Kolejności przyjazdu rodzin wciąż nie znamy. [68](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76960) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
+
+Po reformie kolejne dokumenty trafiały do Wyczech. Z działalności prezydium tamtejszej rady zachowało się 85 jednostek z lat 1955–1971. Po szkolne wydatki, stan dróg i sprawy wspólne kilku wsi warto sięgnąć właśnie tam. Daty w wykazie archiwum dotyczą zachowanych materiałów. [70](https://www.szukajwarchiwach.gov.pl/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=13&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=60&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 ### Od Łoży przez Wyczechy do Czarnego
 
@@ -242,6 +304,20 @@ Paragraf 2 pkt 5 uchwały z 29 września. Z obszarów Sierpowa i Wyczech pows
 
 Uchwała z 9 grudnia 1972 roku, wykaz sołectw. Nazwa wsi jest rozdzielona między dwa wiersze. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+### Pół hektara przy rowie
+
+W lutym 1986 roku kółko rolnicze w Nadziejewie miało już za sobą doroczne zebranie. O czym mówiono? Korespondent „Głosu Pomorza” dokładnie streścił dyskusję w Bińczu. Do samych rolników z Nadziejewa udało się dotrzeć w kolejnym roczniku tej gazety. Tym razem spotkanie odbyło się na łące. [71](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [72](https://bibliotekacyfrowa.eu/Content/6273/Image001.pdf#page=8)
+
+We wtorek 9 czerwca 1987 roku trwał objazd pól. Zimna wiosna opóźniła wzrost roślin. Jeszcze można było porównać ziemniaki sadzone z początkiem i końcem kwietnia i niemal nie dostrzec różnicy. W całej gminie rolnicy indywidualni mieli 165 hektarów łąk. Trawę zdążyli zebrać z czterdziestu. Pozostali oglądali się na pogodę. [72](https://bibliotekacyfrowa.eu/Content/6273/Image001.pdf#page=8)
+
+W Nadziejewie sołtys Zdzisław Kozioł opowiedział, jak wygląda taki użytek przy jego wsi. Po pół hektara przy rowie, mówił. Tyle wystarczyło, żeby mieć zajęcie każdego dnia. W taką pogodę raz przewrócona trawa nie zdążyłaby wyschnąć. Wracano więc do tego samego pokosu codziennie. [72](https://bibliotekacyfrowa.eu/Content/6273/Image001.pdf#page=8)
+
+### Od łąki do komisji rolnictwa
+
+Siedem lat później korespondent gminnego pisma mógł przedstawić Zdzisława Kozioła w kilku słowach. Gospodarował z rodziną w Nadziejewie. Jako radny zasiadał w Komisji Rolnictwa i Ochrony Środowiska. W jesiennym numerze „Głosu Czarnego” wieś wróciła przy okazji wyborów sołtysów. W wyliczeniu ośmiu sołectw Łoża i Wyczechy występują jeszcze razem. [73](https://bibliotekacyfrowa.eu/Content/51240/29124.pdf#page=6) [74](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7)
+
+Na dożynkach opisanych we wrześniu 1995 roku Z. Kozioł z Nadziejewa i B. Trzebiatowska z Krzemieniewa pełnili honory starostów. W tej samej relacji Zdzisław Kozioł figuruje wśród trzech osób wyróżnionych tytułem honorowego obywatela gminy. Marian Nowak otwiera listę laureatów konkursu wiedzy o rolnictwie, obok Haliny Bodnar z Bińcza i Jana Radzikowskiego z Domisławia. Za wystawę rękodzieła pierwszą nagrodę dostało Nadziejewo, a drugą Sokole. [75](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
+
 ### Stoły, drogi i pokaz wideo
 
 Na dożynkach w Czarnem w 1986 roku własne stoisko miały gospodynie z Nadziejewa. Wśród stołów kilku wsi reporter oglądał hafty, wełniane swetry, warzywa i owoce. Dwa lata później urzędowy spis dróg połączył Nadziejewo z fermą we Wronkowie, Sokołem oraz przez Janowiec z Zadębiem. 31 maja 1989 roku Głos Pomorza zaprosił dzieci do świetlicy wiejskiej na bezpłatny pokaz wideo następnego dnia o jedenastej. Za zaproszeniem stali kandydujący do Sejmu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
@@ -249,6 +325,18 @@ Na dożynkach w Czarnem w 1986 roku własne stoisko miały gospodynie z Nadzi
 ## 1990–2026 · Co się stało z czterema pucharami?
 
 W 2001 roku Nadziejewo miało cztery turniejowe puchary, jeden sklep i zamkniętą świetlicę. Można dziś zapytać, gdzie stoją trofea. Zachował się podpis pod zdjęciem z wręczenia jednego z nich. Obok starosty człuchowskiego Aleksandra Gappy stoi sołtys Zdzisław Orzłowski. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4)
+
+### Dwie drogi przez Wronkowo
+
+Kto pamięta, że do Wronkowa jeździło się do zakładu, a kto jeździł do fermy? W spisie dróg z 1988 roku pod numerem porządkowym 20 znajdziemy zakład rolny, do którego prowadziła droga od szosy nr 202 w stronę szosy nr 201. Dwa wiersze niżej figuruje inny odcinek. Zaczynał się przy szosie nr 201, biegł przez fermę i kończył się w Nadziejewie. [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+![Zakład i ferma we Wronkowie](assets/ferma88.jpg)
+
+Dwa wpisy o Wronkowie oraz początek drogi z Nadziejewa do Sokola. W wykazie dróg tej ostatniej przypisano numer 39 06 110 Z. [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+### Książki na miejscu
+
+A gdyby ktoś zapamiętał z dzieciństwa wyprawę do Nadziejewa po książkę? Jesienią 1989 roku miejscowa wypożyczalnia była jednym z czterech punktów bibliotecznych gminy. Pozostałe działały w Sierpowie, Krzemieniewie i Bińczu. W pobliskich Wyczechach czytelnicy mieli do dyspozycji filię, którą prowadziła Anna Strzałek. Gdzie dokładnie oddawało się książki w samym Nadziejewie, tego z gazety się nie dowiemy. [76](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
 
 ### Cmentarze przy szosie i wśród pól
 
@@ -267,6 +355,16 @@ W lipcu 2000 roku na przetarg w Przechlewie wystawiono 34,5618 ha w obrębie 
 Tylu najmłodszych zawodników wymagał skład reprezentacji opisany w 2001 roku. W Krzemieniewie Nadziejewo wygrało pięć z dwunastu konkurencji. Sołtys martwił się, czy w przyszłości zbierze drużynę. Sprzedawczyni pamiętała wakacje, gdy za pieniądze z jagód można było wyposażyć dzieci do szkoły i spłacić zakupy na kredyt. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4)
 
 W 2002 roku organizację przejął Domisław. Grażyna Jastrzębowska tłumaczyła, że zwycięzcom sprzed roku brakowało warunków do przyjęcia gości. Nadziejewo zajęło drugie miejsce. W 2003 roku wygrało w Bińczu, a w 2004 roku gościło dożynki u siebie i ponownie zwyciężyło. Najpiękniejszy wieniec przyjechał wtedy z Sokola. [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) [49](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) [50](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5)
+
+### Janowiec zostaje w wykazie
+
+We wrześniu 2001 roku „Dziennik Człuchowski” zaliczył Nadziejewo i Wyczechy do wsi całkowicie skanalizowanych. To ocena podana w relacji z gminy. Osobną sprawą są daty przyłączenia poszczególnych domów i to, jak daleko poza zwartą zabudowę sięgała wówczas sieć. [77](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
+
+W statucie uchwalonym w listopadzie 2007 roku obok Nadziejewa znajdziemy Grabowiec, Wierzbnik, Wronkowo i Janowiec. Połóżmy obok siebie oba wykazy, z 1948 i 2007 roku. Z leśniczówek wymienionych tuż po wojnie powtarza się Janowiec. Dzisiejszy czytelnik może w ten sposób prześledzić losy nazwy przez prawie sześćdziesiąt lat, choć zmieniły się zarówno sąsiednie pozycje w spisie, jak i zadania wiejskich władz. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
+
+![Pięć nazw jednego sołectwa](assets/nad07.jpg)
+
+Załącznik nr 10 do uchwały z 21 listopada 2007 r. Zasięg sołectwa określa § 1 ust. 2. [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
 
 ### Świetlica otwiera się na nowo
 
@@ -318,9 +416,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 1776** — Przekaz o nauczycielu Kretschmerze. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
+**1821–1936** — Akta dotyczące napraw kościoła w Hansfelde. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
 **1822** — Podział gruntów, wspólne łąki i pastwiska. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
 **1840** — Wydzielenie Wronkowa i Wierzbnika. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+**1844–1878** — Najstarsza z trzech teczek szkolnych w wykazie. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 **1868** — Publikacja podręcznika Jacobsona. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
 
@@ -330,11 +432,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — 110 uczniów i jeden nauczyciel w wykazie szkół. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
+**1892** — Franz Dogs na liście uczniów w Debrznie. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
+
+**1896** — W klasie Quinta Walter Dogs z Hansfelde. [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12)
+
+**1897–1921** — Dzierżawa gruntów parafii w aktach z Piły. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**1 II 1901** — Walther Dogs i Hugo Nitz w składzie klasy UI. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
+
 **1903** — Walter Dogs z maturą w Szczecinku. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
 
 **1904** — Wiadomość o telegrafie i publicznym telefonie. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
 
 **1927** — 39 uczniów w szkole w powiecie Schlochau. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+
+**7 IV 1927** — Dołączenie 3,3421 ha z Wyczech. [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **1934–1935** — Mapa wsi, pól i kolei na arkuszu Ruthenberg. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
 
@@ -342,21 +454,53 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Nadziejewo w dwóch wykazach urzędowych. [36](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5)
 
+**5 VIII 1948** — Wieś, dwa majątki, dwie leśniczówki, kolonia i wybudowanie. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
 **1954** — W gromadzie Wyczechy. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **1960** — Wpis do rejestru zabytków. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
 
+**6 X 1969** — Zapowiedź przerwy w dostawie prądu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
+
 **1970** — PGR, gospodarstwa indywidualne i 437 mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**29 IX 1971** — Uchwała o połączeniu gromad. [40](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 **1972** — Uchwała o utworzeniu gminy Czarne. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+**1986** — Stoisko gospodyń na dożynkach w Czarnem. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
+
+**II 1986** — Wiadomość o zebraniu kółka rolniczego. [71](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
+
+**9 VI 1987** — Rozmowa z sołtysem nad rowem w czasie sianokosów. [72](https://bibliotekacyfrowa.eu/Content/6273/Image001.pdf#page=8)
+
+**11 VII 1988** — Dwie trasy przez Wronkowo w wykazie dróg. [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
 **1989** — Zapowiedź pokazu wideo dla dzieci. [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
+
+**X 1989** — Biblioteka wymienia punkt wypożyczania w Nadziejewie. [76](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
 
 **1992** — Inwentaryzacja cmentarza przy szosie. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
 
 **1994** — Poczta w Wyczechach i jej doręczyciel. [45](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
+**30 III 1994** — Sylwetka radnego Zdzisława Kozioła. [73](https://bibliotekacyfrowa.eu/Content/51240/29124.pdf#page=6)
+
+**26 X 1994** — Nadziejewo w relacji z wyborów w sołectwach. [74](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7)
+
+**13 IX 1995** — Gazeta ogłasza wyniki konkursów dożynkowych. [75](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
+
+**VII 2000** — Ogłoszenie o sprzedaży działki 303/2. [46](https://bibliotekacyfrowa.eu/Content/32734/34349-0001.pdf#page=14)
+
 **2001–2004** — Turnieje od Krzemieniewa po własne dożynki. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4) [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) [49](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) [50](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5)
+
+**14 IX 2001** — Prasowa informacja o kanalizacji. [77](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
+
+**30 X 2002** — Zapis o losach Agnes Peters. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+**VIII 2006** — Z Kanady przychodzi prośba o zdjęcia wsi. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+**21 XI 2007** — W statucie sołectwa wymieniono pięć miejscowości. [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
 
 **2021** — Powołanie klubu Senior+. [55](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html)
 
@@ -425,6 +569,20 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Jerzy Terechów** — Wspomnienie o głazie
 
 **Mariusz Birosz** — Pomysł tablicy
+
+**Franz Dogs** — Uczeń w Debrznie · 1892
+
+**Hugo Nitz** — Kolega szkolny Walthera · 1901
+
+**Luise z domu Raske i Walter Pawlaczyk** — Rodzice Moniki · zapis z Kanady
+
+**Karl Stolpmann** — Poszukiwania rodziny · 2006
+
+**Zdzisław Kozioł** — Sołtys w 1987 r., później radny
+
+**Anna Strzałek** — Filia biblioteki w Wyczechach · 1989
+
+**Marian Nowak** — Dożynki · 1995
 
 ### Gdzie szukać śladów rodziny?
 
@@ -501,6 +659,10 @@ Die katholische Filialkirche St. Andreas wurde 1753 erbaut und am 17. November 1
 Im Schulverzeichnis von 1927 folgen drei Orte namens Hansfelde unmittelbar aufeinander. Nur Nr. 154 gehört zum Kreis Schlochau. Die Schule zählte 39 Kinder. In den Berichten des Gymnasiums in Neustettin begegnen uns ein Schüler namens Schülke und der Abiturient Walter Dogs. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) [23](https://kpbc.umk.pl/Content/235387/1678_Neustettin_programm_1895_001.pdf#page=43) [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
 
 Während des Zweiten Weltkriegs mussten auf den Höfen Zwangsarbeiter arbeiten. Nach Kriegsende veränderten Flucht, Vertreibung und die Ankunft polnischer Familien das Dorf. 1947 wurde der polnische Ortsname Nadziejewo amtlich veröffentlicht. Im alten Gästebuch des Heimatkreises erinnert ein Beitrag an die Flucht von Agnes Peters. 2006 bat die 1942 in Hansfelde geborene Monika Wiseman aus Kanada um Bilder ihres Geburtsortes. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) Die polnischen Berichte über den Ort erzählen auch vom Staatsgut, vom Dorfwettbewerb und vom heutigen Seniorenklub. [1](https://czarne.pl/solectwo-nadziejewo.html) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5) [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4) [55](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html)
+
+Die Schülerlisten aus Preußisch Friedland nennen Franz Dogs im Schuljahr 1891/92 und Walter Dogs zu Ostern 1896. In der Klassenliste des Gymnasiums in Neustettin vom 1. Februar 1901 steht die Schreibweise Walther. Die abgebildeten Ausschnitte ermöglichen den Vergleich mit dem Druck. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
+
+Am 9. Juni 1987 traf ein Berichterstatter bei der Heuernte in Nadziejewo den Ortsvorsteher Zdzisław Kozioł. Im September 1995 berichtete die Lokalzeitung über seine Rolle beim Erntedankfest in Czarne. [72](https://bibliotekacyfrowa.eu/Content/6273/Image001.pdf#page=8) [75](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
 
 ## Źródła i opracowania
 
@@ -689,6 +851,57 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 61. [Biuletyn Szadkowski, materiały o dochodach i czynszach](https://repozytorium.uni.lodz.pl/bitstream/handle/11089/38791/8346-Tekst_artykulu-21587-1-10-20200927.pdf?isAllowed=y&sequence=1#page=4) · PL  
    Przypis 6, obraz 4. Przeliczenie florena na trzydzieści groszy w nowożytnym polskim systemie pieniężnym. Tylko do rachunku z 1570 r. — Przelicznik · XII 2026
 
+62. [Progymnasium zu Pr. Friedland, Schuljahr 1891/92](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) · DE  
+   Debrzno, 1892. Obraz 8. W prawej kolumnie pod nagłówkiem Unter-Tertia figuruje Franz Dogs z Hansfelde. KPBC. — Odczyt ze skanu · XII 2026
+
+63. [Königliches Progymnasium zu Pr. Friedland, Ostern 1896](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) · DE  
+   Obraz 12. Prawa kolumna, Quinta. Druk wskazuje na Dogs, choć tekst rozpoznany automatycznie podaje Bogs. KPBC. — Odczyt ze skanu · XII 2026
+
+64. [Königliches Fürstin-Hedwig-Gymnasium zu Neustettin, Programm Nr. 155](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60) · DE  
+   Szczecinek 1902, s. 58, obraz 60. Część D, data w nagłówku 1 II 1901, klasa UI, zapis Walther Dogs. KPBC. — Odczyt ze skanu · XII 2026
+
+65. [Kościół w Hansfelde, seria 55/907/0/2.2.2.5](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Archiwum Państwowe w Poznaniu, Oddział w Pile. Jednostki 8999–9003 obejmują m.in. remonty, sprawy parafii, rachunki i dzierżawę ziemi. W wykazie brak skanów. — Opis archiwalny · XII 2026
+
+66. [K.-D. Kreplin, Gemeindeseelenlisten und Ortspläne, Ost-Dok 3](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) · AKTA  
+   S. 49, Kreis Schlochau, wiersz 33. Jedna lista, bez zaznaczonego planu. Wykaz udostępnia Pommerscher Greif. Treści samej listy nie ustalono. — Opis archiwalny · XII 2026
+
+67. [Szczeciński Dziennik Wojewódzki, nr 13, poz. 103, 5 VIII 1948 r.](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) · PL  
+   Obwieszczenie wojewody z 1 VII. Obraz 18, gmina wiejska Łoża, gromada nr 8. Wykaz polskich i dawnych niemieckich nazw. — Odczyt ze skanu · XII 2026
+
+68. [Starostwo Powiatowe w Człuchowie, 27/794/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76960) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. Sygn. 12–28 dotyczą m.in. zmian nazw, 39–43 wykazów ludności, 44–52 m.in. powojennych migracji. Opis 55 jednostek bez skanów. — Opis archiwalny · XII 2026
+
+69. [Gmina wiejska Łoża, 27/804/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. 76 jednostek z lat 1946–1954, w tym zestawienia według gromad. Opis zespołu bez skanów. — Opis archiwalny · XII 2026
+
+70. [Prezydium Gromadzkiej Rady Narodowej w Wyczechach, 27/772/0](https://www.szukajwarchiwach.gov.pl/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=13&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=60&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. W wykazie zespołów 85 jednostek z lat 1955–1971. Wyszukaj sygnaturę 27/772/0. — Opis archiwalny · XII 2026
+
+71. [„Głos Pomorza”, 13 II 1986 r.](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) · PL  
+   S. 8. Informacja z gminy Czarne o zebraniach kółek rolniczych. Nadziejewo w wykazie. Opis dyskusji dotyczy Bińcza. — Tekst cyfrowy numeru · XII 2026
+
+72. [Dobiega końca koszenie łąk, „Głos Pomorza”, 12 VI 1987 r.](https://bibliotekacyfrowa.eu/Content/6273/Image001.pdf#page=8) · PL  
+   S. 8. Relacja z objazdu gminy 9 czerwca i rozmowa na łące z sołtysem Zdzisławem Koziołem. — Tekst cyfrowy numeru · XII 2026
+
+73. [„Głos Czarnego”, 30 III 1994 r.](https://bibliotekacyfrowa.eu/Content/51240/29124.pdf#page=6) · PL  
+   S. 6. Sylwetki radnych. Zdzisław Kozioł, gospodarstwo rodzinne i komisja rolnictwa. — Tekst cyfrowy numeru · XII 2026
+
+74. [„Głos Czarnego”, 26 X 1994 r.](https://bibliotekacyfrowa.eu/Content/27362/29327-0001.pdf#page=7) · PL  
+   S. 7. Zebrania wiejskie i wybory sołtysów. Osiem wymienionych wsi sołeckich. — Tekst cyfrowy numeru · XII 2026
+
+75. [„Głos Czarnego”, 13 IX 1995 r., s. 6](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6) · PL  
+   Dodatek do „Głosu Słupskiego”. Notatka „Witaj szkoło!” oraz relacja z dożynek. Osobne zestawienia wyników konkursów. — Tekst cyfrowy numeru · XII 2026
+
+76. [„Głos Pomorza”, wydanie z 21–22 X 1989 r.](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11) · PL  
+   S. 11. Placówki biblioteczne w gminie Czarne. Wykaz punktów wypożyczania i informacja o filii w Wyczechach. — Tekst cyfrowy numeru · XII 2026
+
+77. [Więcej światła, „Dziennik Człuchowski”, 14 IX 2001 r.](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3) · PL  
+   S. 3. W części o gminie Czarne dziennikarz wymienia Nadziejewo i Wyczechy jako miejscowości z kanalizacją. — Tekst cyfrowy numeru · XII 2026
+
+78. [Uchwała Rady Miejskiej w Czarnem nr XII/79/07 z 21 XI 2007 r.](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77) · PL  
+   Dz. Urz. Woj. Pomorskiego nr 34 z 8 V 2008 r., poz. 1051. Załącznik nr 10, § 1 ust. 2 na s. 3569 (obraz 77). Źródło historyczne. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Ilustracja na okładce powstała z pomocą AI na podstawie zdjęcia Andrzeja Remusa z 2011 roku. Krajobraz i postać są wyobrażone. Fotografia i ilustracja są dostępne na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Zobacz zdjęcie źródłowe. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Ilustracja na okładce powstała z pomocą AI na podstawie zdjęcia Andrzeja Remusa z 2011 roku. Krajobraz i postać są wyobrażone. Fotografia i ilustracja są dostępne na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Zobacz zdjęcie źródłowe. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
