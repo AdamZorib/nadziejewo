@@ -38,9 +38,21 @@ W opisie pogranicza księstwa słupskiego i komturstwa człuchowskiego obok ry
 
 Fragment dokumentu 4 w edycji W. Długokęckiego i R. Simińskiego, s. 187. Świadków z obu wsi identyfikują przypisy 23 i 24. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
 
+### Tworkowski, Knutowie i Górski
+
+Zanim wieś przejął król polski, okolicę zniszczyły wojny zakonu. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię człuchowską. We wsiach zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Ile w Nadziejewie, historyk Karl Kasiske nie podaje. [121](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
+Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W 1484 roku Kazimierz Jagiellończyk zapisał 200 florenów na Czarnem Jerzemu Tworkowskiemu. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+
+3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Nadziejewo, Domisław i Sokole. 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. W opracowaniach gminy dożywocie nosi datę 1499. Według tych wpisów była to dopiero zgoda na wykup. Nadziejewo zapisano tu jako *Hamersfelt*, a trzy lata później jako *Hannusfelth*. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
+Knutowie mogli te dobra stracić. W lutym 1503 roku zgodę na ich wykupienie dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał, bo 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie. Król dopisał mu na nich 100 florenów węgierskich za wierną służbę. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
+W czerwcu 1503 roku Knutowie dostali też zgodę na wykup młyna pod Czarnem i na odbudowę drugiego. Wpis wspomina przy tym Wronkow Młyn, stojący blisko miasta nad rzeką Czarną. Czy dzisiejsze Wronkowo ma od niego nazwę, nie wiemy. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
 ### Dwie karczmy i jeden rzemieślnik
 
-Po pokoju toruńskim z 1466 roku wieś należała do dóbr królewskich starostwa hamersztyńskiego. W 1499 roku występuje wśród wsi oddanych w dożywotnią dzierżawę Kasprowi Knutowi. W XVI wieku mieszkańcy uprawiali len i zakładali sady wiśniowe. Sołtysi mieli przewozić miód do Gdańska. [1](https://czarne.pl/solectwo-nadziejewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+Po pokoju toruńskim z 1466 roku wieś należała do dóbr królewskich starostwa hamersztyńskiego. W 1499 roku występuje wśród wsi, które miał przejąć Kasper Knut. W XVI wieku mieszkańcy uprawiali len i zakładali sady wiśniowe. Sołtysi mieli przewozić miód do Gdańska. [1](https://czarne.pl/solectwo-nadziejewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 W rejestrze z 1570 roku *Hanszweldt* sąsiaduje na papierze z Sokołem i Domisławiem. Z siedemdziesięciu łanów cztery przypadały plebanowi, trzydzieści jeden zapisano przy folwarku razem z pustkami, a trzydzieści pięć jako osiadłe. Zapisano też dwie karczmy dziedziczne i rzemieślnika. Wydawca w przypisie podał „Stary Dwór, Janpole”. Słownik nazw miejscowych wiąże ten konkretny wpis z Nadziejewem. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
 
@@ -584,6 +596,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1382–1405** — Bartnicy zaprzysięgają przebieg granicy. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
 
+**3 V 1499** — Kasper Knut może wykupić wieś od Jerzego Tworkowskiego. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+
+**15 VI 1502** — Nadziejewo w dożywociu Kaspra i Piotra Knutów. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
+**9 XII 1504** — Król dopisuje Knutowi 100 florenów na mieście i trzech wsiach. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
 **1570** — Rejestr poborowy podaje 70 łanów. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 **1585** — Christoph Crüger, pierwszy znany pastor. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up)
@@ -782,7 +800,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Heinrich von Grobitz** — Komtur · 1374
 
-**Kasper Knut** — Dzierżawa · 1499
+**Kasper i Piotr Knutowie** — Dzierżawcy · 1499–1504
+
+**Jerzy Tworkowski** — Zapis na Czarnem · 1484–1499
+
+**Piotr Górski** — Dzierżawca Człuchowa · 1503
 
 **Feliks Konarski** — Starosta · 1570
 
@@ -1307,6 +1329,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up) · DE  
    S. 383, wykaz nauczycieli, nr 56: „Friedrich Draheim, Hansfelde, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
+
+119. [Teodor Wierzbowski, Matricularum Regni Poloniae summaria, cz. 2](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) · PL  
+   Warszawa 1907. Poz. 1391 i 1392 (s. 87, 3 i 4 maja 1499 r.), poz. 460 (s. 27, zapis z 1484 r. odnowiony 23 listopada 1494 r.), poz. 1562 (s. 97, 5 czerwca 1501 r.). Streszczenia wpisów Metryki Koronnej po łacinie. Rękopisu nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+120. [Teodor Wierzbowski, Matricularum Regni Poloniae summaria, cz. 3](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up) · PL  
+   Warszawa 1908. Poz. 566 (s. 37, 15 czerwca 1502 r.), poz. 691 (s. 45, 10 lutego 1503 r.), poz. 808 (s. 51, 13 czerwca 1503 r., młyny), poz. 1897 (s. 121, 9 grudnia 1504 r.). Streszczenia po łacinie. Rękopisu nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+121. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
+   Elbing 1937. S. 45–46, wojna i pustki. Autor nie podaje sygnatury protokołu z 1437 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
