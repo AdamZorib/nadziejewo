@@ -146,6 +146,8 @@ Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już 
 
 Jesienią 1824 roku sąd patrymonialny państwa Hammerstein wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
 
+Podobnych ogłoszeń było więcej. Na 4 marca 1841 roku wyznaczono licytację gospodarstwa nr 17 we wsi, z majątku zadłużonego Christopha Königa. Liczyło 130 mórg, czyli około 33 hektarów, a wyceniono je na 611 talarów. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
+
 W marcu 1839 roku urząd w Człuchowie ogłosił, że odda w wieczystą dzierżawę gospodarstwo należące do parafii. Były to pola, łąki i pastwiska, razem ponad 279 mórg magdeburskich, bez żadnych budynków. Po przeliczeniu wychodzi około 71 hektarów. Mniej więcej tyle miały cztery włóki, które plebanowi przyznano w 1374 roku i które zapisuje jeszcze rejestr z 1570 roku. Czy to ta sama ziemia, ogłoszenie nie mówi. Przeliczenie jest nasze. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 ![Kościelne gospodarstwo bez budynków](assets/pfarr1839.webp)
@@ -613,6 +615,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1839** — Ziemia parafii do oddania w wieczystą dzierżawę. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up)
 
 **1840** — Wydzielenie Wronkowa i Wierzbnika. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+**4 III 1841** — Termin licytacji gospodarstwa Christopha Königa. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
 
 **1841** — Livonius w imieniu dworu w Czarnem spiera się o pastwisko. [109](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up)
 
@@ -1286,6 +1290,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up) · PL  
    Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, gmina Łoża, obwód z siedzibą w Wyczechach. — Odczyt ze skanu · XII 2026
+
+116. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up) · DE  
+   Poz. 14. Ogłoszenie sądu patrymonialnego państwa Hammerstein z 20 XI 1840 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
