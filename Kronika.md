@@ -452,6 +452,12 @@ Po reformie kolejne dokumenty trafiały do Wyczech. Z działalności prezydium 
 
 ### Od Łoży przez Wyczechy do Czarnego
 
+Nazwy z tego wykazu przetrwały krótko. Od stycznia 1950 roku Frankowo, dawny Franzenhof, było urzędowo Wierzbnikiem. Idaszów, dawny Idashof, został Wronkowem, a Janowski Młyn nazwano Zapaść. Pod nazwami Wierzbnik i Wronkowo oba miejsca znamy do dziś. [114](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+
+Latem 1947 roku powiat podzielono na cztery okręgi kominiarskie. Nadziejewo przydzielono do trzeciego, razem z Czarnem i Białym Borem. Według cennika starosty kominiarz miał przychodzić do domów raz w miesiącu. Za niewpuszczenie go groziła kara do 10 000 złotych. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) [113](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up)
+
+Przed wyborami do Sejmu w 1952 roku mieszkańcom Nadziejewa wyznaczono lokal w Wyczechach, w siedzibie zespołu PGR. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
+
 Do 1954 roku wieś znajdowała się w gminie Łoża z siedzibą w Biskupnicy. Po reformie nowa gromada Wyczechy złączyła pięć dotychczasowych gromad. Oprócz Nadziejewa i Wyczech znalazły się w niej Raciniewo, Łoża i Zalesie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 ![Siedziba rady w Wyczechach](assets/gromada54.webp)
@@ -678,7 +684,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Nadziejewo w dwóch wykazach urzędowych. [36](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5)
 
+**27 VII 1947** — Wieś w jednym okręgu kominiarskim z Czarnem. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up)
+
 **5 VIII 1948** — Wieś, dwa majątki, dwie leśniczówki, kolonia i wybudowanie. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+**I 1950** — Frankowo zostaje Wierzbnikiem, Idaszów Wronkowem. [114](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
 
 **1954** — W gromadzie Wyczechy. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -1264,6 +1274,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Thorner Presse, nr 62 z 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up) · DE  
    Rubryka „Erledigte Schulstellen”: „Stelle an der Schule zu Hansfelde, evangelisch, Kreisschulinspektor Lettau-Schlochau”. — Odczyt ze skanu · XII 2026
+
+112. [Szczeciński Dziennik Wojewódzki, nr 10 z 15 VIII 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) · PL  
+   Poz. 80, zarządzenie wojewody z 27 VII 1947 r. o podziale powiatu człuchowskiego na okręgi kominiarskie. — Odczyt ze skanu · XII 2026
+
+113. [Szczeciński Dziennik Wojewódzki, nr 13 z 20 XI 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up) · PL  
+   Poz. 116, s. 380–381, zarządzenie starosty człuchowskiego z 22 X 1947 r. o opłatach i terminach czyszczenia kominów. — Odczyt ze skanu · XII 2026
+
+114. [Szczeciński Dziennik Wojewódzki, nr 11 z 5 VI 1950 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) · PL  
+   Ogłoszenie o zmianie nazw miejscowości. Trzy kolumny: nazwa dotychczasowa, nowa i niemiecka. — Odczyt ze skanu · XII 2026
+
+115. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up) · PL  
+   Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, gmina Łoża, obwód z siedzibą w Wyczechach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
