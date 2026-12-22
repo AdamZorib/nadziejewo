@@ -146,6 +146,20 @@ Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraim
 
 W Hansfelde był też właściciel szlachecki. Pruska lista z 1775 roku wymienia von Grudowskiego, bez imienia i wieku. Miał dobra sołeckie, po niemiecku *Schulzengut*. Obok stoi krótka uwaga: „nach Polen gegangen”, poszedł do Polski. Wydawca listy przypomina w przypisie, że sama wieś była królewska. Kiedy Grudowski wyjechał i kto przejął jego ziemię, nie wiemy. [106](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
+### Siedem włók sołtyskich
+
+O ziemi Grudowskiego mówią też wcześniejsze rejestry królewskiej kancelarii. 24 grudnia 1765 roku siedem włók sołtyskich „we wsi Hansfeld” dostał Jędrzej Grudowski, czyli Andrzej. Były wolne po ostatnim prawnym posiadaczu. To najpewniej ten sam Grudowski, którego zna pruska lista. Siedem wolnych włók miał przy sołectwie już przywilej dla wsi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Siedem włók dla Grudowskiego](assets/sig1765.webp)
+
+Wpis z 24 grudnia 1765 roku. Zaczyna się od słów „Siedm włok sołtyskich we wsi Hansfeld”, kończy „Jędrzeiowi Grudowskiemu dane”. Sigillata 30, k. 91. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
+Potem w rejestrze pojawia się ktoś inny. 18 lutego 1766 roku król potwierdził pierwotny krzyżacki przywilej na sołectwo w Hansfeld. Dla kogo, nie zapisano. 25 sierpnia król zachował przy sołectwie Samuela Grologa i jego następców. Nazwisko czytamy ze skanu, mogło brzmieć trochę inaczej. Pisarz dał mu określenie dla ludzi nieszlacheckich, „honestus”. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
+26 listopada 1766 roku Grolog i niejaki Klokzin dostali list żelazny, czyli królewską ochronę na czas dochodzenia praw w sądzie. Wsi przy nich nie podano. Możliwe, że Grolog i Grudowski spierali się o to samo sołectwo, ale wpisy tego nie mówią. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
+Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Na początku 1768 roku dostał zgodę, żeby odstąpić je Aleksandrowi Unruhowi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [161](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [162](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+
 ### Siedmioro dzieci Ottona Castnera
 
 Otto Samuel Castner urodził się w 1733 roku w Stepnicy nad Zalewem Szczecińskim. Był inspektorem dóbr, potem inspektorem magazynu w Kołobrzegu. W 1787 roku zapisano go jako *Köllmer und Lehnsmann zu Hansfelde bei Hammerstein*. Miał więc ziemię na prawie chełmińskim i jako lennik. [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
@@ -732,6 +746,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1753–1754** — Budowa i poświęcenie dzisiejszego kościoła. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
 
+**24 XII 1765** — Jędrzej Grudowski dostaje siedem włók sołtyskich. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
+**18 II 1766** — Król potwierdza krzyżacki przywilej na sołectwo. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
+**25 VIII 1766** — Samuel Grolog zachowany przy sołectwie. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
 **1772–1773** — Pruski kataster i pierwsze tropy rodzinne. [13](https://www.odessa3.org/collections/land/wprussia/)
 
 **1775** — Von Grudowski, właściciel dóbr sołeckich, „poszedł do Polski”. [106](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
@@ -956,7 +976,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Martin i Michel Dorau** — Kataster · 1772/73
 
-**von Grudowski** — Dobra sołeckie · 1775
+**Jędrzej (von) Grudowski** — Dobra sołeckie · 1775
+
+**Samuel Grolog** — Sołectwo · 1766
 
 **Catharina Wernerin** — Kataster · 1772/73
 
@@ -1592,6 +1614,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 159. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
    Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 33, punkt zbiórki odpadów w Nadziejewie. — Odczyt ze skanu · XII 2026
+
+160. [Metryka Koronna, Sigillata 30, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 91 i 178v, 24 XII 1765, siedem włók dla Jędrzeja Grudowskiego. K. 100, 18 II 1766, przywilej na sołectwo. K. 125v, 25 VIII 1766, i k. 133v, 26 XI 1766, Samuel Grolog. K. 4v, 14 XII 1764, starostwo dla Raczyńskiego. — Odczyt ze skanu · XII 2026
+
+161. [Metryka Koronna, Sigillata 31, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 55v, 7 II 1766, pozwolenie dla Kazimierza Raczyńskiego, starosty hamersztyńskiego, na wyrób towarów leśnych. — Odczyt ze skanu · XII 2026
+
+162. [Metryka Koronna, Sigillata 33, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 7, 30 I 1768, zgoda na odstąpienie starostwa hamersztyńskiego przez Kazimierza Raczyńskiego Aleksandrowi Unruhowi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
