@@ -572,7 +572,7 @@ Nazwy osad z wykazu z 1948 roku przetrwały krótko. Od stycznia 1950 roku Frank
 
 Latem 1947 roku powiat podzielono na cztery okręgi kominiarskie. Nadziejewo przydzielono do trzeciego, razem z Czarnem i Białym Borem. Według cennika starosty kominiarz miał przychodzić do domów raz w miesiącu. Za niewpuszczenie go groziła kara do 10 000 złotych. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) [113](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up)
 
-W maju 1951 roku wagi i odważniki z gminy Łoża, do której należało Nadziejewo, miano sprawdzać w Czarnem, od 21 do 23 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych lub areszt do sześciu tygodni. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+W maju 1951 roku wagi i odważniki z gminy Łoża, do której należało Nadziejewo, miano sprawdzać w Czarnem, od 21 do 23 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
 29 listopada 1951 roku Brązowy Krzyż Zasługi dostał Paweł Ławro, sołtys Nadziejewa. Nazwisko jest na liście odznaczonych w „Trybunie Ludu”. Krzyże przyznano „za patriotyczną postawę i wzorowe wykonanie obowiązków wobec państwa ludowego”. Czym dokładnie zasłużył się sołtys, gazeta nie pisze. [177](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up)
 
@@ -598,11 +598,11 @@ Dziennik urzędowy z lipca 1960 roku podaje więcej. Orzeczenie miało numer 277
 
 Gminny opis dla 1970 roku podaje 437 mieszkańców, 717 ha w posiadaniu PGR i 333 ha w rękach indywidualnych rolników. W latach siedemdziesiątych działały szkoła, kółko rolnicze, koło Związku Młodzieży Wiejskiej oraz Ludowy Zespół Sportowy. Mieszkańcy z pomocą władz wybudowali stadion. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
-Od 1 stycznia 1972 roku rolnicy indywidualni z gromady Wyczechy, w tym z Nadziejewa, mieli płacić niższy podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżkę dostały miejsca, w których wcześniej obowiązywały niższe dostawy zboża, ziemniaków i zwierząt rzeźnych. [184](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
-
 Spis dróg zakładowych według stanu z końca 1966 roku wymienia PGR Nadziejewo i PGR Idaszewo. Oboma dojazdami zarządzał PGR Idaszewo. To najpewniej dawny Idaszów, czyli Wronkowo. Urzędowo zmieniono tę nazwę już w 1950 roku, ale stara, jak widać, trzymała się dłużej. W spisie z końca 1971 roku jest już PGR Wronkowo. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [131](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
 Z Nadziejewa prowadziły w 1966 roku dwie drogi lokalne, jedna do Raciniewa i Janowca, druga do Domisławia. Pięć lat później w spisie zostało tylko połączenie przez Raciniewo do Łoży. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [130](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
+
+Od 1 stycznia 1972 roku rolnicy indywidualni z dotychczasowej gromady Wyczechy, w tym z Nadziejewa, mieli płacić niższy podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [184](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ![Dwie gromady w jedną](assets/gromada71.webp)
 
@@ -940,7 +940,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 IX 1971** — Uchwała o połączeniu gromad. [40](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
-**1 I 1972** — Niższy podatek gruntowy w gromadzie Wyczechy. [184](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+**1 I 1972** — Niższy podatek gruntowy dla dotychczasowej gromady Wyczechy. [184](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 **1972** — Uchwała o utworzeniu gminy Czarne. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -1120,7 +1120,7 @@ W wykazie katolickich metryk z Czarnego są księgi chrztów, ślubów i pogrz
 
 Z księgami ewangelickimi jest gorzej. Według serwisu Westpreussen.de starsze spłonęły w 1755 roku, a późniejsze prawdopodobnie przepadły w czasie drugiej wojny światowej. [98](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=613)
 
-Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Wyczechy, do której należało Nadziejewo, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi były wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [181](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Wyczechy. [183](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
+Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Wyczechy, do której należało Nadziejewo, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi miały być wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [181](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Wyczechy. [183](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 W Pile są trzy tropy do historii szkolnej. W zespole 55/907/0, w serii 2.1.2.5, znajdziesz teczki 5572 o szkole w latach 1844–1878, 5573 o budynkach z lat 1884–1930 i 5574 o organizacji nauki i nauczycielach z lat 1850–1927. W sieci sprawdzono opisy. Zawartość teczek wymaga odrębnej kwerendy. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
