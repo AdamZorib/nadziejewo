@@ -122,11 +122,13 @@ W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol R
 
 Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Poprzednia wojna też mogła się do niego przyczynić, ale dokumentu o samym folwarku nie mamy. Po potopie zostało pięć gospodarstw chłopskich, a według przywołanej przez gminę lustracji z 1664 roku ziemia folwarczna nadal leżała odłogiem. W wykazie powinności ocalały dwie podróże do Gdańska, jedna z miodem, druga z wełną. [1](https://czarne.pl/solectwo-nadziejewo.html) Rękopisy lustracji z 1664 i 1765 roku opisano w 1917 roku w katalogu warszawskiego archiwum skarbowego. Ich kart o starostwie hamersztyńskim jeszcze nie czytaliśmy. [126](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
 
-W XVIII wieku trzeba było ustalić, gdzie kończą się grunty wsi. 3 listopada 1722 roku król wyznaczył komisję do wytyczenia granicy między królewskim „Hansfeld” w starostwie hamersztyńskim a sąsiednią Łożą, zapisaną jako „Losen”. Komisja miała też zająć się gruntem przy młynie „Frankenmühl”. Był to grunt królewski. Już w lipcu 1720 roku król wyznaczył komisję, która miała oddzielić go od Łoży. [169](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) Łożę miał najpewniej podpułkownik królewski de Manteuffel Kiełpiński, bo jego nazwisko stoi przy tych dobrach. Wyniku prac komisji nie znamy. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
-
 ## 1700–1822 · Dzwon, który ma dwie daty
 
 Najstarszy z dokładnie datowanych przez konserwatorkę elementów wyposażenia kościoła jest starszy od samego budynku. To antepedium z 1720 roku, ozdobna osłona przodu ołtarza wykonana z kurdybanu, czyli dekorowanej skóry. W galerii Narodowego Instytutu Dziedzictwa można je obejrzeć z bliska. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
+
+### Granica z Łożą
+
+W XVIII wieku trzeba było ustalić, gdzie kończą się królewskie grunty, a zaczyna sąsiednia Łoża. 5 lipca 1720 roku król wyznaczył komisję, która miała oddzielić od Łoży grunt królewskiego młyna „Frankenmil”. [169](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) 3 listopada 1722 roku wyznaczył następną. Miała wytyczyć granicę między królewskim „Hansfeld” w starostwie hamersztyńskim a Łożą, zapisaną jako „Losen”, i też zająć się gruntem przy młynie, tym razem zapisanym jako „Frankenmühl”. Łożę miał najpewniej podpułkownik królewski de Manteuffel Kiełpiński, bo jego nazwisko stoi przy tych dobrach. Wyniku prac komisji nie znamy. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
 ### Jak czytać drewniane ściany
 
@@ -140,17 +142,15 @@ Narodowy Instytut Dziedzictwa datuje świątynię na **1753** i tak odczytuje r
 
 ### Domy zapisane w pruskim katastrze
 
-W 1766 roku Stanisław August miał potwierdzić przywileje mieszkańców. Po pierwszym rozbiorze opis gminny wymienia po sześć gospodarstw czynszowych i szarwarkowych. Pierwsze płaciły czynsz, na drugich ciążyła praca na rzecz zwierzchności. Łukasz Sikorra podaje dla roku 1773 liczbę 210 mieszkańców, wszystkich wyznania ewangelickiego. Jest to informacja z opracowania, osobna od indeksu katastru. [1](https://czarne.pl/solectwo-nadziejewo.html) [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
+Według gminnej historii w 1766 roku Stanisław August potwierdził przywileje mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html) Może chodzi o wpis z 18 lutego 1766 roku. Król potwierdził wtedy stary krzyżacki przywilej na sołectwo, czyli dokument, który dawał sołtysowi ziemię i prawa. To nasze przypuszczenie. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) Po pierwszym rozbiorze opis gminny wymienia po sześć gospodarstw czynszowych i szarwarkowych. Pierwsze płaciły czynsz, na drugich ciążyła praca na rzecz zwierzchności. Łukasz Sikorra podaje dla roku 1773 liczbę 210 mieszkańców, wszystkich wyznania ewangelickiego. Jest to informacja z opracowania, osobna od indeksu katastru. [1](https://czarne.pl/solectwo-nadziejewo.html) [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
 
 W indeksie Reubena Drefsa wyszukanie samego słowa *Hansfelde* prowadzi również w okolice Wałcza. Dla naszej wsi muszą się zgadzać kolejne pola *Hammerstein* i *Schlochau*. W tak wybranym zestawie jest 41 wierszy. Powtarza się wpis Michel Werner, w dwóch miejscach zamiast imienia widnieje pytajnik. Liczba wierszy nie daje pewnej liczby gospodarstw. [13](https://www.odessa3.org/collections/land/wprussia/) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt)
 
 Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraima, Catharinę Wernerin i wdowę zapisaną jako Fetkenauerin. Indeks informuje, że na mikrofilmie można szukać także rubryk dotyczących dzieci i służby. Tych rubryk w internetowym wykazie nazwisk nie zamieszczono. [14](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [13](https://www.odessa3.org/collections/land/wprussia/)
 
-W Hansfelde był też właściciel szlachecki. Pruska lista z 1775 roku wymienia von Grudowskiego, bez imienia i wieku. Miał dobra sołeckie, po niemiecku *Schulzengut*. Obok stoi krótka uwaga: „nach Polen gegangen”, poszedł do Polski. Wydawca listy przypomina w przypisie, że sama wieś była królewska. Kiedy Grudowski wyjechał i kto przejął jego ziemię, nie wiemy. [106](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
-
 ### Siedem włók sołtyskich
 
-O ziemi Grudowskiego mówią też wcześniejsze rejestry królewskiej kancelarii. 24 grudnia 1765 roku siedem włók sołtyskich „we wsi Hansfeld” dostał Jędrzej Grudowski, czyli Andrzej. Były wolne po ostatnim prawnym posiadaczu. To najpewniej ten sam Grudowski, którego zna pruska lista. Siedem wolnych włók miał przy sołectwie już przywilej dla wsi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+W rejestrach królewskiej kancelarii zapisano, kto miał dostać ziemię sołtysa. 24 grudnia 1765 roku siedem włók sołtyskich „we wsi Hansfeld” dostał Jędrzej Grudowski, czyli Andrzej. Były wolne po ostatnim prawnym posiadaczu. Siedem wolnych włók miał przy sołectwie już przywilej dla wsi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Siedem włók dla Grudowskiego](assets/sig1765.webp)
 
@@ -160,7 +160,9 @@ Potem w rejestrze pojawia się ktoś inny. 18 lutego 1766 roku król potwierdzi
 
 26 listopada 1766 roku Grolog i niejaki Klokzin dostali list żelazny, czyli królewską ochronę na czas dochodzenia praw w sądzie. Wsi przy nich nie podano. Możliwe, że Grolog i Grudowski spierali się o to samo sołectwo, ale wpisy tego nie mówią. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
 
-Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Na początku 1768 roku dostał zgodę, żeby odstąpić je Aleksandrowi Unruhowi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [161](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [162](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci poprzedniego starosty, Weyhera. Na początku 1768 roku dostał zgodę, żeby odstąpić je Aleksandrowi Unruhowi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [161](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [162](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+
+Pruska lista z 1775 roku wymienia w Hansfelde właściciela szlacheckiego, von Grudowskiego, bez imienia i wieku. To najpewniej ten sam, który dziesięć lat wcześniej dostał siedem włók. Miał dobra sołeckie, po niemiecku *Schulzengut*. Obok stoi krótka uwaga: „nach Polen gegangen”, poszedł do Polski. Wydawca listy przypomina w przypisie, że sama wieś była królewska. Kiedy Grudowski wyjechał i kto przejął jego ziemię, nie wiemy. [106](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
 
 ### Siedmioro dzieci Ottona Castnera
 
@@ -206,7 +208,7 @@ Urzędnicy w Kwidzynie oceniali wtedy, którym okolicom można ufać. Klucz ham
 
 Według gminnej historii w prywatnym domu pierwsze lekcje prowadziła kobieta. Nie podano jej imienia. Około 1776 roku uczyć miał Kretschmer, któremu powierzono 34 dzieci. Gdy poróżnił się z gospodarzami, ci nie dowieźli mu drewna na zimę. Po jego odejściu nauczanie przejął krawiec. To przekaz o początkach szkoły, którego nie potwierdzają jeszcze odnalezione akta z epoki. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
-W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali na własność połowę uprawianych gruntów, a łąki nad Czernicą i leśne pastwiska nadal użytkowali wspólnie. [1](https://czarne.pl/solectwo-nadziejewo.html)
+W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali na własność połowę uprawianych gruntów, a łąki nad Czernicą i leśne pastwiska nadal użytkowali wspólnie. [1](https://czarne.pl/solectwo-nadziejewo.html) Część ziemi przypadła dworowi. W 1830 roku wyznaczono licytację tej ziemi, podzielonej na działki, bo dobra były zadłużone. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
 ## 1824–1895 · Jak daleko sięgała wieś
 
@@ -214,33 +216,33 @@ W 1840 roku administracyjnie wydzielono Wronkowo i Wierzbnik. Przynależność
 
 ### Las, czynsze i nowy pan
 
-Co się stało z dobrami po Unruhu? W lipcu 1834 roku miał je w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że państwo Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Kto był dłużnikiem, to ogłoszenie nie mówi. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
+Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku straciły samodzielność. Miały już kuratora, czyli wyznaczonego zarządcę. Był nim Lesse, landrat, czyli naczelnik powiatu. W styczniu na polecenie ziemskiego towarzystwa kredytowego sprzedawał drewno z lasów dóbr Hammerstein. Były to dęby i powalona przez wiatr sosna znad Czernicy. [170](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
-Dłużnika podaje inne ogłoszenie. W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część masy likwidacyjnej landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Już w czerwcu 1830 roku dobrami zarządzał kurator Lesse. Kiedy Gerdes je kupił i od kogo, nie wiemy. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
+Długi dworu zmieniły też Hansfelde. Gdy chłopi przejmowali ziemię na własność, część przypadła dworowi. W czerwcu 1830 roku dyrekcja towarzystwa kredytowego kazała podzielić ją na działki razem z folwarkiem w Czarnem i oddać w wieczystą dzierżawę. Było tego 1516 mórg pola i 276 mórg łąk. Licytację wyznaczono na 1 września i następne dni. Ile z tej ziemi leżało w Hansfelde, ogłoszenie nie podaje. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
-Dobra straciły samodzielność co najmniej pięć lat przed licytacją. Już w styczniu 1828 roku landrat Lesse, jako kurator, sprzedawał na polecenie towarzystwa kredytowego drewno z lasów dóbr Hammerstein. Były to dęby i powalona przez wiatr sosna znad Czernicy. [170](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
+W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-Długi dworu zmieniły też Hansfelde. Przy regulacji chłopskich gospodarstw część ziemi przypadła dworowi. W czerwcu 1830 roku dyrekcja towarzystwa kredytowego kazała podzielić ją na działki razem z folwarkiem w Czarnem i oddać w wieczystą dzierżawę. Było tego 1516 mórg pola i 276 mórg łąk. Licytację wyznaczono na 1 września i następne dni. Ile z tej ziemi leżało w Hansfelde, ogłoszenie nie podaje. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
+W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że dobra Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Dłużnikiem był najpewniej Gerdes. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-W samej wsi były już wtedy duże gospodarstwa w wieczystej dzierżawie. Jedno miał Johann Klawitter. Liczyło 261 mórg chełmińskich, czyli około 147 hektarów, i było warte 3576 talarów. W 1826 roku sąd dworski w Czarnem sprzedawał je za długi. Kolejny termin wypadł 22 września. Ogłoszenie mówi o terminie wyznaczonym „ponownie”, więc wcześniejsza licytacja nic nie dała. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
+W 1834 roku na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Nadziejewo najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października 1834 roku. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
 
-Sześć lat później podobne gospodarstwo chciał sprzedać Kriesel. 3 marca 1832 roku pisał z Hansfelde, że ma 18 włók i 18 mórg miary magdeburskiej, dobrą ziemię i łąki na 36–40 fur siana. Czy to ta sama ziemia, którą miał Klawitter, nie wiemy. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
-
-Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Nadziejewo najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
-
-![Państwo Hammerstein na sprzedaż](assets/herrschaft34.webp)
+![Dobra Hammerstein na sprzedaż](assets/herrschaft34.webp)
 
 Amtsblatt z 1834 roku, s. 216. Las, wsie czynszowe i zabudowania dworu. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
 
 Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już Livonius. Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. W 1858 roku jest już zapisany jako właściciel dóbr. [109](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
-Z tą rodziną mogą się wiązać nazwy dwóch folwarków. Podręcznik szlachty pruskiej zapisuje Idashof, Franzenshof i Hansfelde przy Georgu Friedrichu Livoniusie. Urodził się w 1792 roku, szlachectwo dostał 10 marca 1860 roku, zmarł w styczniu 1867 roku. 20 listopada 1850 roku ożenił się w Hammersteinie po raz czwarty, z Idą von Damitz. Jego syn Franz był przez pewien czas panem na Hammersteinie. Idashof mógł więc dostać nazwę od Idy, a Franzenshof od Franza. To nasz domysł. Pasuje do niego to, że książka adresowa z 1858 roku Idashofu jeszcze nie wymienia. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+Z tą rodziną mogą się wiązać nazwy dwóch folwarków. Podręcznik szlachty pruskiej zapisuje Idashof, Franzenshof i Hansfelde przy Georgu Friedrichu Livoniusie. Urodził się w 1792 roku, szlachectwo dostał 10 marca 1860 roku, zmarł w styczniu 1867 roku. 20 listopada 1850 roku ożenił się w Hammersteinie po raz czwarty, z Idą von Damitz. Jego syn Franz był przez pewien czas panem na Hammersteinie. Idashof mógł więc dostać nazwę od Idy, a Franzenshof od Franza. To nasz domysł. Pasuje do niego to, że książka adresowa z 1858 roku Idashofu jeszcze nie wymienia. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) Sam folwark mógł powstać wcześniej, bo gmina podaje, że Wronkowo, czyli Idashof, wydzielono już w 1840 roku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 Który Livonius miał wtedy dobra Hammerstein, a z nimi Hansfelde? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Hammerstein „Livonius, Amtsrath”. Taki tytuł nosili dwaj bracia, Georg i Alexander. Alexander miał Grunau w sąsiednim powiecie, a tam wykaz podaje Livoniusa bez tytułu. Księga pruskiej szlachty nazywa Georga panem na Hansfelde w powiecie człuchowskim. Chodzi więc najpewniej o niego, a nie o jego syna Franza. Franz też miał kiedyś Hammerstein, ale księga nie podaje lat. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) Osobnego wpisu dla Hansfelde w wykazie nie ma, najpewniej dlatego, że należało do tych dóbr. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 ### Dwie sprzedaże i pole bez budynków
 
-Jesienią 1824 roku sąd patrymonialny państwa Hammerstein wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
+Jesienią 1824 roku sąd patrymonialny, czyli sąd właściciela dóbr Hammerstein, wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
+
+We wsi były wtedy też duże gospodarstwa w wieczystej dzierżawie. Jedno miał Johann Klawitter. Liczyło 261 mórg chełmińskich, czyli około 147 hektarów, i było warte 3576 talarów. W 1826 roku sąd dworski w Czarnem sprzedawał je za długi. Kolejny termin wypadł 22 września. Ogłoszenie mówi o terminie wyznaczonym „ponownie”, więc wcześniejsza licytacja nic nie dała. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
+
+Sześć lat później podobne gospodarstwo chciał sprzedać Kriesel. 3 marca 1832 roku pisał z Hansfelde, że ma 18 włók i 18 mórg miary magdeburskiej, dobrą ziemię i łąki na 36–40 fur siana. Czy to ta sama ziemia, którą miał Klawitter, nie wiemy. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
 
 Podobnych ogłoszeń było więcej. Na 4 marca 1841 roku wyznaczono licytację gospodarstwa nr 17 we wsi, z majątku zadłużonego Christopha Königa. Liczyło 130 mórg, czyli około 33 hektarów, a wyceniono je na 611 talarów. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
 
@@ -756,6 +758,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1664** — Folwark po potopie nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
+**5 VII 1720** — Komisja ma oddzielić grunt królewskiego młyna od Łoży. [169](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm)
+
 **3 XI 1722** — Komisja ma wytyczyć granicę między Nadziejewem a Łożą. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
 **1753–1754** — Budowa i poświęcenie dzisiejszego kościoła. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
@@ -796,7 +800,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 III 1832** — Kriesel ogłasza sprzedaż gospodarstwa w Hansfelde. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
 
-**12 VI 1833** — Termin licytacji dóbr Hammerstein z masy landrata Gerdesa. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
+**12 VI 1833** — Termin licytacji dóbr Hammerstein z majątku zadłużonego landrata Gerdesa. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
 **18 X 1834** — Termin licytacji dóbr Hammerstein, wystawionych przez towarzystwo kredytowe. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
 
