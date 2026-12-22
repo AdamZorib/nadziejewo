@@ -588,6 +588,8 @@ Na miejsko-gminnych dożynkach w Bińczu w 1986 roku własne stoisko miały go
 
 W 2001 roku Nadziejewo miało cztery turniejowe puchary, jeden sklep i zamkniętą świetlicę. Można dziś zapytać, gdzie stoją trofea. Zachował się podpis pod zdjęciem z wręczenia jednego z nich. Obok starosty człuchowskiego Aleksandra Gappy stoi sołtys Zdzisław Orzłowski. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4)
 
+W 2005 roku strategia gminy odnotowała, że świetlica jest już po kapitalnym remoncie. Miała też pracownika na cały etat. W większości wsi w gminie takiego etatu nie było. [158](https://bip.czarne.pl/dokumenty/2096)
+
 ### Dwie drogi przez Wronkowo
 
 Kto pamięta, że do Wronkowa jeździło się do zakładu, a kto jeździł do fermy? W spisie dróg z 1988 roku pod numerem porządkowym 20 znajdziemy zakład rolny, do którego prowadziła droga od szosy nr 202 w stronę szosy nr 201. Dwa wiersze niżej figuruje inny odcinek. Zaczynał się przy szosie nr 201, biegł przez fermę i kończył się w Nadziejewie. [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
@@ -627,6 +629,12 @@ W statucie uchwalonym w listopadzie 2007 roku obok Nadziejewa znajdziemy Grabo
 ![Pięć nazw jednego sołectwa](assets/nad07.jpg)
 
 Załącznik nr 10 do uchwały z 21 listopada 2007 r. Zasięg sołectwa określa § 1 ust. 2. [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
+
+### Wysypisko, które miało działać do 2020 roku
+
+Od 1997 roku odpady komunalne i rolnicze zwożono na gminne składowisko w Nadziejewie. W 2005 roku było wypełnione w jednej piątej. Miało służyć do 2020 roku. Na miejscu ręcznie wybierano surowce wtórne, najwyżej pięć procent całości. [158](https://bip.czarne.pl/dokumenty/2096)
+
+Zamknięto je wcześniej. Strategia z lutego 2016 roku mówi już o zamkniętym składowisku. Na jego terenie działał punkt, do którego mieszkańcy przywozili posegregowane odpady. Dnia zamknięcia nie znamy. [159](https://bip.czarne.pl/dokumenty/2813)
 
 ### Plan z 2018 roku
 
@@ -876,6 +884,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 IX 1995** — Gazeta ogłasza wyniki konkursów dożynkowych. [75](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
 
+**1997** — Początek składowiska odpadów w Nadziejewie. [158](https://bip.czarne.pl/dokumenty/2096)
+
 **VII 2000** — Ogłoszenie o sprzedaży działki 303/2. [46](https://bibliotekacyfrowa.eu/Content/32734/34349-0001.pdf#page=14)
 
 **2001–2004** — Turnieje od Krzemieniewa po własne dożynki. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4) [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) [49](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) [50](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5)
@@ -889,6 +899,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 XI 2007** — W statucie sołectwa wymieniono pięć miejscowości. [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
 
 **31 III 2011** — Spis powszechny: 316 osób, najpewniej z pobliskimi osadami. [154](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+**24 II 2016** — Strategia gminy mówi o zamkniętym składowisku. [159](https://bip.czarne.pl/dokumenty/2813)
 
 **10 IX 2018** — Plan odnowy wsi. Nadziejewo ma 178 mieszkańców. [155](https://bip.czarne.pl/dokumenty/4433)
 
@@ -1574,6 +1586,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 157. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
    Berlin 1857, s. 53, powiat Schlochau, nr 20: „Hammerstein. Hr. Livonius, Amtsrath.” S. 54, powiat Flatow, nr 7: „Grunau. Hr. Livonius.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
+
+158. [Strategia rozwoju społeczno-gospodarczego miasta i gminy Czarne na lata 2005–2015](https://bip.czarne.pl/dokumenty/2096) · PL  
+   Wrzesień 2005 r. Składowisko w pkt 4.7, świetlice w rozdziale 9. — Tekst cyfrowy · XII 2026
+
+159. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
+   Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 33, punkt zbiórki odpadów w Nadziejewie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
