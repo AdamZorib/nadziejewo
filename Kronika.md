@@ -210,7 +210,7 @@ Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już 
 
 Z tą rodziną mogą się wiązać nazwy dwóch folwarków. Podręcznik szlachty pruskiej zapisuje Idashof, Franzenshof i Hansfelde przy Georgu Friedrichu Livoniusie. Urodził się w 1792 roku, szlachectwo dostał 10 marca 1860 roku, zmarł w styczniu 1867 roku. 20 listopada 1850 roku ożenił się w Hammersteinie po raz czwarty, z Idą von Damitz. Jego syn Franz był przez pewien czas panem na Hammersteinie. Idashof mógł więc dostać nazwę od Idy, a Franzenshof od Franza. To nasz domysł. Pasuje do niego to, że książka adresowa z 1858 roku Idashofu jeszcze nie wymienia. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
-Który Livonius miał wtedy dobra Hammerstein, a z nimi Hansfelde? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Hammerstein „Livonius, Amtsrath”. Tytuł radcy urzędowego nosił Georg Friedrich, więc chodzi najpewniej o niego, a nie o syna Franza. Osobnego wpisu dla Hansfelde nie ma, bo należało do tych dóbr. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+Który Livonius miał wtedy dobra Hammerstein, a z nimi Hansfelde? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Hammerstein „Livonius, Amtsrath”. Taki tytuł nosili dwaj bracia, Georg i Alexander. Alexander miał Grunau w sąsiednim powiecie, a tam wykaz podaje Livoniusa bez tytułu. Księga pruskiej szlachty nazywa Georga panem na Hansfelde w powiecie człuchowskim. Chodzi więc najpewniej o niego, a nie o jego syna Franza. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) Osobnego wpisu dla Hansfelde w wykazie nie ma, najpewniej dlatego, że należało do tych dóbr. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 ### Dwie sprzedaże i pole bez budynków
 
@@ -1543,7 +1543,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. S. 112, klucz hamersztyński. — Odczyt ze skanu · XII 2026
 
 147. [Handbuch des Preußischen Adels, t. 1](https://archive.org/details/11834031bsb/page/n359/mode/1up) · DE  
-   Berlin 1892. S. 346–348, von Livonius. — Odczyt ze skanu · XII 2026
+   Berlin 1892. S. 345–348, von Livonius. S. 345: „Georg Friedrich Christian Livonius, auf… Hansfelde im Kreise Schlochau, Amtsrath”, „Alexander… auf Grunau im Kreise Flatau… Amtsrath”. — Odczyt ze skanu · XII 2026
 
 148. [Metryka Koronna, księga MK 14, k. 17](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup dóbr dla Mikołaja Kościeleckiego, Piotrków, 13 czerwca 1478 r. Tekst łaciński, bez początku. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 1, poz. 1459. — Odczyt ze skanu · XII 2026
@@ -1573,7 +1573,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wyróżnienie w Pomorskim Konkursie Piękna Wieś, wręczone 21 IX 2020 r. — Tekst cyfrowy · XII 2026
 
 157. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
-   Berlin 1857, s. 53, powiat Schlochau, nr 20: „Hammerstein. Hr. Livonius, Amtsrath.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
+   Berlin 1857, s. 53, powiat Schlochau, nr 20: „Hammerstein. Hr. Livonius, Amtsrath.” S. 54, powiat Flatow, nr 7: „Grunau. Hr. Livonius.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
