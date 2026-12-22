@@ -122,7 +122,7 @@ W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol R
 
 Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Poprzednia wojna też mogła się do niego przyczynić, ale dokumentu o samym folwarku nie mamy. Po potopie zostało pięć gospodarstw chłopskich, a według przywołanej przez gminę lustracji z 1664 roku ziemia folwarczna nadal leżała odłogiem. W wykazie powinności ocalały dwie podróże do Gdańska, jedna z miodem, druga z wełną. [1](https://czarne.pl/solectwo-nadziejewo.html) Rękopisy lustracji z 1664 i 1765 roku opisano w 1917 roku w katalogu warszawskiego archiwum skarbowego. Ich kart o starostwie hamersztyńskim jeszcze nie czytaliśmy. [126](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
 
-W XVIII wieku trzeba było ustalić, gdzie kończą się grunty wsi. 3 listopada 1722 roku król wyznaczył komisję do wytyczenia granicy między królewskim „Hansfeld” a sąsiednią Łożą, zapisaną jako „Losen”. Komisja miała też objąć grunt przy młynie „Franckenmühl”. Łożę miał najpewniej podpułkownik królewski de Manteuffel Kiełpiński, bo jego nazwisko stoi przy tych dobrach. Wyniku prac komisji nie znamy. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
+W XVIII wieku trzeba było ustalić, gdzie kończą się grunty wsi. 3 listopada 1722 roku król wyznaczył komisję do wytyczenia granicy między królewskim „Hansfeld” a sąsiednią Łożą, zapisaną jako „Losen”. Komisja miała też zająć się gruntem przy młynie „Frankenmühl”. Był to grunt królewski i spierano się o niego już w lipcu 1720 roku. [169](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) Łożę miał najpewniej podpułkownik królewski de Manteuffel Kiełpiński, bo jego nazwisko stoi przy tych dobrach. Wyniku prac komisji nie znamy. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
 ## 1700–1822 · Dzwon, który ma dwie daty
 
@@ -1660,7 +1660,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2 dodatku, obraz 164. „Hansfelde b. Hammerstein den 3. März 1832. Kriesel.” — Odczyt ze skanu · XII 2026
 
 168. [Metryka Koronna, Sigillata 20, lata 1721–1724](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. K. 21, dawna s. 41, 3 XI 1722, komisja w sprawie granicy między Nadziejewem a Łożą i gruntem młyna Franckenmühl. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. K. 21, dawna s. 41, 3 XI 1722, komisja w sprawie granicy między Nadziejewem a Łożą i gruntem młyna Frankenmühl. — Odczyt ze skanu · XII 2026
+
+169. [Metryka Koronna, Sigillata 19, lata 1716–1720](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 297–298, 5 VII 1720, komisja w sprawie granicy między królewskim gruntem młyna Frankenmil a Łożą. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
