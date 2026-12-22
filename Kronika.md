@@ -218,6 +218,8 @@ Co się stało z dobrami po Unruhu? W lipcu 1834 roku miał je w rękach Land
 
 Dłużnika podaje inne ogłoszenie. W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część masy likwidacyjnej landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Już w czerwcu 1830 roku dobrami zarządzał kurator Lesse. Kiedy Gerdes je kupił i od kogo, nie wiemy. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
+Dobra straciły samodzielność co najmniej pięć lat przed licytacją. Już w styczniu 1828 roku landrat Lesse, jako kurator, sprzedawał na polecenie towarzystwa kredytowego drewno z lasów dóbr Hammerstein. Były to dęby i powalona przez wiatr sosna znad Czernicy. [170](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
+
 Długi dworu zmieniły też Hansfelde. Przy regulacji chłopskich gospodarstw część ziemi przypadła dworowi. W czerwcu 1830 roku dyrekcja towarzystwa kredytowego kazała podzielić ją na działki razem z folwarkiem w Czarnem i oddać w wieczystą dzierżawę. Było tego 1516 mórg pola i 276 mórg łąk. Licytację wyznaczono na 1 września i następne dni. Ile z tej ziemi leżało w Hansfelde, ogłoszenie nie podaje. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
 W samej wsi były już wtedy duże gospodarstwa w wieczystej dzierżawie. Jedno miał Johann Klawitter. Liczyło 261 mórg chełmińskich, czyli około 147 hektarów, i było warte 3576 talarów. W 1826 roku sąd dworski w Czarnem sprzedawał je za długi. Kolejny termin wypadł 22 września. Ogłoszenie mówi o terminie wyznaczonym „ponownie”, więc wcześniejsza licytacja nic nie dała. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
@@ -787,6 +789,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1824 i 1837** — Ogłoszenia o sprzedaży dobytku Semeraua i parceli Heisego. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
 
 **22 IX 1826** — Ponowny termin licytacji gospodarstwa Johanna Klawittera. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
+
+**14 I 1828** — Lesse zarządza dobrami Hammerstein i sprzedaje drewno z lasu. [170](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
 **1 IX 1830** — Termin licytacji działek z folwarku w Czarnem i ziemi dworskiej w Hansfelde. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
@@ -1664,6 +1668,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 169. [Metryka Koronna, Sigillata 19, lata 1716–1720](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 297–298, 5 VII 1720, komisja w sprawie granicy między królewskim gruntem młyna Frankenmil a Łożą. — Odczyt ze skanu · XII 2026
+
+170. [Amtsblatt der Königlichen Regierung zu Stettin, 1828, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48) · DE  
+   S. 18 (obraz 48). Holzverkauf, Hammerstein, 14 stycznia 1828 r., podpisał landrat Lesse jako kurator dóbr. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
