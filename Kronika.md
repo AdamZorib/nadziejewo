@@ -130,6 +130,18 @@ W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali 
 
 W 1840 roku administracyjnie wydzielono Wronkowo i Wierzbnik. Przynależność gruntów i zasięg urzędowych jednostek jeszcze wielokrotnie miały się zmieniać. Wronkowo powraca w historii wsi w spisach rolnych, w przebiegu drogi do szosy i w dzisiejszym planie wspólnych wydatków. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [58](https://bip.czarne.pl/pobierz/14108#page=6)
 
+### Las, czynsze i nowy pan
+
+Co się stało z dobrami po Unruhu? W lipcu 1834 roku miał je w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że państwo Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Kto był dłużnikiem, ogłoszenie nie mówi. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
+
+Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Nadziejewo najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
+
+![Państwo Hammerstein na sprzedaż](assets/herrschaft34.webp)
+
+Amtsblatt z 1834 roku, s. 216. Las, wsie czynszowe i zabudowania dworu. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
+
+Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już Livonius. Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. W 1858 roku jest już zapisany jako właściciel dóbr. [109](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+
 ### Dwie sprzedaże i pole bez budynków
 
 Jesienią 1824 roku sąd patrymonialny państwa Hammerstein wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
@@ -586,9 +598,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1824 i 1837** — Ogłoszenia o sprzedaży dobytku Semeraua i parceli Heisego. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
 
+**18 X 1834** — Termin licytacji dóbr Hammerstein, wystawionych przez towarzystwo kredytowe. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
+
 **1839** — Ziemia parafii do oddania w wieczystą dzierżawę. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up)
 
 **1840** — Wydzielenie Wronkowa i Wierzbnika. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+**1841** — Livonius w imieniu dworu w Czarnem spiera się o pastwisko. [109](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up)
 
 **1844–1878** — Najstarsza z trzech teczek szkolnych w wykazie. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -759,6 +775,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Franz Semerau** — Dawny dzierżawca · 1824
 
 **Gottlieb Heise** — Właściciel parceli · 1837
+
+**Livonius** — Dwór w Czarnem · 1841 i 1858
 
 **Friedrich Draheim** — Szkoła · 1887
 
@@ -1226,6 +1244,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) · DE  
    S. 199. „Hansfelde, adl. Gut u. Df., 366 E.”, należy do dóbr Schloss Hammerstein, właściciel Livonius. Osobno Hansfelderbrück, Groß i Klein Hasselberg. Idashof w wykazie nie ma. — Odczyt ze skanu · XII 2026
+
+108. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1834, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) · DE  
+   S. 216–217. Ogłoszenie dyrekcji prowincjonalnej Landschaftu z Bydgoszczy, 4 lipca 1834 r. Sprzedaż państwa Hammerstein. Powtórzone na obrazie n627. — Odczyt ze skanu · XII 2026
+
+109. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) · DE  
+   S. 266, poz. 23. „Das Dominium Hammerstein. Livonius”, spór o pastwisko z Demmin. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
