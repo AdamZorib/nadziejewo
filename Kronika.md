@@ -238,6 +238,8 @@ Z tą rodziną mogą się wiązać nazwy dwóch folwarków. Podręcznik szlacht
 
 Który Livonius miał wtedy dobra Hammerstein, a z nimi Hansfelde? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Hammerstein „Livonius, Amtsrath”. Taki tytuł nosili dwaj bracia, Georg i Alexander. Alexander miał Grunau w sąsiednim powiecie, a tam wykaz podaje Livoniusa bez tytułu. Księga pruskiej szlachty nazywa Georga panem na Hansfelde w powiecie człuchowskim. Chodzi więc najpewniej o niego, a nie o jego syna Franza. Franz też miał kiedyś Hammerstein, ale księga nie podaje lat. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) Osobnego wpisu dla Hansfelde w wykazie nie ma, najpewniej dlatego, że należało do tych dóbr. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
+Czas Livoniusów w Hansfelde skończył się najpewniej w 1874 roku. Latem gazeta w Toruniu pisała, że Livonius sprzedał dobra Hammerstein panu von Buchwaldowi, a zaraz potem miał je już von Carsten. Nowy właściciel wystawił na sprzedaż sześć majątków, wśród nich Hansfelde, Idashof i Franzenshof. Ludzie w okolicy bali się, że kupił dobra dla zysku i wytnie lasy. Las był dla nich źródłem taniego opału. Kto kupił Hansfelde, gazeta nie podaje. [172](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297581/page/n1/mode/1up)
+
 ### Dwie sprzedaże i pole bez budynków
 
 Jesienią 1824 roku sąd patrymonialny, czyli sąd właściciela dóbr Hammerstein, wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
@@ -1682,6 +1684,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 171. [Metryka Koronna, Sigillata 15, część 2, lata 1697–1702](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 32: „Successorum Famati Andreae Helvig super Quinque Laneos in villa Hansfeld”. Wpis ma „pod tą samą datą”, poprzednia data to 21 lutego 1699 r. — Odczyt ze skanu · XII 2026
+
+172. [Thorner Zeitung, nr 174, 28 VII 1874](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297581/page/n1/mode/1up) · DE  
+   Dział „Provinzielles”, wiadomość z powiatu człuchowskiego z 22 lipca: „Hansfelde, Idashof, Franzenshof, Domslaff, Farnhaide und Wehnershof”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
