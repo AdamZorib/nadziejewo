@@ -452,7 +452,7 @@ Po reformie kolejne dokumenty trafiały do Wyczech. Z działalności prezydium 
 
 ### Od Łoży przez Wyczechy do Czarnego
 
-Nazwy z tego wykazu przetrwały krótko. Od stycznia 1950 roku Frankowo, dawny Franzenhof, było urzędowo Wierzbnikiem. Idaszów, dawny Idashof, został Wronkowem, a Janowski Młyn nazwano Zapaść. Pod nazwami Wierzbnik i Wronkowo oba miejsca znamy do dziś. [114](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+Nazwy osad z wykazu z 1948 roku przetrwały krótko. Od stycznia 1950 roku Frankowo, dawny Franzenhof, było urzędowo Wierzbnikiem. Idaszów, dawny Idashof, został Wronkowem, a Janowski Młyn nazwano Zapaść. Pod nazwami Wierzbnik i Wronkowo oba miejsca znamy do dziś. [114](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
 
 Latem 1947 roku powiat podzielono na cztery okręgi kominiarskie. Nadziejewo przydzielono do trzeciego, razem z Czarnem i Białym Borem. Według cennika starosty kominiarz miał przychodzić do domów raz w miesiącu. Za niewpuszczenie go groziła kara do 10 000 złotych. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) [113](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up)
 
