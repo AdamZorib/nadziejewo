@@ -218,7 +218,7 @@ Dłużnika podaje inne ogłoszenie. W lutym 1833 roku sąd w Kwidzynie wystawi
 
 Długi dworu zmieniły też Hansfelde. Przy regulacji chłopskich gospodarstw część ziemi przypadła dworowi. W czerwcu 1830 roku dyrekcja towarzystwa kredytowego kazała podzielić ją na działki razem z folwarkiem w Czarnem i oddać w wieczystą dzierżawę. Było tego 1516 mórg pola i 276 mórg łąk. Licytację wyznaczono na 1 września i następne dni. Ile z tej ziemi leżało w Hansfelde, ogłoszenie nie podaje. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
-W samej wsi były już wtedy duże gospodarstwa w wieczystej dzierżawie. Jedno miał Johann Klawitter. Liczyło 261 mórg chełmińskich, czyli około 147 hektarów, i było warte 3576 talarów. W 1826 roku sąd dworski w Czarnem sprzedawał je za długi. Kolejny termin wypadł 22 września. Wcześniejsze próby się nie udały, bo ogłoszenie mówi o licytacji „ponownie” wyznaczonej. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
+W samej wsi były już wtedy duże gospodarstwa w wieczystej dzierżawie. Jedno miał Johann Klawitter. Liczyło 261 mórg chełmińskich, czyli około 147 hektarów, i było warte 3576 talarów. W 1826 roku sąd dworski w Czarnem sprzedawał je za długi. Kolejny termin wypadł 22 września. Ogłoszenie mówi o terminie wyznaczonym „ponownie”, więc wcześniejsza licytacja nic nie dała. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
 
 Sześć lat później podobne gospodarstwo chciał sprzedać Kriesel. 3 marca 1832 roku pisał z Hansfelde, że ma 18 włók i 18 mórg, dobrą ziemię i łąki na 36–40 fur siana. Czy to ta sama ziemia, którą miał Klawitter, nie wiemy. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
 
