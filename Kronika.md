@@ -62,6 +62,10 @@ W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewo
 
 Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. W 1557 roku zgodził się, by Konarski zabezpieczył na tych dobrach posag żony, Barbary z Zelisławia. [140](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [141](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [141](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Nadziejewa. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
+W maju 1577 roku Feliks już nie żył, a dobra trzymała wdowa po nim. Toczył się wtedy spór z pomorskim sąsiadem. Stefan Batory pisał do księcia szczecińskiego Jana Fryderyka, że wezwał wdowę do wytłumaczenia się ze swego postępku. Zakazał jej też wszelkich zmian. Miała trzymać ziemię tak jak dotąd, aż obie strony przyślą komisarzy do wytyczenia granicy. Co zrobiła i o który kawałek ziemi chodziło, list nie mówi. [143](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
+
+3 marca 1585 roku starostwa hamersztyńskie i białoborskie dostał Michał Konarski. Była to nagroda za walkę pod Pskowem, a wstawił się za nim Jan Zamoyski. W 1593 roku Zygmunt III potwierdził dożywocie Michałowi i jego żonie Dorocie z Rembowa. [144](http://www.agad.gov.pl/pomoce/MK_133.xml)
+
 W czerwcu 1503 roku Knutowie dostali też zgodę na wykup młyna pod Czarnem i na odbudowę drugiego. Wpis wspomina przy tym Wronkow Młyn, stojący blisko miasta nad rzeką Czarną. W 1526 roku młyn o nazwie *Wronckemuele* należał do Henninga de Wolde, razem z czterema łanami w Raciniewie. [142](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) Czy to ten sam młyn i czy dzisiejsze Wronkowo ma od niego nazwę, nie wiemy. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 ### Dwie karczmy i jeden rzemieślnik
@@ -649,6 +653,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 VII 1567** — Feliks i Barbara Konarscy dostają starostwo na całe życie. [141](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
 
 **1570** — Rejestr poborowy podaje 70 łanów. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+**8 V 1577** — List Stefana Batorego o sporze granicznym wdowy po Feliksie Konarskim z Pomorzem. [143](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
+
+**3 III 1585** — Starostwo dla Michała Konarskiego za walkę pod Pskowem. [144](http://www.agad.gov.pl/pomoce/MK_133.xml)
 
 **1585** — Christoph Crüger, pierwszy znany pastor. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up)
 
@@ -1463,6 +1471,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 142. [Metryka Koronna, księga MK 40, s. 95–97](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Przywilej dla Henninga de Wolde z młynem „Wronckemuele”, Gdańsk, 21 czerwca 1526 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+143. [Metryka Koronna, Księgi Poselstw, LL 21, k. 8v](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. List Stefana Batorego do Jana Fryderyka, księcia szczecińskiego, Brodnica, 8 maja 1577 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+144. [Sumariusz Metryki Koronnej. Seria Nowa, t. II, MK 133](http://www.agad.gov.pl/pomoce/MK_133.xml) · PL  
+   Archiwum Główne Akt Dawnych. Poz. 345, k. 561v–562, Lublin, 10 maja 1593 r. Dożywocie Michała i Doroty Konarskich. W przypisie wydawcy nadanie z 3 marca 1585 r., k. 190v–191. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
 
 ## O opracowaniu
 
