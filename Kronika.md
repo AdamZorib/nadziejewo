@@ -218,6 +218,8 @@ Dłużnika podaje inne ogłoszenie. W lutym 1833 roku sąd w Kwidzynie wystawi
 
 Długi dworu zmieniły też Hansfelde. Przy regulacji chłopskich gospodarstw część ziemi przypadła dworowi. W czerwcu 1830 roku dyrekcja towarzystwa kredytowego kazała podzielić ją na działki razem z folwarkiem w Czarnem i oddać w wieczystą dzierżawę. Było tego 1516 mórg pola i 276 mórg łąk. Licytację wyznaczono na 1 września i następne dni. Ile z tej ziemi leżało w Hansfelde, ogłoszenie nie podaje. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
+W samej wsi były już wtedy duże gospodarstwa w wieczystej dzierżawie. Jedno miał Johann Klawitter. Liczyło 261 mórg chełmińskich, czyli około 147 hektarów, i było warte 3576 talarów. W 1826 roku sąd dworski w Czarnem sprzedawał je za długi. Kolejny termin wypadł 22 września. Wcześniejsze próby się nie udały, bo ogłoszenie mówi o licytacji „ponownie” wyznaczonej. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
+
 Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Nadziejewo najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
 
 ![Państwo Hammerstein na sprzedaż](assets/herrschaft34.webp)
@@ -777,6 +779,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1822** — Podział gruntów, wspólne łąki i pastwiska. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
 **1824 i 1837** — Ogłoszenia o sprzedaży dobytku Semeraua i parceli Heisego. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
+
+**22 IX 1826** — Ponowny termin licytacji gospodarstwa Johanna Klawittera. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
 
 **1 IX 1830** — Termin licytacji działek z folwarku w Czarnem i ziemi dworskiej w Hansfelde. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
@@ -1640,6 +1644,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 165. [Amtsblatt der Königlichen Preußischen Regierung zu Bromberg, 1830](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663) · DE  
    S. 601. Ogłoszenie kuratora Lessego z 30 czerwca 1830 r. W druku „Hahnsfelde”. — Odczyt ze skanu · XII 2026
+
+166. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1826, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398) · DE  
+   S. 2 dodatku, obraz 398. Ogłoszenie sądu patrymonialnego Hammerstein z 6 czerwca 1826 r. „Hansfelde, zur Herrschaft Hammerstein gehörig und im Schlochauschen Landraths-Kreise”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
