@@ -154,7 +154,7 @@ Dodatek do Posener Zeitung, 9 lipca 1874. Na końcu pierwszej oferty słowa Zieg
 
 ### Od 1877 roku na stałe w parafii
 
-W Nadziejewie stał katolicki kościół, choć większość mieszkańców była ewangelikami. Dokument z 1877 roku przypisał ich na stałe do ewangelickiej parafii w Czarnem. Razem z nimi trafili tam mieszkańcy między innymi Falkenwalde, Idashof i Franzenshof. Wcześniej część wymienionych miejscowości, na mocy decyzji z 12 listopada 1816 roku, należała do kościoła w Czarnem gościnnie, a część nie miała przydziału. Do której grupy zaliczało się Hansfelde, dokument nie mówi. [87](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
+W Nadziejewie stał katolicki kościół, choć większość mieszkańców była ewangelikami. Dokument z 1877 roku przypisał ich na stałe do ewangelickiej parafii w Czarnem. Razem z nimi trafili tam mieszkańcy między innymi Falkenwalde, Idashof i Franzenshof. Wcześniej część wymienionych miejscowości, na mocy decyzji z 12 listopada 1816 roku, należała do kościoła w Czarnem gościnnie, a część nie miała przydziału. Do której grupy zaliczało się Hansfelde, dokument nie mówi. Wykaz z 1868 roku podaje już Czarne jako jego parafię ewangelicką. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) [87](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
 ### Pierwszego grudnia 1885
 
@@ -216,7 +216,9 @@ Dlaczego przy Hugonie brakuje nazwy Domisław? Nagłówek wyjaśnia, że rubryka
 
 Wydanie z 1902 r., s. 58. Nagłówek drukuje 1 lutego 1901 r., ale liczby uczniów w klasach odpowiadają tabeli z 1 lutego 1902 r. Rok w nagłówku to najpewniej błąd druku. Pisownia imienia różni się od tej w wykazie absolwentów. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
 
-Uczeń z Debrzna to Franz Gustav Dogs z rodzinnej kroniki Luykenów. Wykaz egzaminowanych z 1894 roku podaje przy Franzu Dogsie Hansfelde i datę 21 sierpnia 1878 roku. Tę samą datę ma kronika. Jego ojciec był właścicielem majątku. Tak samo opisano ojca Waltera, a w 1884 roku ojca Carla Dogsa, urodzonego w grudniu 1866 roku. To najpewniej bracia, ale dokumentu, który mówi to wprost, nie znamy. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up) [92](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17/mode/1up) [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
+Uczeń z Debrzna to Franz Gustav Dogs z rodzinnej kroniki Luykenów. Wykaz egzaminowanych z 1894 roku podaje przy Franzu Dogsie Hansfelde i datę 21 sierpnia 1878 roku. Tę samą datę ma kronika. Jego ojciec był właścicielem majątku. Tak samo opisano ojca Waltera. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up) [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
+
+W szkolnych wykazach jest jeszcze dwóch Dogsów, synów właściciela majątku z Hansfelde. Carl urodził się 23 grudnia 1866 roku i w 1884 roku dostał świadectwo w Debrznie. Hermann, urodzony 10 lutego 1869 roku, zdał maturę w Chojnicach na Wielkanoc 1888 roku i wybrał teologię. Carl, Hermann, Franz i Walter byli najpewniej braćmi, ale dokumentu, który mówi to wprost, nie znamy. [92](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17/mode/1up) [99](https://archive.org/details/kpbc.umk.pl.575_konitz_konigliches_1888_001_217369/page/n64/mode/1up)
 
 ![Data urodzenia Franza Dogsa](assets/franz94.webp)
 
@@ -287,6 +289,46 @@ Dla 1925 roku dwa internetowe zestawienia podają 330 osób. W pruskim leksykon
 ![Liczba 474 i jej kontekst](assets/lex.jpg)
 
 S. 18, wiersz 35. Zwróć uwagę na dwie daty w nagłówkach. Spis ludności z 1925 roku i stan gruntów w 1930 roku. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+### Hansfelde i Hausfelde na listach strat
+
+W czasie pierwszej wojny światowej armia ogłaszała listy żołnierzy zabitych, rannych i zaginionych. Przy naszej wsi jest w nich 70 wpisów z lat 1914–1919. To trochę ponad pięćdziesiąt osób, bo niektórzy wracają kilka razy. 40 wpisów mówi o ranach, 19 o śmierci, dziewięć o zaginięciu, a dwa o niewoli. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Przy nazwisku podawano z reguły miejsce urodzenia. Nie wiemy więc, kto z tych ludzi nadal mieszkał we wsi. Data w tabeli to dzień wydania listy, a nie dzień śmierci. Od grudnia 1916 roku do końca 1918 roku nie drukowano oddziałów. Nie jest to też na pewno pełny spis poległych. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+*Polegli i zmarli urodzeni w Hansfelde, według list strat*
+
+| Nazwisko i imię | Lista z dnia | Oddział | Zapis |
+|---|---|---|---|
+| Werner Bernhard | 6 II 1915 | 175. pułk piechoty | poległ |
+| Klagge Paul | 30 VI 1915 | 175. pułk piechoty | poległ |
+| Lüder Paul | 3 VII 1915 | 9. pułk grenadierów | poległ |
+| Werner Wilhelm | 9 IX 1915 | 61. rezerwowy pułk piechoty | poległ |
+| Dorau Ludwig | 22 IX 1915 | 21. rezerwowy pułk piechoty | poległ |
+| Langkawel Georg | 4 XI 1915 | 18. rezerwowy pułk piechoty | poległ |
+| Schülke Emil | 16 XI 1915 | 346. pułk piechoty | poległ |
+| Pahl Karl | 26 VII 1916 | 216. rezerwowy pułk piechoty | poległ |
+| Zimmermann Hugo | 5 X 1916 | 24. rezerwowy pułk piechoty | poległ |
+| Dennin Karl | 21 X 1916 | batalion zapasowy 108. Dywizji Piechoty | poległ |
+| Schulz Johann | 16 IV 1917 | — | zmarł z powodu choroby |
+| Scherff Paul | 19 V 1917 | — | poległ |
+| Seidler Gustav | 6 IX 1917 | — | poległ |
+| Pooch Hermann | 15 XI 1917 | — | poległ |
+| Hackbarth August | 27 IV 1918 | — | poległ 15 IX 1915 |
+| Labenz Franz | 7 V 1918 | — | zmarł z powodu choroby |
+| Hinkelmann Karl | 26 VI 1918 | — | poległ |
+| Spiecker Otto | 26 VI 1918 | — | poległ |
+| Küchan Richard | 27 XII 1918 | 2. batalion strzelców, oddział zapasowy | zmarł z powodu choroby 28 X 1918 |
+
+Richard Küchan urodził się 25 kwietnia 1900 roku i miał osiemnaście lat. Zmarł na dwa tygodnie przed końcem wojny. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Podoficer Otto Dogs, urodzony 14 maja 1890 roku, zaginął 26 lutego 1915 roku pod Przasnyszem. Służył w 61. rezerwowym pułku piechoty. Dopiero lista z 6 sierpnia 1919 roku wymienia go wśród jeńców, którzy wrócili. Jako miejsce pobytu podano znowu Hansfelde. Czy był krewnym właściciela majątku o tym samym nazwisku, lista nie mówi. Tego drugiego wpisu nie ma wśród policzonych 70, bo indeks nie połączył go ze wsią. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+![Otto Dogs wraca do Hansfelde](assets/otto-dogs.webp)
+
+Lista z 6 VIII 1919 r. Zaginiony 26 II 1915 r. pod Przasnyszem, obecnie Hansfelde, Schlochau. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Przy szukaniu przydają się dwie wskazówki. Drukarz często mylił n z u i składał *Hausfelde*. Indeks przypisał też do naszej wsi siedem wpisów z nazwą *Nadziejewo*. Pominęliśmy je. Na wcześniejszych listach przy tych samych nazwiskach indeks podaje powiat Schroda albo Posen, chodzi więc o Nadziejewo koło Środy Wielkopolskiej. Nasza wieś nazywała się wtedy Hansfelde. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 ### Trzy wsie o tej samej nazwie
 
@@ -516,6 +558,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — 110 uczniów i jeden nauczyciel w wykazie szkół. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
+**1888** — Hermann Dogs zdaje maturę w Chojnicach. [99](https://archive.org/details/kpbc.umk.pl.575_konitz_konigliches_1888_001_217369/page/n64/mode/1up)
+
 **VII 1891** — Viehstaedt znowu przełożonym okręgu Hammerstein. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up)
 
 **1892** — Franz Dogs na liście uczniów w Debrznie. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
@@ -541,6 +585,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1913** — Klarsen z Krummensee kupuje gospodarstwo z browarem. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
 
 **1914** — Telefon Viehstaedta, numer 33. [96](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+**1914–1919** — Na listach strat 70 wpisów z Hansfelde, w tym 19 o śmierci. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+**VIII 1919** — Otto Dogs na liście jeńców, którzy wrócili. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **1927** — 39 uczniów w szkole w powiecie Schlochau. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
 
@@ -667,6 +715,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Otto Müller** — Właściciel Idashof · 1903
 
 **Carl Dogs** — Szkoła w Debrznie · 1884
+
+**Hermann Dogs** — Matura w Chojnicach · 1888
+
+**Otto Dogs** — Jeniec wojenny · 1915–1919
 
 **Franz Gustav Dogs** — Telegraf · 1923
 
@@ -1068,7 +1120,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 9, wykaz egzaminowanych, nr 11. Franz Dogs, urodzony w Hansfelde 21 VIII 1878 r. — Odczyt ze skanu · XII 2026
 
 92. [Progimnazjum w Debrznie, sprawozdanie z 1884 r.](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17/mode/1up) · DE  
-   Wykaz absolwentów. Carl Dogs z Hansfelde, urodzony w grudniu 1866 r. — Odczyt ze skanu · XII 2026
+   Wykaz absolwentów. Carl Dogs z Hansfelde, urodzony 23 XII 1866 r. — Odczyt ze skanu · XII 2026
 
 93. [Gimnazjum w Szczecinku, sprawozdanie z 1907 r.](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up) · DE  
    Wykaz dawnych uczniów, nr 763. Walter Dogs, przyjęty 11 X 1900 r., kandydat nauk przyrodniczych w Greifswaldzie. — Odczyt ze skanu · XII 2026
@@ -1087,6 +1139,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [Westpreussen.de, księgi ewangelickiej parafii w Czarnem](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=613) · DE  
    Wykaz zachowanych ksiąg i uwagi o losie starszych oraz późniejszych roczników. — Odczyt strony · XII 2026
+
+99. [Gimnazjum w Chojnicach, sprawozdanie za rok 1887/88](https://archive.org/details/kpbc.umk.pl.575_konitz_konigliches_1888_001_217369/page/n64/mode/1up) · DE  
+   Wykaz maturzystów, Wielkanoc 1888, nr 3. Hermann Dogs, urodzony w Hansfelde 10 II 1869 r. — Odczyt ze skanu · XII 2026
+
+100. [Deutsche Verlustlisten 1914–1919](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Urzędowe listy strat. Indeks i skany Verein für Computergenealogie, CC0, doi 10.5281/zenodo.18330751. Szukaj Hansfelde i Hausfelde, powiat Schlochau. Obejrzano wszystkie 19 wpisów o śmierci i opisane losy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
