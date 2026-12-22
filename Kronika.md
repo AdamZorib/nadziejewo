@@ -146,6 +146,8 @@ Według gminnej historii w 1766 roku Stanisław August potwierdził przywileje 
 
 W indeksie Reubena Drefsa wyszukanie samego słowa *Hansfelde* prowadzi również w okolice Wałcza. Dla naszej wsi muszą się zgadzać kolejne pola *Hammerstein* i *Schlochau*. W tak wybranym zestawie jest 41 wierszy. Powtarza się wpis Michel Werner, w dwóch miejscach zamiast imienia widnieje pytajnik. Liczba wierszy nie daje pewnej liczby gospodarstw. [13](https://www.odessa3.org/collections/land/wprussia/) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt)
 
+Georg Dabinnus policzył z odpisów katastru, że w Nadziejewie mieszkało 168 osób. To o 42 mniej niż u Sikorry. Skąd różnica, nie wiemy. Wieś miała 28 włók. Wolnym sołtysem był dawny polski pułkownik von Grudowski, najpewniej ten, który siedem lat wcześniej dostał sołtyskie włóki. [195](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
+
 Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraima, Catharinę Wernerin i wdowę zapisaną jako Fetkenauerin. Indeks informuje, że na mikrofilmie można szukać także rubryk dotyczących dzieci i służby. Tych rubryk w internetowym wykazie nazwisk nie zamieszczono. [14](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [13](https://www.odessa3.org/collections/land/wprussia/)
 
 ### Siedem włók sołtyskich
@@ -1016,6 +1018,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1772 | 168 | Policzone przez Georga Dabinnusa z odpisów katastru. [195](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141) |
 | 1773 | 210 | Liczba podana w opracowaniu Łukasza Sikorry. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) |
 | 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up) |
 | 1858 | 366 | Rok wydania książki adresowej. Dobra i wieś, bez leśniczówki. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
@@ -1799,6 +1802,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 194. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1881, dodatek](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1021) · DE  
    Ogłoszenie nr 108, sąd w Hammersteinie, 16 XI 1881 r. — Odczyt ze skanu · XII 2026
+
+195. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141) · DE  
+   S. 131, poz. 552: „Hansfelde”, 28 włók, 168 mieszkańców. S. 46: v. Grudowski, polski pułkownik w stanie spoczynku, wolny sołtys w Hansfelde. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
