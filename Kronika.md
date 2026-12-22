@@ -182,7 +182,7 @@ Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przes
 
 Sześć lat później Prusy powołały obronę krajową, Landwehrę. Nadziejewo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
-Wielu ludzi nie chciało iść do wojska. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Nadziejewa trafił do Landwehry, nie wiemy. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o wsiach polskojęzycznych. W niemieckich częściach powiatu ludzie stawili się przeważnie bez przymusu. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Nadziejewa trafił do Landwehry, nie wiemy. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 Urzędnicy w Kwidzynie oceniali wtedy, którym okolicom można ufać. Klucz hamersztyński zaliczyli do mieszanych, niemiecko-polskich, z przewagą Niemców. Nadziejewo należało do tych dóbr. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
 
@@ -216,7 +216,7 @@ Jesienią 1824 roku sąd patrymonialny państwa Hammerstein wystawił na sprzeda
 
 Podobnych ogłoszeń było więcej. Na 4 marca 1841 roku wyznaczono licytację gospodarstwa nr 17 we wsi, z majątku zadłużonego Christopha Königa. Liczyło 130 mórg, czyli około 33 hektarów, a wyceniono je na 611 talarów. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
 
-Dwa lata wcześniej pod młotek szła zagroda dużo mniejsza. Należała do Ludwiga Genricha i miała w księdze hipotecznej numer 20. Liczyła 1 morgę i 114 prętów, czyli około 0,4 hektara. Wyceniono ją na 185 talarów. Licytację wyznaczono na 22 stycznia 1839 roku. Nie prowadził jej sąd w Człuchowie, tylko sąd patrymonialny w Polnisch Fuhlbeck. Dlaczego właśnie on, ogłoszenie nie wyjaśnia. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
+Nie każde Hansfelde w dawnych gazetach to Nadziejewo. W 1838 roku ogłoszono licytację zagrody Ludwiga Genricha w Hansfelde. Prowadził ją sąd w Polnisch Fuhlbeck, a to miejscowość z powiatu wałeckiego. Tam też leżała druga wieś Hansfelde, więc ogłoszenie najpewniej dotyczy jej. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
 
 W 1847 roku na licytację trafiło gospodarstwo zagrodnicze nr 37 po małżeństwie Andreasa Rügera: dom, stodoła i 11 mórg. Wyceniono je na 175 talarów. Termin wyznaczono na 25 lutego, żeby spadkobiercy mogli się podzielić. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
 
@@ -745,8 +745,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1824 i 1837** — Ogłoszenia o sprzedaży dobytku Semeraua i parceli Heisego. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
 
 **18 X 1834** — Termin licytacji dóbr Hammerstein, wystawionych przez towarzystwo kredytowe. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
-
-**22 I 1839** — Termin licytacji zagrody Ludwiga Genricha. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
 
 **1839** — Ziemia parafii do oddania w wieczystą dzierżawę. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up)
 
@@ -1496,7 +1494,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi zakładowe powiatu człuchowskiego, s. 36–37. — Odczyt ze skanu · XII 2026
 
 132. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego rejencji w Marienwerder, 1838, nr 46](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up) · DE  
-   Ogłoszenie z Tütz z 29 sierpnia 1838 roku. „Hansfelde, sub Nro. 20”, Ludwig Genrich, 1 morga 114 prętów kwadratowych, 185 talarów, „Patrimonialgericht Polnisch Fuhlbeck”. — Odczyt ze skanu · XII 2026
+   Ogłoszenie z Tütz z 29 sierpnia 1838 roku. „Hansfelde, sub Nro. 20”, Ludwig Genrich, 1 morga 114 prętów kwadratowych, 185 talarów, „Patrimonialgericht Polnisch Fuhlbeck”. Najpewniej chodzi o inne Hansfelde, w powiecie wałeckim, a nie o Nadziejewo. — Odczyt ze skanu · XII 2026
 
 133. [Breslauer Zeitung, nr 176 z 15 IV 1864 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up) · DE  
    Wiadomość urzędowa z Berlina z 14 kwietnia: „Johann Resech zu Hansfelde im Kreise Schlochau”. Wyznanie podaje ministerialny dziennik oświatowy z 1864 roku. — Odczyt ze skanu · XII 2026
