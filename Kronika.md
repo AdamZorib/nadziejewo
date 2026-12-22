@@ -200,6 +200,8 @@ Mützell, t. 2, s. 132. Pozycja 849, niżej Hannsfelderbrück, pozycja 851. Kole
 
 W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [145](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
 
+Jednej z tych nocy przez wieś przejechał najpewniej pruski patrol. Podoficer Griese z sześcioma ludźmi szukał polskich powstańców, sojuszników Napoleona. Wieczorem o wpół do jedenastej był w Czarnem. Mieszkaniec zaprowadził go do wsi, którą zajęli powstańcy. W druku nazywa się „Hersfelde”, ale takiej tu nie było, a Hansfelde leży blisko. Nikt go nie zatrzymał. Polacy siedzieli przy kieliszku. Griese bał się ich zaatakować i pojechał do Raciniewa. Tam o północy wpadł do dworu, a dwie osoby zginęły. [196](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502)
+
 Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Nadziejewie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
 
 Sześć lat później Prusy powołały obronę krajową, Landwehrę. Nadziejewo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
@@ -816,6 +818,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1807** — Wojska badeńskie i polska legia idą ze Szczecinka przez Człuchów pod Gdańsk. [145](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
 
+**II 1807** — Pruski patrol mija nocą zajętą przez powstańców wieś, najpewniej Nadziejewo. [196](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502)
+
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1821** — Hannsfelde w słowniku Mützella: 200 mieszkańców. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
@@ -1136,6 +1140,8 @@ W wykazie katolickich metryk z Czarnego są księgi chrztów, ślubów i pogrz
 Z księgami ewangelickimi jest gorzej. Według serwisu Westpreussen.de starsze spłonęły w 1755 roku, a późniejsze prawdopodobnie przepadły w czasie drugiej wojny światowej. [98](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=613)
 
 Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Wyczechy, do której należało Nadziejewo, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi miały być wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [181](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Wyczechy. [183](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
+
+W 1850 roku szkoła służyła też za miejsce modlitwy. Co dwa tygodnie i w święta rano nauczyciel prowadził w niej nabożeństwo dla ewangelików. Wieś należała do parafii w Czarnem. [197](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177)
 
 W Pile są trzy tropy do historii szkolnej. W zespole 55/907/0, w serii 2.1.2.5, znajdziesz teczki 5572 o szkole w latach 1844–1878, 5573 o budynkach z lat 1884–1930 i 5574 o organizacji nauki i nauczycielach z lat 1850–1927. W sieci sprawdzono opisy. Zawartość teczek wymaga odrębnej kwerendy. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -1805,6 +1811,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 195. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141) · DE  
    S. 131, poz. 552: „Hansfelde”, 28 włók, 168 mieszkańców. S. 46: v. Grudowski, polski pułkownik w stanie spoczynku, wolny sołtys w Hansfelde. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
+
+196. [Eduard von Höpfner, Der Krieg von 1806 und 1807, t. 4, 1851](https://www.digitale-sammlungen.de/de/view/bsb11943731?page=502) · DE  
+   S. 492–493: wypad podoficera Griesego z oddziału Schilla na Hammerstein i Ruthenberg. Odczyt ze skanu. Druk ma „Hersfelde”, najpewniej Hansfelde. — Odczyt ze skanu · XII 2026
+
+197. [A. G. H. Lambeck, Geschichte der Begründung und des Wachsthums der Reformation in Westpreußen, 1850](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177) · DE  
+   S. 165: nabożeństwa prowadzone przez nauczycieli w Hansfelde i Falkenwalde. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
