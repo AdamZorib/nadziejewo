@@ -216,6 +216,8 @@ Co się stało z dobrami po Unruhu? W lipcu 1834 roku miał je w rękach Land
 
 Dłużnika podaje inne ogłoszenie. W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część masy likwidacyjnej landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Już w czerwcu 1830 roku dobrami zarządzał kurator Lesse. Kiedy Gerdes je kupił i od kogo, nie wiemy. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
+Długi dworu zmieniły też Hansfelde. Przy regulacji chłopskich gospodarstw część ziemi przypadła dworowi. W czerwcu 1830 roku dyrekcja towarzystwa kredytowego kazała podzielić ją na działki razem z folwarkiem w Czarnem i oddać w wieczystą dzierżawę. Było tego 1516 mórg pola i 276 mórg łąk. Licytację wyznaczono na 1 września i następne dni. Ile z tej ziemi leżało w Hansfelde, ogłoszenie nie podaje. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
+
 Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Nadziejewo najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
 
 ![Państwo Hammerstein na sprzedaż](assets/herrschaft34.webp)
@@ -775,6 +777,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1822** — Podział gruntów, wspólne łąki i pastwiska. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
 **1824 i 1837** — Ogłoszenia o sprzedaży dobytku Semeraua i parceli Heisego. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
+
+**1 IX 1830** — Termin licytacji działek z folwarku w Czarnem i ziemi dworskiej w Hansfelde. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
 **12 VI 1833** — Termin licytacji dóbr Hammerstein po landracie Gerdesie. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
@@ -1633,6 +1637,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 164. [Amtsblatt der Königlichen Preußischen Regierung zu Bromberg, 1833](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184) · DE  
    S. 176. Ogłoszenie wyższego sądu krajowego w Kwidzynie z 6 lutego 1833 r. Kurator Lesse: rocznik 1830, s. 601, [skan](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663). — Odczyt ze skanu · XII 2026
+
+165. [Amtsblatt der Königlichen Preußischen Regierung zu Bromberg, 1830](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663) · DE  
+   S. 601. Ogłoszenie kuratora Lessego z 30 czerwca 1830 r. W druku „Hahnsfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
