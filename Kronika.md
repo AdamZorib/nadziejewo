@@ -224,7 +224,7 @@ Długi dworu zmieniły też Hansfelde. Gdy chłopi przejmowali ziemię na własn
 
 W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-Gerdes najpewniej już wtedy nie żył. We wrześniu 1823 roku ogłoszono licytację rzeczy po zmarłym landracie Gerdesie. Miała się zacząć 7 października w Niewieścinie koło Świecia. Na sprzedaż były między innymi meble, porcelana, książki i powóz na resorach. [173](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) W kwietniu 1825 roku kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po tym samym Gerdesie. Chętni mieli przyjść 16 maja do dworu w Hammersteinie. [174](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Zgadzają się nazwisko, tytuł i miejsce, więc chodzi najpewniej o jednego człowieka. Dobra Hammerstein licytowano zatem około dziesięciu lat po jego śmierci.
+Gerdes najpewniej już wtedy nie żył. We wrześniu 1823 roku ogłoszono licytację rzeczy po zmarłym landracie Gerdesie. Miała się zacząć 7 października w Niewieścinie koło Świecia. Na sprzedaż były między innymi meble, porcelana, książki i powóz na resorach. [173](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) W kwietniu 1825 roku kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po zmarłym landracie Gerdesie. Chętni mieli przyjść 16 maja do dworu w Hammersteinie. [174](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Nazwisko i tytuł są te same co w ogłoszeniu z 1833 roku, a majątek z 1825 roku obejmował sąsiednie dobra. Chodzi więc najpewniej o jednego człowieka. Jeśli tak, dobra Hammerstein licytowano co najmniej dziewięć lat po jego śmierci.
 
 W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że dobra Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Dłużnikiem był najpewniej Gerdes. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
@@ -524,7 +524,7 @@ W czasie wojny w niemieckich gospodarstwach Nadziejewa pracowali robotnicy prz
 
 W 1945 roku i w kolejnych latach ucieczki i wysiedlenia Niemców oraz osiedlanie się polskich rodzin zmieniły wieś. Dla samego Nadziejewa w wykorzystanych materiałach brakuje imiennej listy pierwszych powojennych mieszkańców. Zachowało się za to świadectwo zmiany w parafii. W spisie proboszczów Czarnego przy ks. Franciszku Rissie widnieje data 26 lutego 1945 roku, a przy ks. Alojzym Körnerze lata 1945–1947. W 1947 roku pojawiają się księża Teodor Jankowiak i Edmund Malich. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
 
-W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Nadziejewie było 45 rodzin polskich i 11 ukraińskich. Liczby osób tabela nie podaje. Ukraińska była więc prawie co piąta rodzina we wsi. [176](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
+W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Nadziejewie było 45 rodzin polskich i 11 ukraińskich. Ukraińska była więc prawie co piąta rodzina we wsi. Liczby osób tabela nie podaje. [176](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
 ### Prośba o fotografię
 
@@ -1002,6 +1002,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 481 | Zestawienia dla gminy wiejskiej. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) |
 | 1939 | 492 | Zestawienia dla gminy wiejskiej. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) |
 | 1970 | 437 | Liczba podana przez gminę. [1](https://czarne.pl/solectwo-nadziejewo.html) |
+| 1988 | 336 | Spis powszechny. Najpewniej z pobliskimi osadami. [179](https://bdl.stat.gov.pl/bdl/start) |
+| 2002 | 336 | Spis powszechny. Najpewniej z pobliskimi osadami. [179](https://bdl.stat.gov.pl/bdl/start) |
+| 2011 | 316 | Spis powszechny. Najpewniej z pobliskimi osadami. [154](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
+| 2021 | 296 | Spis powszechny. Najpewniej z pobliskimi osadami. [179](https://bdl.stat.gov.pl/bdl/start) |
 | 2025 | 180 → 181 | Meldunki we wsi 1 stycznia i 31 grudnia. [57](https://bip.czarne.pl/pobierz/13669#page=14) |
 
 ### Imiona i nazwiska
@@ -1721,6 +1725,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 178. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
    S. 52, sieć Czarne: sołectwo Nadziejewo, numer 5; PGR, zespół Wyczechy: Idaszewo, numer 9. — Odczyt ze skanu · XII 2026
+
+179. [Główny Urząd Statystyczny, ludność w miejscowościach statystycznych, spisy z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
+   Bank Danych Lokalnych, tematy P2883, P2867 i P4182, Nadziejewo, identyfikator 0742598: 336 osób w 1988 r., 336 w 2002 r. i 296 w 2021 r. Bank podaje pierwszą liczbę pod rokiem 1998, bo spis z 1988 r. przeliczono na podział terytorialny z 1 I 1998 r. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
