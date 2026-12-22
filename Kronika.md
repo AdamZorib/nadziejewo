@@ -154,6 +154,8 @@ W tym samym oddziale archiwum osobny dział dotyczy szkoły. Najstarsza z trze
 
 W wydanym w 1868 roku podręczniku Jacobsona nazwę wsi i liczby rozdziela grzbiet książki. Na stronie 132 szukamy numeru 113, a na sąsiedniej odpowiedniego wiersza pomiędzy dobrami w Czarnem i następną pozycją. Miejscowa szkoła miała własny obwód. Poczta była w Czarnem. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
 
+Dziesięć lat wcześniej wydano książkę adresową Prus Zachodnich. Hansfelde to w niej dobra szlacheckie i wieś, razem 366 osób. Należało do zamkowego majątku w Czarnem, którego właścicielem był wtedy Livonius. Osobno zapisano leśniczówkę Hansfelderbrück z dziewięcioma osobami, Groß Hasselberg z 86 i Klein Hasselberg z 82. Idashof w tym wykazie nie ma. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+
 ![Po lewej nazwa wsi](assets/jacob214.jpg)
 
 Jacobson, s. 132. Hansfelde ma numer 113 i status Dorf. W kolejnych kolumnach urząd domenalny i parafie. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
@@ -262,15 +264,15 @@ Gimnazjum w Szczecinku, sprawozdanie z 1907 r., nr 763. Ostatnia kolumna mówi
 
 ### Viehstaedt starszy i młodszy
 
-Księga adresowa majątków z 1903 roku ma dla wsi jeden wiersz: *Hansfelde, Gut, zur Gem. Hansfelde gehörig*. Właścicielem był Gustav Viehstaedt, a dzierżawcą Viehstaedt młodszy. Z 336 hektarów 301 zajmowały pola i ogrody, 19 las, 13 pastwiska, a 2 łąki. W stajniach stało 18 koni, w oborach 82 sztuki bydła, w tym 52 krowy. Było też 240 owiec. Przy świniach wydrukowano kreskę. Czysty dochód gruntowy wyceniono na 2068 marek. Cegielni, o której mówiło ogłoszenie z 1874 roku, księga nie wymienia. [79](https://archive.org/details/WestPrussia-AddressBooks)
+Księga adresowa majątków z 1903 roku ma dla wsi jeden wiersz: *Hansfelde, Gut, zur Gem. Hansfelde gehörig*. Właścicielem był Gustav Viehstaedt, a dzierżawcą Viehstaedt młodszy. Z 336 hektarów 301 zajmowały pola i ogrody, 19 las, 13 pastwiska, a 2 łąki. W stajniach stało 18 koni, w oborach 82 sztuki bydła, w tym 52 krowy. Było też 240 owiec. Przy świniach wydrukowano kreskę. Czysty dochód gruntowy wyceniono na 2068 marek. Cegielni, o której mówiło ogłoszenie z 1874 roku, księga nie wymienia. [79](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
-Obszar prawie się nie zmienił. 1296 mórg z ogłoszenia to około 331 hektarów. Przeliczenie jest nasze i zakłada morgę pruską. Do poczty i stacji w Czarnem było pięć kilometrów, do stacji w Domisławiu dwa. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5) [79](https://archive.org/details/WestPrussia-AddressBooks)
+Obszar prawie się nie zmienił. 1296 mórg z ogłoszenia to około 331 hektarów. Przeliczenie jest nasze i zakłada morgę pruską. Do poczty i stacji w Czarnem było pięć kilometrów, do stacji w Domisławiu dwa. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5) [79](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 ![Majątek Hansfelde w księdze adresowej z 1903 roku](assets/gab1903.jpg)
 
-Strony 142 i 143. Hansfelde to drugi wiersz, pod majątkiem Hammerstein należącym do skarbu państwa. Wycinki zestawiono z nagłówkami tabel. [79](https://archive.org/details/WestPrussia-AddressBooks)
+Strony 142 i 143. Hansfelde to drugi wiersz, pod majątkiem Hammerstein należącym do skarbu państwa. Wycinki zestawiono z nagłówkami tabel. [79](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
-Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Waltera zapisano właśnie jako właściciela majątku w Hansfelde. Najpewniej miał we wsi inny majątek. Dziennik urzędowy w latach dziewięćdziesiątych XIX wieku nazywa właścicielami majątków w Hansfelde ich obu, Viehstaedta i Dogsa. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up) Osobny wiersz ma Idashof, wtedy jeszcze część obszaru dworskiego w Czarnem: 163 hektary, właściciel Otto Müller, 14 koni, 40 sztuk bydła, 60 owiec i 10 świń. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) [79](https://archive.org/details/WestPrussia-AddressBooks)
+Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Waltera zapisano właśnie jako właściciela majątku w Hansfelde. Najpewniej miał we wsi inny majątek. Dziennik urzędowy w latach dziewięćdziesiątych XIX wieku nazywa właścicielami majątków w Hansfelde ich obu, Viehstaedta i Dogsa. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up) Osobny wiersz ma Idashof, wtedy jeszcze część obszaru dworskiego w Czarnem: 163 hektary, właściciel Otto Müller, 14 koni, 40 sztuk bydła, 60 owiec i 10 świń. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) [79](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 ### Dwaj gospodarze w jednym urzędzie
 
@@ -590,6 +592,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1844–1878** — Najstarsza z trzech teczek szkolnych w wykazie. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
+**1858** — Książka adresowa: 366 mieszkańców, dobra należą do Livoniusa. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+
 **1868** — Publikacja podręcznika Jacobsona. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
 
 **1874** — Ogłoszenie o sprzedaży majątku z cegielnią. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
@@ -620,7 +624,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1903** — Walter Dogs z maturą w Szczecinku. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
 
-**1903** — Gustav Viehstaedt właścicielem majątku, 336 hektarów. [79](https://archive.org/details/WestPrussia-AddressBooks)
+**1903** — Gustav Viehstaedt właścicielem majątku, 336 hektarów. [79](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 **1904** — Wiadomość o telegrafie i publicznym telefonie. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
 
@@ -716,6 +720,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 210 | Liczba podana w opracowaniu Łukasza Sikorry. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) |
 | 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up) |
+| 1858 | 366 | Rok wydania książki adresowej. Dobra i wieś, bez leśniczówki. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
 | 1868 | 357 | Rok publikacji podręcznika, 41 budynków mieszkalnych. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
 | 1885 | 421 | Spis 1 grudnia, 49 domów i 72 gospodarstwa. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1910 | 334 | Spis 1 grudnia, 988,3 ha. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
@@ -1135,7 +1140,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 78. [Uchwała Rady Miejskiej w Czarnem nr XII/79/07 z 21 XI 2007 r.](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77) · PL  
    Dz. Urz. Woj. Pomorskiego nr 34 z 8 V 2008 r., poz. 1051. Załącznik nr 10, § 1 ust. 2 na s. 3569 (obraz 77). Źródło historyczne. — Odczyt ze skanu · XII 2026
 
-79. [Westpreussisches Güter-Adressbuch, wyd. Paul Niekammer](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+79. [Westpreussisches Güter-Adressbuch, wyd. Paul Niekammer](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) · DE  
    Szczecin 1903, s. 142–143. Hansfelde, Gut, oraz Idashof. W zbiorze plik z 1903 r., strony 178–179. Zestawiono nagłówki i wiersze dwóch stron. — Odczyt ze skanu · XII 2026
 
 80. [Hermann Freytag, Ein Stolper Ordiniertenverzeichnis](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up) · DE  
@@ -1218,6 +1223,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) · DE  
    Lipsk 1911, s. 22, poz. 561 z przypisem wydawcy. Lista właścicieli z powiatu chojnickiego z 1775 roku, dopisana do listy landrata von Weihera z 1774 roku. — Odczyt ze skanu · XII 2026
+
+107. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) · DE  
+   S. 199. „Hansfelde, adl. Gut u. Df., 366 E.”, należy do dóbr Schloss Hammerstein, właściciel Livonius. Osobno Hansfelderbrück, Groß i Klein Hasselberg. Idashof w wykazie nie ma. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
