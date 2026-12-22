@@ -90,6 +90,8 @@ W indeksie Reubena Drefsa wyszukanie samego słowa *Hansfelde* prowadzi równie
 
 Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraima, Catharinę Wernerin i wdowę zapisaną jako Fetkenauerin. Indeks informuje, że na mikrofilmie można szukać także rubryk dotyczących dzieci i służby. Tych rubryk w internetowym wykazie nazwisk nie zamieszczono. [14](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [13](https://www.odessa3.org/collections/land/wprussia/)
 
+W Hansfelde był też właściciel szlachecki. Pruska lista z 1775 roku wymienia von Grudowskiego, bez imienia i wieku. Miał dobra sołeckie, po niemiecku *Schulzengut*. Obok stoi krótka uwaga: „nach Polen gegangen”, poszedł do Polski. Wydawca listy przypomina w przypisie, że sama wieś była królewska. Kiedy Grudowski wyjechał i kto przejął jego ziemię, nie wiemy. [106](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+
 ### Siedmioro dzieci Ottona Castnera
 
 Otto Samuel Castner urodził się w 1733 roku w Stepnicy nad Zalewem Szczecińskim. Był inspektorem dóbr, potem inspektorem magazynu w Kołobrzegu. W 1787 roku zapisano go jako *Köllmer und Lehnsmann zu Hansfelde bei Hammerstein*. Miał więc ziemię na prawie chełmińskim i jako lennik. [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
@@ -566,6 +568,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1772–1773** — Pruski kataster i pierwsze tropy rodzinne. [13](https://www.odessa3.org/collections/land/wprussia/)
 
+**1775** — Von Grudowski, właściciel dóbr sołeckich, „poszedł do Polski”. [106](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+
 **ok. 1776** — Przekaz o nauczycielu Kretschmerze. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
 **1784–1800** — W Hansfelde rodzi się siedmioro dzieci Castnerów. [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
@@ -738,6 +742,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Marcin Teofil Bross** — Historia kościoła
 
 **Martin i Michel Dorau** — Kataster · 1772/73
+
+**von Grudowski** — Dobra sołeckie · 1775
 
 **Catharina Wernerin** — Kataster · 1772/73
 
@@ -1209,6 +1215,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [Der Gesellige, nr 254 z 29 X 1892 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n2/mode/1up) · DE  
    Wiadomość z Hammerstein z 27 października. W druku „Hausfelde”. — Sprawdzono na obrazie strony · XII 2026
+
+106. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) · DE  
+   Lipsk 1911, s. 22, poz. 561 z przypisem wydawcy. Lista właścicieli z powiatu chojnickiego z 1775 roku, dopisana do listy landrata von Weihera z 1774 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
