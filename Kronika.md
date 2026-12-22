@@ -172,6 +172,8 @@ Jesienią 1824 roku sąd patrymonialny państwa Hammerstein wystawił na sprzeda
 
 Podobnych ogłoszeń było więcej. Na 4 marca 1841 roku wyznaczono licytację gospodarstwa nr 17 we wsi, z majątku zadłużonego Christopha Königa. Liczyło 130 mórg, czyli około 33 hektarów, a wyceniono je na 611 talarów. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
 
+Trzy lata wcześniej pod młotek szła zagroda dużo mniejsza. Należała do Ludwiga Genricha i miała w księdze hipotecznej numer 20. Liczyła 1 morgę i 114 prętów, czyli około 0,4 hektara. Wyceniono ją na 185 talarów. Licytację wyznaczono na 22 stycznia 1839 roku. Nie prowadził jej sąd w Człuchowie, tylko sąd patrymonialny w Polnisch Fuhlbeck. Dlaczego właśnie on, ogłoszenie nie wyjaśnia. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
+
 Znacznie mniejsze było gospodarstwo zagrodnicze nr 37 po małżeństwie Andreasa Rügera: dom, stodoła i 11 mórg. Wyceniono je na 175 talarów. Licytację wyznaczono na 25 lutego 1847 roku, żeby spadkobiercy mogli się podzielić. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
 
 W marcu 1839 roku urząd w Człuchowie ogłosił, że odda w wieczystą dzierżawę gospodarstwo należące do parafii. Były to pola, łąki i pastwiska, razem ponad 279 mórg magdeburskich, bez żadnych budynków. Po przeliczeniu wychodzi około 71 hektarów. Mniej więcej tyle miały cztery włóki, które plebanowi przyznano w 1374 roku i które zapisuje jeszcze rejestr z 1570 roku. Czy to ta sama ziemia, ogłoszenie nie mówi. Przeliczenie jest nasze. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
@@ -661,6 +663,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1824 i 1837** — Ogłoszenia o sprzedaży dobytku Semeraua i parceli Heisego. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
 
 **18 X 1834** — Termin licytacji dóbr Hammerstein, wystawionych przez towarzystwo kredytowe. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
+
+**22 I 1839** — Termin licytacji zagrody Ludwiga Genricha. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
 
 **1839** — Ziemia parafii do oddania w wieczystą dzierżawę. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up)
 
@@ -1398,6 +1402,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up) · PL  
    Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi zakładowe powiatu człuchowskiego, s. 36–37. — Odczyt ze skanu · XII 2026
+
+132. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego rejencji w Marienwerder, 1838, nr 46](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up) · DE  
+   Ogłoszenie z Tütz z 29 sierpnia 1838 roku. „Hansfelde, sub Nro. 20”, Ludwig Genrich, 1 morga 114 prętów kwadratowych, 185 talarów, „Patrimonialgericht Polnisch Fuhlbeck”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
