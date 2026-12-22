@@ -56,6 +56,8 @@ Tytuł dokumentu dla Kaspra Knuta z 13 stycznia 1502 roku i jego pierwsze wier
 
 W lutym 1503 roku zgodę na wykupienie dóbr od Knutów dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał. 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie, a król dopisał mu na nich 100 florenów węgierskich. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
+W czerwcu 1503 roku Knutowie dostali też zgodę na wykup młyna pod Czarnem i na odbudowę drugiego. Wpis wspomina przy tym Wronkow Młyn, stojący blisko miasta nad rzeką Czarną. W 1526 roku młyn o nazwie *Wronckemuele* należał do Henninga de Wolde, razem z czterema łanami w Raciniewie. [142](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) Czy to ten sam młyn i czy dzisiejsze Wronkowo ma od niego nazwę, nie wiemy. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
 O Nadziejewo był w 1504 roku spór. 3 kwietnia w Toruniu, na żądanie Górskiego, wyznaczono jemu i Knutowi termin na 29 kwietnia. Knut miał złożyć dokumenty, które, jak twierdził, posiadał na wieś *Annusfelth* i na dwanaście borów. Wyroku nie znamy. W grudniu Kasper nadal miał Nadziejewo, więc najpewniej się obronił. [152](http://agadd2.home.net.pl/metrykalia/MK/0020/PL_1_4_1-020_0549.html) [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 23 lutego 1507 roku prawa Knutów potwierdził Zygmunt Stary. Miasto i wsie mógł od nich wykupić tylko sam król, własnymi pieniędzmi i razem z zamkiem w Człuchowie. Nadziejewo zapisano w księdze jako *Hannusfelth*. [134](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
@@ -77,8 +79,6 @@ W czerwcu 1576 roku Stefan Batory chciał odebrać Konarskim starostwo, bo nie 
 Wiosną 1577 roku ziemią zarządzała wdowa po Feliksie. Pomorski książę Kazimierz oskarżył ją wtedy o zajęcie gruntu Linow w okolicy Bobolic. [149](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) [150](https://archive.org/details/10000743bsb/page/n91) Król zakazał jej zmian do czasu wytyczenia granicy. [143](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm) Spór nie dotyczył Nadziejewa. Opisuje go [kronika Domisławia](https://adamzorib.github.io/domislaw/#wdowa).
 
 Następnym starostą był Michał Konarski. Dostał starostwo na całe życie za walkę przy oblężeniu Pskowa. Daty nadania nie znamy. 3 marca 1585 roku Batory rozszerzył dożywocie na żonę Michała, Dorotę z Rembowa. [144](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
-
-W czerwcu 1503 roku Knutowie dostali też zgodę na wykup młyna pod Czarnem i na odbudowę drugiego. Wpis wspomina przy tym Wronkow Młyn, stojący blisko miasta nad rzeką Czarną. W 1526 roku młyn o nazwie *Wronckemuele* należał do Henninga de Wolde, razem z czterema łanami w Raciniewie. [142](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) Czy to ten sam młyn i czy dzisiejsze Wronkowo ma od niego nazwę, nie wiemy. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 ### Dwie karczmy i jeden rzemieślnik
 
@@ -246,7 +246,7 @@ Idashofu, dzisiejszego Wronkowa, najpewniej nie udało się sprzedać. Już w st
 
 W 1891 roku do gminy Hansfelde przyłączono prawie 14 hektarów gospodarza Klaggego. Wcześniej jego pole należało do obszaru dworskiego Czarne. [187](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=455)
 
-### Dwie sprzedaże i pole bez budynków
+### Licytacje i pole bez budynków
 
 Jesienią 1824 roku sąd patrymonialny, czyli sąd właściciela dóbr Hammerstein, wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
 
@@ -254,17 +254,17 @@ We wsi były wtedy też duże gospodarstwa w wieczystej dzierżawie. Jedno mia�
 
 Sześć lat później podobne gospodarstwo chciał sprzedać Kriesel. 3 marca 1832 roku pisał z Hansfelde, że ma 18 włók i 18 mórg miary magdeburskiej, dobrą ziemię i łąki na 36–40 fur siana. Czy to ta sama ziemia, którą miał Klawitter, nie wiemy. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
 
-Podobnych ogłoszeń było więcej. Na 4 marca 1841 roku wyznaczono licytację gospodarstwa nr 17 we wsi, z majątku zadłużonego Christopha Königa. Liczyło 130 mórg, czyli około 33 hektarów, a wyceniono je na 611 talarów. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
-
-Nie każde Hansfelde w dawnych gazetach to Nadziejewo. W 1838 roku ogłoszono licytację zagrody Ludwiga Genricha w Hansfelde. Prowadził ją sąd w Polnisch Fuhlbeck, a to miejscowość z powiatu wałeckiego. Tam też leżała druga wieś Hansfelde, więc ogłoszenie najpewniej dotyczy jej. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
-
-W 1847 roku na licytację trafiło gospodarstwo zagrodnicze nr 37 po małżeństwie Andreasa Rügera: dom, stodoła i 11 mórg. Wyceniono je na 175 talarów. Termin wyznaczono na 25 lutego, żeby spadkobiercy mogli się podzielić. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
-
 W marcu 1839 roku urząd w Człuchowie ogłosił, że odda w wieczystą dzierżawę gospodarstwo należące do parafii. Były to pola, łąki i pastwiska, razem ponad 279 mórg magdeburskich, bez żadnych budynków. Po przeliczeniu wychodzi około 71 hektarów. Mniej więcej tyle miały cztery włóki, które plebanowi przyznano w 1374 roku i które zapisuje jeszcze rejestr z 1570 roku. Czy to ta sama ziemia, ogłoszenie nie mówi. Przeliczenie jest nasze. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 ![Kościelne gospodarstwo bez budynków](assets/pfarr1839.webp)
 
 Oeffentlicher Anzeiger, 1839. Drugie ogłoszenie zaczyna się od słów Das zu adel. Hansfelde bei Hammerstein. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up)
+
+Długi miał też Christoph König. Na 4 marca 1841 roku wyznaczono licytację jego gospodarstwa nr 17 we wsi. Liczyło 130 mórg, czyli około 33 hektarów, a wyceniono je na 611 talarów. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
+
+W 1847 roku na licytację trafiło gospodarstwo zagrodnicze nr 37 po małżeństwie Andreasa Rügera: dom, stodoła i 11 mórg. Wyceniono je na 175 talarów. Termin wyznaczono na 25 lutego, żeby spadkobiercy mogli się podzielić. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
+
+Nie każde Hansfelde w dawnych gazetach to Nadziejewo. W 1838 roku ogłoszono licytację zagrody Ludwiga Genricha w Hansfelde. Prowadził ją sąd w Polnisch Fuhlbeck, a to miejscowość z powiatu wałeckiego. Tam też leżała druga wieś Hansfelde, więc ogłoszenie najpewniej dotyczy jej. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
 
 ### Kto uprawiał kościelną ziemię
 
