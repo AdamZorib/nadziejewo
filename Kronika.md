@@ -210,6 +210,8 @@ Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już 
 
 Z tą rodziną mogą się wiązać nazwy dwóch folwarków. Podręcznik szlachty pruskiej zapisuje Idashof, Franzenshof i Hansfelde przy Georgu Friedrichu Livoniusie. Urodził się w 1792 roku, szlachectwo dostał 10 marca 1860 roku, zmarł w styczniu 1867 roku. 20 listopada 1850 roku ożenił się w Hammersteinie po raz czwarty, z Idą von Damitz. Jego syn Franz był przez pewien czas panem na Hammersteinie. Idashof mógł więc dostać nazwę od Idy, a Franzenshof od Franza. To nasz domysł. Pasuje do niego to, że książka adresowa z 1858 roku Idashofu jeszcze nie wymienia. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
+Który Livonius miał wtedy dobra Hammerstein, a z nimi Hansfelde? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Hammerstein „Livonius, Amtsrath”. Tytuł radcy urzędowego nosił Georg Friedrich, więc chodzi najpewniej o niego, a nie o syna Franza. Osobnego wpisu dla Hansfelde nie ma, bo należało do tych dóbr. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
 ### Dwie sprzedaże i pole bez budynków
 
 Jesienią 1824 roku sąd patrymonialny państwa Hammerstein wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
@@ -759,6 +761,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 II 1847** — Termin licytacji zagrody po Andreasie Rügerze. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
 
 **1844–1878** — Najstarsza z trzech teczek szkolnych w wykazie. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**ok. 1856** — Wykaz dóbr rycerskich: Hammerstein należy do radcy Livoniusa. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 **1858** — Książka adresowa: 366 mieszkańców, dobra należą do Livoniusa. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
@@ -1567,6 +1571,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 156. [Raport o stanie Gminy Czarne za 2020 rok](https://bip.czarne.pl/pobierz/9125) · PL  
    Wyróżnienie w Pomorskim Konkursie Piękna Wieś, wręczone 21 IX 2020 r. — Tekst cyfrowy · XII 2026
+
+157. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
+   Berlin 1857, s. 53, powiat Schlochau, nr 20: „Hammerstein. Hr. Livonius, Amtsrath.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
