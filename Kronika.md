@@ -220,6 +220,8 @@ Długi dworu zmieniły też Hansfelde. Przy regulacji chłopskich gospodarstw cz
 
 W samej wsi były już wtedy duże gospodarstwa w wieczystej dzierżawie. Jedno miał Johann Klawitter. Liczyło 261 mórg chełmińskich, czyli około 147 hektarów, i było warte 3576 talarów. W 1826 roku sąd dworski w Czarnem sprzedawał je za długi. Kolejny termin wypadł 22 września. Wcześniejsze próby się nie udały, bo ogłoszenie mówi o licytacji „ponownie” wyznaczonej. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
 
+Sześć lat później podobne gospodarstwo chciał sprzedać Kriesel. 3 marca 1832 roku pisał z Hansfelde, że ma 18 włók i 18 mórg, dobrą ziemię i łąki na 36–40 fur siana. Czy to ta sama ziemia, którą miał Klawitter, nie wiemy. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
+
 Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Nadziejewo najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
 
 ![Państwo Hammerstein na sprzedaż](assets/herrschaft34.webp)
@@ -783,6 +785,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 IX 1826** — Ponowny termin licytacji gospodarstwa Johanna Klawittera. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
 
 **1 IX 1830** — Termin licytacji działek z folwarku w Czarnem i ziemi dworskiej w Hansfelde. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
+
+**3 III 1832** — Kriesel ogłasza sprzedaż gospodarstwa w Hansfelde. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
 
 **12 VI 1833** — Termin licytacji dóbr Hammerstein po landracie Gerdesie. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
@@ -1647,6 +1651,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 166. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1826, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398) · DE  
    S. 2 dodatku, obraz 398. Ogłoszenie sądu patrymonialnego Hammerstein z 6 czerwca 1826 r. „Hansfelde, zur Herrschaft Hammerstein gehörig und im Schlochauschen Landraths-Kreise”. — Odczyt ze skanu · XII 2026
+
+167. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1832, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164) · DE  
+   S. 2 dodatku, obraz 164. „Hansfelde b. Hammerstein den 3. März 1832. Kriesel.” — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
