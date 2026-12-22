@@ -144,6 +144,10 @@ Jacobson, s. 133. Wiersz zaczyna się od Hansfelde jako obwodu szkolnego. Po pol
 
 Wśród 108 budynków wyodrębniono 41 mieszkalnych. Wieś liczyła 357 osób. Dwie widoczne rubryki wyznaniowe dają 268 ewangelików i 85 katolików, razem 353. Z tej tabeli nie dowiemy się, do jakiej wspólnoty należały pozostałe cztery osoby. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
 
+Osobne wiersze mają trzy miejsca, które po wojnie znalazły się w gromadzie Nadziejewo. W majątku Idashof, późniejszym Idaszowie, mieszkało 19 osób, a w folwarku Franzenshof, późniejszym Frankowie, 12. Razem miały 1894,47 morgi, czyli około 484 hektarów. W leśniczówce Hansfelderbrück, późniejszym Janowcu, mieszkało 13 osób. W każdym z tych miejsc był jeden dom, a wszyscy mieszkańcy byli ewangelikami. Należeli do obwodu szkolnego dóbr w Czarnem, nie do szkoły w Hansfelde. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
+Do szkoły w Hansfelde przypisano za to dwie kolonie, Groß i Klein Hasselberg. Miały 13 i 7 domów. W mniejszej mieszkały 54 osoby. Przy większej druk podaje 101 mieszkańców, ale 104 ewangelików, więc jedna z tych liczb jest błędna. Po wojnie nazwę Hasselberg zastąpiła Orzechówka. Której kolonii to dotyczy, wykaz z 1948 roku nie wyjaśnia. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+
 ### Cegielnia w ogłoszeniu z Poznania
 
 9 lipca 1874 roku Posener Zeitung zamieściła ofertę sprzedaży sześciu majątków należących do dóbr Hammerstein. Listę otwiera Hansfelde. Na 1296 mórg składało się 500 mórg ciężkiej ziemi pod pszenicę, 666 ziemi średniej, 80 lżejszej, 30 łąk i 20 ogrodu. W dwóch ostatnich słowach opisu odnotowano cegielnię. Oferty do 27 lipca przyjmował Johannes Otzen. Ogłoszenie dotyczy majątku, nie całej wsi. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
@@ -907,7 +911,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Ephraim, Faerber, Fetkenauer i Fetkenauerin. W tym samym pliku występuje inne Hansfelde podległe urzędowi Crone. — Indeks nazwisk · XII 2026
 
 17. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) · DE  
-   1868, powiat Schlochau, s. 132–133, nr 113. Nazwa i status wsi po lewej, zabudowa, ludność i wyznania po prawej. — Odczyt obu stron · XII 2026
+   1868, powiat Schlochau, s. 132–133, nr 113, 114, 116 i 117 (Hansfelde, Hansfelderbrück, Groß i Klein Hasselberg), s. 130–131, nr 81 (Franzenshof), s. 134–135, nr 134 (Idashof). Nazwa i status wsi po lewej, zabudowa, ludność i wyznania po prawej. — Odczyt obu stron · XII 2026
 
 18. [Księgi katolickiej parafii Hammerstein, karta 639](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) · AKTA  
    Westpreussen.de. Spis zachowanych serii dla Czarnego. W wykazie Archiwum Diecezjalnego w Koszalinie chrzty, śluby i pogrzeby od 1715 r. — Inwentarz · XII 2026
