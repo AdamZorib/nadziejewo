@@ -208,6 +208,10 @@ Rok szkolny 1894/95, drukowana s. 41. Szukaj słowa Bücherprämien i nazwy pow
 
 Latem 1897 roku gazeta z Grudziądza zbierała pieniądze dla ofiar powodzi. 5 września pokwitowała 7 marek i 25 fenigów ze szkoły w Hansfelde koło Hammerstein. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_208_264723)
 
+### Dwa gospodarstwa jednego dnia
+
+26 października 1892 roku we wsi pod Czarnem spłonęły dwa gospodarstwa chłopskie. W jednym zginęły świnie, w drugim około osiemdziesięciu owiec. O podpalenie podejrzewano wędrownego czeladnika, którego zatrzymano. Gazeta wydrukowała nazwę „Hausfelde” i dodała, że wieś leży blisko Hammerstein. Najpewniej chodzi więc o Hansfelde. Nazwisk gospodarzy nie podała. Czy czeladnika skazano, nie wiemy. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n2/mode/1up)
+
 ## 1903–1939 · Telegram z Hansfelde
 
 Wiosną 1903 roku w jednej grupie absolwentów szczecineckiego gimnazjum znaleźli się urodzony w Domisławiu Hugo Nitz i Walter Dogs z Nadziejewa. Pierwszy wybrał filologię, drugi chemię. Przy nazwisku Waltera zapisano datę 24 maja 1881 roku, wyznanie ewangelickie i zajęcie ojca, właściciela majątku w Hansfelde. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
@@ -597,6 +601,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1891** — Viehstaedt znowu przełożonym okręgu Hammerstein. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up)
 
 **1892** — Franz Dogs na liście uczniów w Debrznie. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
+
+**26 X 1892** — Płoną dwa gospodarstwa, najpewniej w Hansfelde. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n2/mode/1up)
 
 **1894** — Franz Dogs w wykazie egzaminowanych w Debrznie. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up)
 
@@ -1200,6 +1206,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [P. Gehrke, Danziger Schulalmanach für Westpreussen, 1911](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) · DE  
    Rocznik VII, s. 91, obraz 89. Powiat Schlochau, szkoły według liczby nauczycieli, bez nazwisk. Hansfelde w grupie szkół z jedną siłą nauczycielską. Pomorska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
+
+105. [Der Gesellige, nr 254 z 29 X 1892 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n2/mode/1up) · DE  
+   Wiadomość z Hammerstein z 27 października. W druku „Hausfelde”. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
