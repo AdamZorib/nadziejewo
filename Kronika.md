@@ -150,7 +150,9 @@ Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraim
 
 ### Siedem włók sołtyskich
 
-W rejestrach królewskiej kancelarii zapisano, kto miał dostać ziemię sołtysa. 24 grudnia 1765 roku siedem włók sołtyskich „we wsi Hansfeld” dostał Jędrzej Grudowski, czyli Andrzej. Były wolne po ostatnim prawnym posiadaczu. Siedem wolnych włók miał przy sołectwie już przywilej dla wsi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+W lutym 1699 roku król potwierdził przywilej następcom Andrzeja Helwiga. Dotyczył pięciu łanów we wsi „Hansfeld”. [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm) W 1635 roku pola w tej wsi miał przejąć Rydgier Helwide. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183) Nazwiska są podobne, ale czy to jedna rodzina, nie wiemy.
+
+W rejestrach królewskiej kancelarii zapisano też, kto miał dostać ziemię sołtysa. 24 grudnia 1765 roku siedem włók sołtyskich „we wsi Hansfeld” dostał Jędrzej Grudowski, czyli Andrzej. Były wolne po ostatnim prawnym posiadaczu. Siedem wolnych włók miał przy sołectwie już przywilej dla wsi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Siedem włók dla Grudowskiego](assets/sig1765.webp)
 
@@ -757,6 +759,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1646** — Starostwo hamersztyńskie przechodzi na Michała Karola Radziwiłła. [124](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
 
 **1664** — Folwark po potopie nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**II 1699** — Następcy Andrzeja Helwiga mają potwierdzony przywilej na pięć łanów. [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm)
 
 **5 VII 1720** — Komisja ma oddzielić grunt królewskiego młyna od Łoży. [169](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm)
 
@@ -1675,6 +1679,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 170. [Amtsblatt der Königlichen Regierung zu Stettin, 1828, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48) · DE  
    S. 18 (obraz 48). Holzverkauf, Hammerstein, 14 stycznia 1828 r., podpisał landrat Lesse jako kurator dóbr. — Odczyt ze skanu · XII 2026
+
+171. [Metryka Koronna, Sigillata 15, część 2, lata 1697–1702](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 32: „Successorum Famati Andreae Helvig super Quinque Laneos in villa Hansfeld”. Wpis ma „pod tą samą datą”, poprzednia data to 21 lutego 1699 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
