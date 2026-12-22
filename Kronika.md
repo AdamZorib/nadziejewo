@@ -214,6 +214,8 @@ S. 159, ten sam numer na prawym skraju. W kolumnach wyznaniowych 338 ewangelik�
 
 W 1887 roku wykaz szkół wymienia w Nadziejewie jedną klasę, jednego nauczyciela i 110 uczniów. Dla Friedricha Draheima podaje datę urodzenia 11 listopada 1817 roku oraz seminarium w Tucholi z rokiem 1837. Określenie „jednoklasowa” opisuje organizację szkoły. Z tej rubryki nie wynika, że wszystkie dzieci siedziały w izbie jednocześnie. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
+Draheim uczył tu wtedy od dawna. Posadę w Hansfelde dostał na stałe 12 sierpnia 1841 roku, w wieku dwudziestu trzech lat. [118](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up)
+
 W marcu 1900 roku posada w szkole w Hansfelde była wolna. Kandydaci mieli się zgłaszać do inspektora Lettaua w Człuchowie. Kto odszedł i kto przyszedł, gazeta nie podała. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up)
 
 W 1911 roku szkoła w Hansfelde nadal miała jednego nauczyciela. Gdański almanach szkolny podaje tylko liczbę, bez nazwiska. [104](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
@@ -619,6 +621,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1840** — Wydzielenie Wronkowa i Wierzbnika. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 **4 III 1841** — Termin licytacji gospodarstwa Christopha Königa. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
+
+**12 VIII 1841** — Friedrich Draheim zostaje na stałe nauczycielem w Hansfelde. [118](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up)
 
 **1841** — Livonius w imieniu dworu w Czarnem spiera się o pastwisko. [109](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up)
 
@@ -1300,6 +1304,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1846, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up) · DE  
    Poz. 20. Ogłoszenie sądu patrymonialnego państwa Hammerstein z 28 X 1846 r. — Odczyt ze skanu · XII 2026
+
+118. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up) · DE  
+   S. 383, wykaz nauczycieli, nr 56: „Friedrich Draheim, Hansfelde, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
