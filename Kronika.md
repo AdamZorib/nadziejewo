@@ -84,7 +84,7 @@ W czerwcu 1503 roku Knutowie dostali też zgodę na wykup młyna pod Czarnem i�
 
 Po pokoju toruńskim z 1466 roku wieś należała do dóbr królewskich starostwa hamersztyńskiego. W 1499 roku występuje wśród wsi, które miał przejąć Kasper Knut. W XVI wieku mieszkańcy uprawiali len i zakładali sady wiśniowe. Sołtysi mieli przewozić miód do Gdańska. [1](https://czarne.pl/solectwo-nadziejewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
-W rejestrze z 1570 roku *Hanszweldt* sąsiaduje na papierze z Sokołem i Domisławiem. Z siedemdziesięciu łanów cztery przypadały plebanowi, trzydzieści jeden zapisano przy folwarku razem z pustkami, a trzydzieści pięć jako osiadłe. Zapisano też dwie karczmy dziedziczne i rzemieślnika. Wydawca w przypisie podał „Stary Dwór, Janpole”. Słownik nazw miejscowych wiąże ten konkretny wpis z Nadziejewem. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
+W rejestrze z 1570 roku *Hanszweldt* sąsiaduje na papierze z Sokolem i Domisławiem. Z siedemdziesięciu łanów cztery przypadały plebanowi, trzydzieści jeden zapisano przy folwarku razem z pustkami, a trzydzieści pięć jako osiadłe. Zapisano też dwie karczmy dziedziczne i rzemieślnika. Wydawca w przypisie podał „Stary Dwór, Janpole”. Słownik nazw miejscowych wiąże ten konkretny wpis z Nadziejewem. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
 
 Stawki z rejestru dają 746 groszy. Przy przeliczniku 30 groszy za floren to 24 floreny i 26 groszy, o 16 groszy więcej, niż wynosi suma w druku. Skąd ta różnica? Warto byłoby porównać wydanie z rękopisem. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [61](https://repozytorium.uni.lodz.pl/bitstream/handle/11089/38791/8346-Tekst_artykulu-21587-1-10-20200927.pdf?isAllowed=y&sequence=1#page=4)
 
@@ -628,7 +628,7 @@ Na dożynkach opisanych we wrześniu 1995 roku Z. Kozioł z Nadziejewa i B. Tr
 
 ### Stoły, drogi i pokaz wideo
 
-Na miejsko-gminnych dożynkach w Bińczu w 1986 roku własne stoisko miały gospodynie z Nadziejewa. Wśród stołów kilku wsi reporter oglądał hafty, wełniane swetry, warzywa i owoce. Dwa lata później urzędowy spis dróg połączył Nadziejewo z fermą we Wronkowie, Sokołem oraz przez Janowiec z Zadębiem. 31 maja 1989 roku Głos Pomorza zaprosił dzieci do świetlicy wiejskiej na bezpłatny pokaz wideo następnego dnia o jedenastej. Za zaproszeniem stali kandydujący do Sejmu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
+Na miejsko-gminnych dożynkach w Bińczu w 1986 roku własne stoisko miały gospodynie z Nadziejewa. Wśród stołów kilku wsi reporter oglądał hafty, wełniane swetry, warzywa i owoce. Dwa lata później urzędowy spis dróg połączył Nadziejewo z fermą we Wronkowie, Sokolem oraz przez Janowiec z Zadębiem. 31 maja 1989 roku Głos Pomorza zaprosił dzieci do świetlicy wiejskiej na bezpłatny pokaz wideo następnego dnia o jedenastej. Za zaproszeniem stali kandydujący do Sejmu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
 
 ## 1990–2026 · Co się stało z czterema pucharami?
 
@@ -670,7 +670,7 @@ W 2002 roku organizację przejął Domisław. Grażyna Jastrzębowska tłumaczy
 
 We wrześniu 2001 roku „Dziennik Człuchowski” zaliczył Nadziejewo i Wyczechy do wsi całkowicie skanalizowanych. To ocena podana w relacji z gminy. Osobną sprawą są daty przyłączenia poszczególnych domów i to, jak daleko poza zwartą zabudowę sięgała wówczas sieć. [77](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
 
-W statucie uchwalonym w listopadzie 2007 roku obok Nadziejewa znajdziemy Grabowiec, Wierzbnik, Wronkowo i Janowiec. Połóżmy obok siebie oba wykazy, z 1948 i 2007 roku. Z leśniczówek wymienionych tuż po wojnie powtarza się Janowiec. Dzisiejszy czytelnik może w ten sposób prześledzić losy nazwy przez prawie sześćdziesiąt lat, choć zmieniły się zarówno sąsiednie pozycje w spisie, jak i zadania wiejskich władz. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
+W statucie uchwalonym w listopadzie 2007 roku obok Nadziejewa znajdziemy Grabowiec, Wierzbnik, Wronkowo i Janowiec. Połóżmy obok siebie oba wykazy, z 1948 i 2007 roku. Z leśniczówek wymienionych tuż po wojnie powtarza się Janowiec. Wierzbnik i Wronkowo to dawne Frankowo i Idaszów z wykazu z 1948 roku. [114](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) Dzisiejszy czytelnik może w ten sposób prześledzić losy nazwy przez prawie sześćdziesiąt lat, choć zmieniły się zarówno sąsiednie pozycje w spisie, jak i zadania wiejskich władz. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
 
 ![Pięć nazw jednego sołectwa](assets/nad07.jpg)
 
@@ -836,9 +836,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1841** — Livonius w imieniu dworu w Czarnem spiera się o pastwisko. [109](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up)
 
-**25 II 1847** — Termin licytacji zagrody po Andreasie Rügerze. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
-
 **1844–1878** — Najstarsza z trzech teczek szkolnych w wykazie. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**25 II 1847** — Termin licytacji zagrody po Andreasie Rügerze. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
 
 **ok. 1856** — Wykaz dóbr rycerskich: Hammerstein należy do radcy Livoniusa. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
@@ -1098,7 +1098,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Mariusz Birosz** — Pomysł tablicy
 
-**Hugo Nitz** — Kolega szkolny Walthera · 1901
+**Hugo Nitz** — Kolega szkolny Walthera · 1902
 
 **Luise z domu Raske i Walter Pawlaczyk** — Rodzice Moniki · zapis z Kanady
 
