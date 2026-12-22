@@ -192,6 +192,8 @@ S. 159, ten sam numer na prawym skraju. W kolumnach wyznaniowych 338 ewangelik�
 
 W 1887 roku wykaz szkół wymienia w Nadziejewie jedną klasę, jednego nauczyciela i 110 uczniów. Dla Friedricha Draheima podaje datę urodzenia 11 listopada 1817 roku oraz seminarium w Tucholi z rokiem 1837. Określenie „jednoklasowa” opisuje organizację szkoły. Z tej rubryki nie wynika, że wszystkie dzieci siedziały w izbie jednocześnie. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
+W 1911 roku szkoła w Hansfelde nadal miała jednego nauczyciela. Gdański almanach szkolny podaje tylko liczbę, bez nazwiska. [104](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+
 ![Friedrich Draheim](assets/pom133.jpg)
 
 B. Pompecki, s. 125, pozycja 26. Skrót Sem. Tuchel odsyła do seminarium w Tucholi. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
@@ -613,6 +615,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 VII 1906** — Transformator w Hansfelde na planie sieci elektrycznej. [101](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
 **1907** — Walter Dogs studiuje w Greifswaldzie. [93](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up)
+
+**1911** — Szkoła ma jednego nauczyciela. [104](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 **X 1913** — Klarsen z Krummensee kupuje gospodarstwo z browarem. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
 
@@ -1187,10 +1191,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Hansfelde transformator 15 kW. — Odczyt ze skanu · XII 2026
 
 102. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n223/mode/1up) · DE  
-   Marienwerder 1789. Wykaz miejscowości, s. 74, dwa wiersze Hansfelde. Część opisowa, s. 77, punkt 5, dobra hamersztyńskie: https://archive.org/details/10000859bsb/page/n92/mode/1up — Odczyt ze skanu · XII 2026
+   Marienwerder 1789. Wykaz miejscowości, s. 74, dwa wiersze Hansfelde. [Część opisowa, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 5, dobra hamersztyńskie. — Odczyt ze skanu · XII 2026
 
 103. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 2](https://archive.org/details/10000946bsb/page/n137/mode/1up) · DE  
    Halle 1821, s. 132, poz. 849, Hannsfelde, i poz. 851, Hannsfelderbrück, powiat Schlochau. — Odczyt ze skanu · XII 2026
+
+104. [P. Gehrke, Danziger Schulalmanach für Westpreussen, 1911](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) · DE  
+   Rocznik VII, s. 91, obraz 89. Powiat Schlochau, szkoły według liczby nauczycieli, bez nazwisk. Hansfelde w grupie szkół z jedną siłą nauczycielską. Pomorska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
