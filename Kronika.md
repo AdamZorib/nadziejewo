@@ -290,6 +290,8 @@ Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Walte
 
 W lipcu 1891 roku dziennik urzędowy ogłosił, że Viehstaedt po upływie kadencji znowu został przełożonym okręgu Hammerstein. Taki *Amtsvorsteher* odpowiadał za porządek w okolicznych wsiach i majątkach. W czerwcu 1896 roku zastępcą przełożonego mianowano Dogsa, też z Hansfelde. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
 
+Rolnicy z okolicy mieli wtedy własne koło towarzystwa rolniczego z Człuchowa. Latem 1890 roku towarzystwo postanowiło kupić dla koła Hansfelde maszynę do czyszczenia ziarna. Wał pierścieniowy, do ugniatania roli, wieś miała dostać później. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_162_232205/page/n2/mode/1up)
+
 Jesienią 1897 roku hodowcy z powiatów człuchowskiego i chojnickiego zakładali spółdzielnię, która miała sprzedawać bydło opasowe. Do zarządu proponowano obu gospodarzy z Hansfelde. Zwierzęta miano odbierać w Człuchowie, Chojnicach i Czarnem. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n4/mode/1up)
 
 ### Jeden punkt, trzy usługi
@@ -621,6 +623,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — 110 uczniów i jeden nauczyciel w wykazie szkół. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
 **1888** — Hermann Dogs zdaje maturę w Chojnicach. [99](https://archive.org/details/kpbc.umk.pl.575_konitz_konigliches_1888_001_217369/page/n64/mode/1up)
+
+**VII 1890** — Maszyna do czyszczenia ziarna dla koła rolniczego Hansfelde. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_162_232205/page/n2/mode/1up)
 
 **VII 1891** — Viehstaedt znowu przełożonym okręgu Hammerstein. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up)
 
@@ -1250,6 +1254,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) · DE  
    S. 266, poz. 23. „Das Dominium Hammerstein. Livonius”, spór o pastwisko z Demmin. — Odczyt ze skanu · XII 2026
+
+110. [Der Gesellige, nr 162 z 15 VII 1890 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_162_232205/page/n2/mode/1up) · DE  
+   Sprawozdanie „Landwirthschaftlicher Verein Schlochau”. Bezirksverein Hansfelde na liście kół, dla których kupuje się Kornreinigungsmaschinen i Ringelwalzen. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
