@@ -258,6 +258,12 @@ Ostdeutsche Presse, dodatek do numeru 116 z 19 maja. Krótka wiadomość w gó
 
 W rodzinnej kronice Luykenów widnieje Franz Gustav Dogs, urodzony 21 sierpnia 1878 roku w tej samej wsi. W 1923 roku był dyrektorem telegrafu w Düsseldorfie. Jego ojciec Friedrich, właściciel majątku, urodził się i zmarł w Hansfelde. Matka Albertine z domu Jäckel zmarła tu w 1919 roku. Nic w tych zapisach nie łączy Franza zawodowo z miejscową placówką. Franz i Walter byli najpewniej braćmi, ale wprost nikt tego nie zapisał w znanych nam źródłach. [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
 
+### Piętnaście kilowatów dla Hansfelde
+
+Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. Plan jej sieci, według stanu z 1 lipca 1906 roku, pokazuje przy Hansfelde transformator o mocy 15 kW. Główna linia biegła tędy z Czarnego w stronę Wyczech. Od wsi odchodziła na południe odnoga, która mijała Sokole i Kijno. [101](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
+Dnia, w którym włączono tu prąd, nie znamy. Plan nie mówi też, czy docierał do domów, czy napędzał tylko maszyny. [101](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
 ### Gospodarstwo z browarem za 18 000 marek
 
 W październiku 1913 roku pismo mleczarskie podało, że Klarsen, właściciel mleczarni z Krummensee, kupił od Augusta Lobiga z Hansfelde w Prusach Zachodnich gospodarstwo z browarem. Zapłacił 18 000 marek. Chodzi najpewniej o Nadziejewo, bo Krummensee to niemiecka nazwa pobliskiego Krzemieniewa. Powiatu jednak nie podano, a wsi o nazwie Hansfelde było w prowincji kilka. Innego śladu browaru w Nadziejewie nie znamy. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
@@ -294,7 +300,7 @@ S. 18, wiersz 35. Zwróć uwagę na dwie daty w nagłówkach. Spis ludności z�
 
 W czasie pierwszej wojny światowej armia ogłaszała listy żołnierzy zabitych, rannych i zaginionych. Przy naszej wsi jest w nich 70 wpisów z lat 1914–1919. To trochę ponad pięćdziesiąt osób, bo niektórzy wracają kilka razy. 40 wpisów mówi o ranach, 19 o śmierci, dziewięć o zaginięciu, a dwa o niewoli. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-Przy nazwisku podawano z reguły miejsce urodzenia. Nie wiemy więc, kto z tych ludzi nadal mieszkał we wsi. Data w tabeli to dzień wydania listy, a nie dzień śmierci. Od grudnia 1916 roku do końca 1918 roku nie drukowano oddziałów. Nie jest to też na pewno pełny spis poległych. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+Przy nazwisku podawano z reguły miejsce urodzenia. Nie wiemy więc, kto z tych ludzi nadal mieszkał we wsi. Data w tabeli to dzień wydania listy, a nie dzień śmierci. Od grudnia 1916 roku do listopada 1918 roku nie drukowano oddziałów. Nie jest to też na pewno pełny spis poległych. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 *Polegli i zmarli urodzeni w Hansfelde, według list strat*
 
@@ -580,6 +586,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1904** — Wiadomość o telegrafie i publicznym telefonie. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
 
+**1 VII 1906** — Transformator w Hansfelde na planie sieci elektrycznej. [101](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
 **1907** — Walter Dogs studiuje w Greifswaldzie. [93](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up)
 
 **X 1913** — Klarsen z Krummensee kupuje gospodarstwo z browarem. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
@@ -720,7 +728,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Otto Dogs** — Jeniec wojenny · 1915–1919
 
-**Franz Gustav Dogs** — Telegraf · 1923
+**Franz Gustav Dogs** — Uczeń w Debrznie, potem telegraf · 1892–1923
 
 **August Lobig** — Browar · 1913
 
@@ -743,8 +751,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Jerzy Terechów** — Wspomnienie o głazie
 
 **Mariusz Birosz** — Pomysł tablicy
-
-**Franz Dogs** — Uczeń w Debrznie · 1892
 
 **Hugo Nitz** — Kolega szkolny Walthera · 1901
 
@@ -1145,6 +1151,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Deutsche Verlustlisten 1914–1919](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
    Urzędowe listy strat. Indeks i skany Verein für Computergenealogie, CC0, doi 10.5281/zenodo.18330751. Szukaj Hansfelde i Hausfelde, powiat Schlochau. Obejrzano wszystkie 19 wpisów o śmierci i opisane losy. — Odczyt ze skanu · XII 2026
+
+101. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
+   Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Hansfelde transformator 15 kW. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
