@@ -52,13 +52,19 @@ W środku akapitu starosta Feliks Konarski. W ostatnim wierszu suma podana prz
 
 ### Dwa kościoły i dwie różne wojny
 
-11 marca 1591 roku Joachim Fabricius ze Słupska otrzymał ordynację do posługi w Hansfelde i Domslaff. Wykaz przytoczony przez Hermanna Freytaga dokumentuje protestancką posługę. Freytag przytacza tę ordynację jako przykład przechodzenia kościołów w ręce ewangelików. Konserwatorski opis zabytku twierdzi, że świątynia pozostała katolicka. Tych dwóch przekazów nie umiemy pogodzić. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
+14 lutego 1585 roku magister Christoph Crüger ze Strausbergu w Brandenburgii otrzymał w Słupsku ordynację do kościoła w Hansfelde koło Hammerstein. To najstarsza znana nam wiadomość o ewangelickim duchownym w Nadziejewie. Jeszcze przed 1590 rokiem Crüger został pastorem gdzie indziej, a później służył w kościele Mariackim w Słupsku. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up)
+
+11 marca 1591 roku ordynację dla Hansfelde i Domslaff dostał Joachim Fabricius ze Słupska, najpewniej następca Crügera. Oba wpisy wydał Hermann Freytag. Uznał je za świadectwo, że miejscowy kościół był wtedy ewangelicki. Konserwatorski opis zabytku twierdzi, że świątynia pozostała katolicka. Tych dwóch przekazów nie umiemy pogodzić. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up) [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
 
 ![Jeden duchowny dla dwóch wsi](assets/pastor.jpg)
 
 Hermann Freytag, s. 75. W dolnej części akapitu można odczytać nazwisko Fabricius i obie miejscowości. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
-W kwietniu 1627 roku pod Czarnem wojska Stanisława Koniecpolskiego pokonały oddziały zaciągnięte dla Szwecji. Pogląd, że walczono na dzisiejszych gruntach Nadziejewa, zapisał w naszych czasach Jerzy Terechów. Do jego wspomnień wracamy w ostatnim rozdziale. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
+![Dwaj pastorzy dla Hansfelde](assets/stolp1585.webp)
+
+Wykaz ze Słupska w wydaniu Freytaga, s. 367 i 370. Zestawiono numery 48 i 72. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up)
+
+W kwietniu 1627 roku pod Czarnem wojska Stanisława Koniecpolskiego pokonały oddziały zaciągnięte dla Szwecji. Pogląd, że walczono na dzisiejszych gruntach Nadziejewa, zapisał w naszych czasach Jerzy Terechów. Dwie relacje z epoki, które przeczytaliśmy, tego nie potwierdzają, ale też wprost nie wykluczają. Opisują walki pod samym miastem i potyczkę w nienazwanej wiosce w połowie drogi z Człuchowa. Nadziejewa nie wymieniają. [81](https://cbdu.ijppan.pl/id/eprint/3760/1/Z376.pdf) [82](https://archive.org/details/pamitnikiokonie00konigoog) Do wspomnień Terechowa wracamy w ostatnim rozdziale. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
 
 Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Po wojnie zostało pięć gospodarstw chłopskich, a według przywołanej przez gminę lustracji z 1664 roku ziemia folwarczna nadal leżała odłogiem. W wykazie powinności ocalały dwie podróże do Gdańska, jedna z miodem, druga z wełną. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
@@ -84,15 +90,35 @@ W indeksie Reubena Drefsa wyszukanie samego słowa *Hansfelde* prowadzi równie
 
 Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraima, Catharinę Wernerin i wdowę zapisaną jako Fetkenauerin. Indeks informuje, że na mikrofilmie można szukać także rubryk dotyczących dzieci i służby. Tych rubryk w internetowym wykazie nazwisk nie zamieszczono. [14](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [13](https://www.odessa3.org/collections/land/wprussia/)
 
+### Siedmioro dzieci Ottona Castnera
+
+Otto Samuel Castner urodził się w 1733 roku w Stepnicy nad Zalewem Szczecińskim. Był inspektorem dóbr, potem inspektorem magazynu w Kołobrzegu. W 1787 roku zapisano go jako *Köllmer und Lehnsmann zu Hansfelde bei Hammerstein*. Miał więc ziemię na prawie chełmińskim i jako lennik. [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
+
+Z drugą żoną, Auguste Elisabeth Knak, miał w Hansfelde siedmioro dzieci. Najstarszy August przyszedł na świat 20 października 1784 roku, najmłodsza Augustine 9 stycznia 1800 roku. Troje zmarło młodo. August mieszkał później w Pulvermühle pod Czarnem. Ojciec przeniósł się pod Szczecinek i tam zmarł w 1809 roku. W niemieckiej księdze rodów ta linia nazywa się *Hansfelder Unterast*, gałąź z Hansfelde. Metryk nie sprawdzaliśmy. [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
+
+![Otto Samuel Castner z Hansfelde](assets/castner1787.webp)
+
+Deutsches Geschlechterbuch, t. 155, s. 75. Rok 1787 pod koniec czwartego wiersza, nazwa wsi w następnym. [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
+
 ### Nauczyciel bez opału
 
 Według gminnej historii w prywatnym domu pierwsze lekcje prowadziła kobieta. Nie podano jej imienia. Około 1776 roku uczyć miał Kretschmer, któremu powierzono 34 dzieci. Gdy poróżnił się z gospodarzami, ci nie dowieźli mu drewna na zimę. Po jego odejściu nauczanie przejął krawiec. To przekaz o początkach szkoły, którego nie potwierdzają jeszcze odnalezione akta z epoki. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
 W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali na własność połowę uprawianych gruntów, a łąki nad Czernicą i leśne pastwiska nadal użytkowali wspólnie. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
-## 1840–1895 · Jak daleko sięgała wieś
+## 1824–1895 · Jak daleko sięgała wieś
 
 W 1840 roku administracyjnie wydzielono Wronkowo i Wierzbnik. Przynależność gruntów i zasięg urzędowych jednostek jeszcze wielokrotnie miały się zmieniać. Wronkowo powraca w historii wsi w spisach rolnych, w przebiegu drogi do szosy i w dzisiejszym planie wspólnych wydatków. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [58](https://bip.czarne.pl/pobierz/14108#page=6)
+
+### Dwie sprzedaże i pole bez budynków
+
+Jesienią 1824 roku sąd patrymonialny państwa Hammerstein wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
+
+W marcu 1839 roku urząd w Człuchowie ogłosił, że odda w wieczystą dzierżawę gospodarstwo należące do parafii. Były to pola, łąki i pastwiska, razem ponad 279 mórg magdeburskich, bez żadnych budynków. Po przeliczeniu wychodzi około 71 hektarów. Mniej więcej tyle miały cztery włóki, które plebanowi przyznano w 1374 roku i które zapisuje jeszcze rejestr z 1570 roku. Czy to ta sama ziemia, ogłoszenie nie mówi. Przeliczenie jest nasze. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+![Kościelne gospodarstwo bez budynków](assets/pfarr1839.webp)
+
+Oeffentlicher Anzeiger, 1839. Drugie ogłoszenie zaczyna się od słów Das zu adel. Hansfelde bei Hammerstein. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up)
 
 ### Kto uprawiał kościelną ziemię
 
@@ -126,6 +152,10 @@ Wśród 108 budynków wyodrębniono 41 mieszkalnych. Wieś liczyła 357 osób. D
 
 Dodatek do Posener Zeitung, 9 lipca 1874. Na końcu pierwszej oferty słowa Ziegelei vorhanden. Dokument potwierdza zamiar sprzedaży. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
 
+### Od 1877 roku na stałe w parafii
+
+W Nadziejewie stał katolicki kościół, choć większość mieszkańców była ewangelikami. Dokument z 1877 roku przypisał ich na stałe do ewangelickiej parafii w Czarnem. Razem z nimi trafili tam mieszkańcy między innymi Falkenwalde, Idashof i Franzenshof. Wcześniej część wymienionych miejscowości, na mocy decyzji z 12 listopada 1816 roku, należała do kościoła w Czarnem gościnnie, a część nie miała przydziału. Do której grupy zaliczało się Hansfelde, dokument nie mówi. [87](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
+
 ### Pierwszego grudnia 1885
 
 Spis wykazał 49 domów mieszkalnych i 72 gospodarstwa domowe. Na 421 osób przypadało 199 mężczyzn i 222 kobiety. Tym razem wydawcy wyodrębnili w tabeli czworo mieszkańców wyznania mojżeszowego. Nie ma podstaw, by utożsamiać ich z czterema osobami z poprzedniego zestawienia. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -151,6 +181,8 @@ W rocznym sprawozdaniu gimnazjum w Szczecinku odnajdujemy ucznia z Hansfelde.
 ![Nagroda książkowa](assets/press43.jpg)
 
 Rok szkolny 1894/95, drukowana s. 41. Szukaj słowa Bücherprämien i nazwy powiatu Schlochau. [23](https://kpbc.umk.pl/Content/235387/1678_Neustettin_programm_1895_001.pdf#page=43)
+
+Latem 1897 roku gazeta z Grudziądza zbierała pieniądze dla ofiar powodzi. 5 września pokwitowała 7 marek i 25 fenigów ze szkoły w Hansfelde koło Hammerstein. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_208_264723)
 
 ## 1903–1939 · Telegram z Hansfelde
 
@@ -184,7 +216,17 @@ Dlaczego przy Hugonie brakuje nazwy Domisław? Nagłówek wyjaśnia, że rubryka
 
 Wydanie z 1902 r., s. 58. Nagłówek drukuje 1 lutego 1901 r., ale liczby uczniów w klasach odpowiadają tabeli z 1 lutego 1902 r. Rok w nagłówku to najpewniej błąd druku. Pisownia imienia różni się od tej w wykazie absolwentów. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
 
-Wiek Franza Gustava Dogsa z rodzinnej kroniki Luykenów pasuje do wieku ucznia z Debrzna. Spis szkolny nie zawiera jednak daty urodzenia ani imienia ojca. Nie znamy też dokumentu, który potwierdzałby pokrewieństwo Franza i Waltera. Najwięcej mówi o nich na razie wspólna droga z jednej wsi do tej samej szkoły. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
+Uczeń z Debrzna to Franz Gustav Dogs z rodzinnej kroniki Luykenów. Wykaz egzaminowanych z 1894 roku podaje przy Franzu Dogsie Hansfelde i datę 21 sierpnia 1878 roku. Tę samą datę ma kronika. Jego ojciec był właścicielem majątku. Tak samo opisano ojca Waltera, a w 1884 roku ojca Carla Dogsa, urodzonego w grudniu 1866 roku. To najpewniej bracia, ale dokumentu, który mówi to wprost, nie znamy. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up) [92](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17/mode/1up) [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
+
+![Data urodzenia Franza Dogsa](assets/franz94.webp)
+
+Debrzno, sprawozdanie z 1894 r., s. 9. Nagłówek tabeli i wiersz 11. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up)
+
+Walter poszedł na studia. W 1907 roku gimnazjum w Szczecinku ogłosiło spis dawnych uczniów. Przy jego nazwisku stoi, że jest kandydatem nauk przyrodniczych w Greifswaldzie. [93](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up)
+
+![Walter Dogs w Greifswaldzie](assets/walter07.webp)
+
+Gimnazjum w Szczecinku, sprawozdanie z 1907 r., nr 763. Ostatnia kolumna mówi o studiach. [93](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up)
 
 ### Viehstaedt starszy i młodszy
 
@@ -196,7 +238,13 @@ Obszar prawie się nie zmienił. 1296 mórg z ogłoszenia to około 331 hektaró
 
 Strony 142 i 143. Hansfelde to drugi wiersz, pod majątkiem Hammerstein należącym do skarbu państwa. Wycinki zestawiono z nagłówkami tabel. [79](https://archive.org/details/WestPrussia-AddressBooks)
 
-Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Waltera zapisano właśnie jako właściciela majątku w Hansfelde. Mógł mieć inne gospodarstwo we wsi, ale dokumentu na to nie znamy. Osobny wiersz ma Idashof, wtedy jeszcze część obszaru dworskiego w Czarnem: 163 hektary, właściciel Otto Müller, 14 koni, 40 sztuk bydła, 60 owiec i 10 świń. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) [79](https://archive.org/details/WestPrussia-AddressBooks)
+Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Waltera zapisano właśnie jako właściciela majątku w Hansfelde. Najpewniej miał we wsi inny majątek. Dziennik urzędowy w latach dziewięćdziesiątych XIX wieku nazywa właścicielami majątków w Hansfelde ich obu, Viehstaedta i Dogsa. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up) Osobny wiersz ma Idashof, wtedy jeszcze część obszaru dworskiego w Czarnem: 163 hektary, właściciel Otto Müller, 14 koni, 40 sztuk bydła, 60 owiec i 10 świń. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) [79](https://archive.org/details/WestPrussia-AddressBooks)
+
+### Dwaj gospodarze w jednym urzędzie
+
+W lipcu 1891 roku dziennik urzędowy ogłosił, że Viehstaedt po upływie kadencji znowu został przełożonym okręgu Hammerstein. Taki *Amtsvorsteher* odpowiadał za porządek w okolicznych wsiach i majątkach. W czerwcu 1896 roku zastępcą przełożonego mianowano Dogsa, też z Hansfelde. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
+
+Jesienią 1897 roku hodowcy z powiatów człuchowskiego i chojnickiego zakładali spółdzielnię, która miała sprzedawać bydło opasowe. Do zarządu proponowano obu gospodarzy z Hansfelde. Zwierzęta miano odbierać w Człuchowie, Chojnicach i Czarnem. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n4/mode/1up)
 
 ### Jeden punkt, trzy usługi
 
@@ -206,7 +254,21 @@ W bydgoskiej gazecie z 19 maja 1904 roku pomiędzy drobnymi wiadomościami zam
 
 Ostdeutsche Presse, dodatek do numeru 116 z 19 maja. Krótka wiadomość w górze drugiej kolumny. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
 
-W rodzinnej kronice Luykenów widnieje Franz Gustav Dogs, urodzony 21 sierpnia 1878 roku w tej samej wsi. W 1923 roku był dyrektorem telegrafu w Düsseldorfie. Jego ojciec Friedrich, właściciel majątku, urodził się i zmarł w Hansfelde. Matka Albertine z domu Jäckel zmarła tu w 1919 roku. Nic w tych zapisach nie łączy Franza zawodowo z miejscową placówką. Także pokrewieństwo z Walterem pozostaje do sprawdzenia. [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
+W rodzinnej kronice Luykenów widnieje Franz Gustav Dogs, urodzony 21 sierpnia 1878 roku w tej samej wsi. W 1923 roku był dyrektorem telegrafu w Düsseldorfie. Jego ojciec Friedrich, właściciel majątku, urodził się i zmarł w Hansfelde. Matka Albertine z domu Jäckel zmarła tu w 1919 roku. Nic w tych zapisach nie łączy Franza zawodowo z miejscową placówką. Franz i Walter byli najpewniej braćmi, ale wprost nikt tego nie zapisał w znanych nam źródłach. [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
+
+### Gospodarstwo z browarem za 18 000 marek
+
+W październiku 1913 roku pismo mleczarskie podało, że Klarsen, właściciel mleczarni z Krummensee, kupił od Augusta Lobiga z Hansfelde w Prusach Zachodnich gospodarstwo z browarem. Zapłacił 18 000 marek. Chodzi najpewniej o Nadziejewo, bo Krummensee to niemiecka nazwa pobliskiego Krzemieniewa. Powiatu jednak nie podano, a wsi o nazwie Hansfelde było w prowincji kilka. Innego śladu browaru w Nadziejewie nie znamy. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
+
+![Klarsen kupuje od Lobiga](assets/lobig1913.webp)
+
+Molkerei-Zeitung, 17 października 1913 r. Zdanie o Krummensee i Hansfelde w środku notatki. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
+
+### Od jednego numeru do pięciu
+
+W spisie abonentów z 1914 roku przy Hansfelde stoi jedno nazwisko. Numer 33 miał właściciel majątku G. Viehstaedt. W 1942 roku telefony mieli Wilhelm Dogs (225), G. Viehstaedt (233), Schülke (238), Otto Ziesmann (259) i Erich Klagge (326). Wszyscy byli rolnikami i wszystkich łączyła centrala w Czarnem. Osobny numer, 249, miał Muffler z Idashof. [96](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) [97](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up)
+
+Przy Schülkem dopisano *Erbhofbauer*. Tak nazywano gospodarza zagrody, której według ówczesnego prawa co do zasady nie wolno było dzielić ani sprzedawać. Nazwiska Dogs, Schülke i Viehstaedt znamy z Hansfelde już z lat dziewięćdziesiątych XIX wieku. [97](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up) [23](https://kpbc.umk.pl/Content/235387/1678_Neustettin_programm_1895_001.pdf#page=43) [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
 
 ### Dwa spisy, różne granice
 
@@ -218,7 +280,7 @@ S. 52. Przy nazwie widać 988,3 ha, następnie 45 budynków mieszkalnych i w d
 
 ![Parafie i urząd stanu cywilnego](assets/l63.jpg)
 
-S. 53. Numer 38 z prawej. Hammerstein pojawia się przy obu parafiach i przy urzędzie stanu cywilnego. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+S. 53. Numer 38 z prawej. Parafia ewangelicka to Hammerstein, przy katolickiej wpisano Hansfelde. Urząd stanu cywilnego był w Hammerstein. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 Dla 1925 roku dwa internetowe zestawienia podają 330 osób. W pruskim leksykonie wydanym w 1930 roku wiersz 35 zawiera 474 mieszkańców, 73 domy, 97 gospodarstw domowych i 1540,6 ha. Zmieniła się skala jednostki. Wiadomo, że w 1927 roku przyłączono do niej 3,3421 ha z Wyczech. Taki fragment nie wystarcza do wyjaśnienia całej różnicy powierzchni. Leksykon podaje jednak stan z 1930 roku i oznacza go jako szacunkowy. Do jednostki zalicza też majątki Franzenhof i Idashof, leśniczówkę i młyny. To najpewniej tłumaczy dużą część różnicy. W tabeli porównawczej pozostawiamy obie wartości ludności. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -416,6 +478,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1570** — Rejestr poborowy podaje 70 łanów. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
+**1585** — Christoph Crüger, pierwszy znany pastor. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up)
+
 **1591** — Joachim Fabricius dla Nadziejewa i Domisławia. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
 **1627** — Bitwa pod Czarnem w kwietniu. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77)
@@ -428,9 +492,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 1776** — Przekaz o nauczycielu Kretschmerze. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
+**1784–1800** — W Hansfelde rodzi się siedmioro dzieci Castnerów. [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
+
 **1821–1936** — Akta dotyczące napraw kościoła w Hansfelde. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 **1822** — Podział gruntów, wspólne łąki i pastwiska. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**1824 i 1837** — Ogłoszenia o sprzedaży dobytku Semeraua i parceli Heisego. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
+
+**1839** — Ziemia parafii do oddania w wieczystą dzierżawę. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up)
 
 **1840** — Wydzielenie Wronkowa i Wierzbnika. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
@@ -440,13 +510,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1874** — Ogłoszenie o sprzedaży majątku z cegielnią. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
 
+**1877** — Ewangelicy na stałe w parafii w Czarnem. [87](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
+
 **1885** — 421 mieszkańców i 72 gospodarstwa domowe. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **1887** — 110 uczniów i jeden nauczyciel w wykazie szkół. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
+**VII 1891** — Viehstaedt znowu przełożonym okręgu Hammerstein. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up)
+
 **1892** — Franz Dogs na liście uczniów w Debrznie. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
 
+**1894** — Franz Dogs w wykazie egzaminowanych w Debrznie. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up)
+
 **1896** — W klasie Quinta Walter Dogs z Hansfelde. [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12)
+
+**VI 1896** — Dogs zastępcą przełożonego okręgu. [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
 
 **1897–1921** — Dzierżawa gruntów parafii w aktach z Piły. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -458,11 +536,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1904** — Wiadomość o telegrafie i publicznym telefonie. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
 
+**1907** — Walter Dogs studiuje w Greifswaldzie. [93](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up)
+
+**X 1913** — Klarsen z Krummensee kupuje gospodarstwo z browarem. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
+
+**1914** — Telefon Viehstaedta, numer 33. [96](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
 **1927** — 39 uczniów w szkole w powiecie Schlochau. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
 
 **7 IV 1927** — Dołączenie 3,3421 ha z Wyczech. [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **1934–1935** — Mapa wsi, pól i kolei na arkuszu Ruthenberg. [33](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+
+**1942** — Pięciu rolników z Hansfelde w książce telefonicznej. [97](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up)
 
 **1945** — Koniec pracy przymusowej w gospodarstwach. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
@@ -552,6 +638,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Feliks Konarski** — Starosta · 1570
 
+**Christoph Crüger** — Ordynacja · 1585
+
 **Joachim Fabricius** — Ordynacja · 1591
 
 **Marcin Teofil Bross** — Historia kościoła
@@ -560,7 +648,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Catharina Wernerin** — Kataster · 1772/73
 
+**Otto Samuel Castner** — Gospodarz · 1787
+
 **Kretschmer** — Nauczanie · ok. 1776
+
+**Franz Semerau** — Dawny dzierżawca · 1824
+
+**Gottlieb Heise** — Właściciel parceli · 1837
 
 **Friedrich Draheim** — Szkoła · 1887
 
@@ -572,7 +666,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Otto Müller** — Właściciel Idashof · 1903
 
+**Carl Dogs** — Szkoła w Debrznie · 1884
+
 **Franz Gustav Dogs** — Telegraf · 1923
+
+**August Lobig** — Browar · 1913
+
+**Wilhelm Dogs** — Telefon · 1942
+
+**Erich Klagge** — Telefon · 1942
+
+**Otto Ziesmann** — Telefon · 1942
 
 **Agnes Peters** — Ucieczka · 1945
 
@@ -604,9 +708,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-W niemieckich wykazach szukaj zestawu *Hansfelde, Kreis Schlochau, Hammerstein*. Wieś podlegała urzędowi stanu cywilnego w Czarnem. Tam też prowadzą obie rubryki parafialne spisu z 1910 roku. Dla wcześniejszych wieków uwzględnij pisownie Hannusfelde, Hanusfeld i Hanszweldt. [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
+W niemieckich wykazach szukaj zestawu *Hansfelde, Kreis Schlochau, Hammerstein*. Wieś podlegała urzędowi stanu cywilnego w Czarnem. W spisie z 1910 roku do Czarnego prowadzi też rubryka parafii ewangelickiej. Przy katolickiej wydrukowano samo Hansfelde, ale kościół był filią i własnych ksiąg nie prowadził. Katolickich wpisów szukaj więc w księgach Czarnego. [18](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) Dla wcześniejszych wieków uwzględnij pisownie Hannusfelde, Hanusfeld i Hanszweldt. [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
 
 W wykazie katolickich metryk z Czarnego są księgi chrztów, ślubów i pogrzebów od 1715 roku. Zajrzyj do części Diözesanarchiv Köslin. Przy rocznikach z XVIII wieku warto porównać opis mikrofilmów i zbiorów w Koszalinie. Katalog obejmuje całą parafię. [18](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639)
+
+Z księgami ewangelickimi jest gorzej. Według serwisu Westpreussen.de starsze spłonęły w 1755 roku, a późniejsze prawdopodobnie przepadły w czasie drugiej wojny światowej. [98](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=613)
 
 W Pile są trzy tropy do historii szkolnej. W zespole 55/907/0, w serii 2.1.2.5, znajdziesz teczki 5572 o szkole w latach 1844–1878, 5573 o budynkach z lat 1884–1930 i 5574 o organizacji nauki i nauczycielach z lat 1850–1927. W sieci sprawdzono opisy. Zawartość teczek wymaga odrębnej kwerendy. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -678,7 +784,9 @@ Im Schulverzeichnis von 1927 folgen drei Orte namens Hansfelde unmittelbar aufei
 
 Während des Zweiten Weltkriegs mussten auf den Höfen Zwangsarbeiter arbeiten. Nach Kriegsende veränderten Flucht, Vertreibung und die Ankunft polnischer Familien das Dorf. 1947 wurde der polnische Ortsname Nadziejewo amtlich veröffentlicht. Im alten Gästebuch des Heimatkreises erinnert ein Beitrag an die Flucht von Agnes Peters. 2006 bat die 1942 in Hansfelde geborene Monika Wiseman aus Kanada um Bilder ihres Geburtsortes. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) Die polnischen Berichte über den Ort erzählen auch vom Staatsgut, vom Dorfwettbewerb und vom heutigen Seniorenklub. [1](https://czarne.pl/solectwo-nadziejewo.html) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5) [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4) [55](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html)
 
-Die Schülerlisten aus Preußisch Friedland nennen Franz Dogs im Schuljahr 1891/92 und Walter Dogs zu Ostern 1896. In der Klassenliste des Gymnasiums in Neustettin vom 1. Februar 1902 (im Druck steht 1901) steht die Schreibweise Walther. Die abgebildeten Ausschnitte ermöglichen den Vergleich mit dem Druck. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
+Schon 1585 wurde Christoph Crüger in Stolp für die Kirche in Hansfelde ordiniert. Um 1787 lebte hier der Köllmer Otto Samuel Castner mit seiner Familie. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up) [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
+
+Die Schülerlisten aus Preußisch Friedland nennen Franz Dogs im Schuljahr 1891/92 und Walter Dogs zu Ostern 1896. In der Klassenliste des Gymnasiums in Neustettin vom 1. Februar 1902 (im Druck steht 1901) steht die Schreibweise Walther. Die Prüfungsliste von 1894 nennt für Franz den 21. August 1878 als Geburtstag. Walter studierte 1907 in Greifswald. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up) [93](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up) Die abgebildeten Ausschnitte ermöglichen den Vergleich mit dem Druck. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
 
 Am 9. Juni 1987 traf ein Berichterstatter bei der Heuernte in Nadziejewo den Ortsvorsteher Zdzisław Kozioł. Im September 1995 berichtete die Lokalzeitung über seine Rolle beim Erntedankfest in Czarne. [72](https://bibliotekacyfrowa.eu/Content/6273/Image001.pdf#page=8) [75](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
 
@@ -922,6 +1030,63 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [Westpreussisches Güter-Adressbuch, wyd. Paul Niekammer](https://archive.org/details/WestPrussia-AddressBooks) · DE  
    Szczecin 1903, s. 142–143. Hansfelde, Gut, oraz Idashof. W zbiorze plik z 1903 r., strony 178–179. Zestawiono nagłówki i wiersze dwóch stron. — Odczyt ze skanu · XII 2026
+
+80. [Hermann Freytag, Ein Stolper Ordiniertenverzeichnis](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up) · DE  
+   „Archiv für Reformationsgeschichte”, r. 10, 1912/13, s. 367, nr 48 (Crüger, 14 II 1585), i s. 370, nr 72 (Fabricius, 11 III 1591), z objaśnieniami wydawcy. — Odczyt ze skanu · XII 2026
+
+81. [Rosprawa… pod Amersteynem](https://cbdu.ijppan.pl/id/eprint/3760/1/Z376.pdf) · PL  
+   Druk ulotny, Warszawa, Jan Rossowski, 1627. Relacja z walk pod Czarnem w kwietniu 1627 roku. — Odczyt ze skanu · XII 2026
+
+82. [Diariusz wojska kwarcianego](https://archive.org/details/pamitnikiokonie00konigoog) · PL  
+   W: Stanisław Przyłęcki, Pamiętniki o Koniecpolskich, Lwów 1842, s. 21–25. Marsz z Człuchowa i walki pod Czarnem. — Odczyt ze skanu · XII 2026
+
+83. [Castner, w: Deutsches Geschlechterbuch, t. 155](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up) · DE  
+   Limburg 1971 (Pommersches Geschlechterbuch, t. 8), s. 75–76. Gałąź Hansfelder Unterast. Opracowanie genealogiczne, bez wglądu w metryki. — Odczyt ze skanu · XII 2026
+
+84. [Amtsblatt Marienwerder, 1824](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) · DE  
+   Ogłoszenie sądu patrymonialnego państwa Hammerstein z 30 X 1824 r. o sprzedaży ruchomości Franza Semeraua. — Odczyt ze skanu · XII 2026
+
+85. [Amtsblatt Marienwerder, 1837](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up) · DE  
+   Ogłoszenie tego samego sądu z 16 VI 1837 r. o sprzedaży parceli nr 6 Gottlieba Heisego. — Odczyt ze skanu · XII 2026
+
+86. [Oeffentlicher Anzeiger, dodatek do Amtsblatt Marienwerder, nr 16, 1839](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up) · DE  
+   Pozycja 2, Człuchów, 19 III 1839 r. Kościelne gospodarstwo w Hansfelde do oddania w wieczystą dzierżawę. — Odczyt ze skanu · XII 2026
+
+87. [Amtsblatt Marienwerder, nr 39, 26 IX 1877](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up) · DE  
+   Pozycja 10. Dokument o przyłączeniu miejscowości do parafii ewangelickiej w Czarnem, Królewiec 3 VIII i Kwidzyn 15 IX 1877 r. — Odczyt ze skanu · XII 2026
+
+88. [Amtsblatt Marienwerder, nr 27, 8 VII 1891](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) · DE  
+   Ponowne mianowanie Viehstaedta (w druku Viehstädt) przełożonym okręgu Hammerstein. — Odczyt ze skanu · XII 2026
+
+89. [Amtsblatt Marienwerder, nr 25, 17 VI 1896](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up) · DE  
+   Mianowanie Dogsa z Hansfelde zastępcą przełożonego okręgu Hammerstein. — Odczyt ze skanu · XII 2026
+
+90. [„Der Gesellige”, Grudziądz, nr 256, 31 X 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n4/mode/1up) · DE  
+   Zakładanie spółdzielni zbytu bydła w powiatach człuchowskim i chojnickim. Wśród kandydatów do zarządu Viehstädt i Dogs z Hansfelde. — Odczyt ze skanu · XII 2026
+
+91. [Progimnazjum w Debrznie, sprawozdanie z 1894 r.](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up) · DE  
+   S. 9, wykaz egzaminowanych, nr 11. Franz Dogs, urodzony w Hansfelde 21 VIII 1878 r. — Odczyt ze skanu · XII 2026
+
+92. [Progimnazjum w Debrznie, sprawozdanie z 1884 r.](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17/mode/1up) · DE  
+   Wykaz absolwentów. Carl Dogs z Hansfelde, urodzony w grudniu 1866 r. — Odczyt ze skanu · XII 2026
+
+93. [Gimnazjum w Szczecinku, sprawozdanie z 1907 r.](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up) · DE  
+   Wykaz dawnych uczniów, nr 763. Walter Dogs, przyjęty 11 X 1900 r., kandydat nauk przyrodniczych w Greifswaldzie. — Odczyt ze skanu · XII 2026
+
+94. [„Der Gesellige”, Grudziądz, nr 208, 5 IX 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_208_264723) · DE  
+   Pokwitowanie darów dla powodzian. Szkoła w Hansfelde koło Hammerstein, 7,25 marki. — Odczyt ze skanu · XII 2026
+
+95. [„Molkerei-Zeitung”, nr 81, 17 X 1913](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up) · DE  
+   Rubryka Geschäftliche Nachrichten. Klarsen z Krummensee i August Lobig z Hansfelde (Westpr.). Powiatu nie podano. — Odczyt ze skanu · XII 2026
+
+96. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) · DE  
+   Centrala Hammerstein, powiat Schlochau. Viehstädt, G., Gutsbes. i. Hansfelde, nr 33. Rok według opisu biblioteki. — Odczyt ze skanu · XII 2026
+
+97. [Reichstelefonbuch 1942, t. III](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1068/mode/1up) · DE  
+   S. 1043–1044, centrala Hammerstein. Abonenci z Hansfelde i Idashof. — Odczyt ze skanu · XII 2026
+
+98. [Westpreussen.de, księgi ewangelickiej parafii w Czarnem](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=613) · DE  
+   Wykaz zachowanych ksiąg i uwagi o losie starszych oraz późniejszych roczników. — Odczyt strony · XII 2026
 
 ## O opracowaniu
 
