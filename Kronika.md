@@ -44,7 +44,7 @@ Zanim wieś przejął król polski, okolicę zniszczyły wojny zakonu. W 1433 r
 
 Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W 1484 roku Kazimierz Jagiellończyk zapisał 200 florenów na Czarnem Jerzemu Tworkowskiemu. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
 
-3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Nadziejewo, Domisław i Sokole. 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. W opracowaniach gminy dożywocie nosi datę 1499. Według tych wpisów była to dopiero zgoda na wykup. Nadziejewo zapisano tu jako *Hamersfelt*, a trzy lata później jako *Hannusfelth*. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Nadziejewo, Domisław i Sokole. Wykup doszedł do skutku najpóźniej w czerwcu 1501 roku. Kasper zapłacił Tworkowskiemu 200 florenów, a król zapisał mu na mieście tę samą sumę. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. W opracowaniach gminy dożywocie nosi datę 1499. Według tych wpisów była to dopiero zgoda na wykup. Nadziejewo zapisano tu jako *Hamersfelt*, a trzy lata później jako *Hannusfelth*. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 Knutowie mogli te dobra stracić. W lutym 1503 roku zgodę na ich wykupienie dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał, bo 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie. Król dopisał mu na nich 100 florenów węgierskich za wierną służbę. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
@@ -172,9 +172,9 @@ Jesienią 1824 roku sąd patrymonialny państwa Hammerstein wystawił na sprzeda
 
 Podobnych ogłoszeń było więcej. Na 4 marca 1841 roku wyznaczono licytację gospodarstwa nr 17 we wsi, z majątku zadłużonego Christopha Königa. Liczyło 130 mórg, czyli około 33 hektarów, a wyceniono je na 611 talarów. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
 
-Trzy lata wcześniej pod młotek szła zagroda dużo mniejsza. Należała do Ludwiga Genricha i miała w księdze hipotecznej numer 20. Liczyła 1 morgę i 114 prętów, czyli około 0,4 hektara. Wyceniono ją na 185 talarów. Licytację wyznaczono na 22 stycznia 1839 roku. Nie prowadził jej sąd w Człuchowie, tylko sąd patrymonialny w Polnisch Fuhlbeck. Dlaczego właśnie on, ogłoszenie nie wyjaśnia. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
+Dwa lata wcześniej pod młotek szła zagroda dużo mniejsza. Należała do Ludwiga Genricha i miała w księdze hipotecznej numer 20. Liczyła 1 morgę i 114 prętów, czyli około 0,4 hektara. Wyceniono ją na 185 talarów. Licytację wyznaczono na 22 stycznia 1839 roku. Nie prowadził jej sąd w Człuchowie, tylko sąd patrymonialny w Polnisch Fuhlbeck. Dlaczego właśnie on, ogłoszenie nie wyjaśnia. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
 
-Znacznie mniejsze było gospodarstwo zagrodnicze nr 37 po małżeństwie Andreasa Rügera: dom, stodoła i 11 mórg. Wyceniono je na 175 talarów. Licytację wyznaczono na 25 lutego 1847 roku, żeby spadkobiercy mogli się podzielić. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
+W 1847 roku na licytację trafiło gospodarstwo zagrodnicze nr 37 po małżeństwie Andreasa Rügera: dom, stodoła i 11 mórg. Wyceniono je na 175 talarów. Termin wyznaczono na 25 lutego, żeby spadkobiercy mogli się podzielić. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
 
 W marcu 1839 roku urząd w Człuchowie ogłosił, że odda w wieczystą dzierżawę gospodarstwo należące do parafii. Były to pola, łąki i pastwiska, razem ponad 279 mórg magdeburskich, bez żadnych budynków. Po przeliczeniu wychodzi około 71 hektarów. Mniej więcej tyle miały cztery włóki, które plebanowi przyznano w 1374 roku i które zapisuje jeszcze rejestr z 1570 roku. Czy to ta sama ziemia, ogłoszenie nie mówi. Przeliczenie jest nasze. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
@@ -617,6 +617,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1382–1405** — Bartnicy zaprzysięgają przebieg granicy. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
 
 **3 V 1499** — Kasper Knut może wykupić wieś od Jerzego Tworkowskiego. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+
+**5 VI 1501** — Król zapisuje Knutowi 200 florenów na wykupionym Czarnem. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
 
 **15 VI 1502** — Nadziejewo w dożywociu Kaspra i Piotra Knutów. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
