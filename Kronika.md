@@ -242,6 +242,8 @@ W 1887 roku wykaz szkół wymienia w Nadziejewie jedną klasę, jednego nauczy
 
 Draheim uczył tu wtedy od dawna. Posadę w Hansfelde dostał na stałe 12 sierpnia 1841 roku, w wieku dwudziestu trzech lat. [118](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up)
 
+Szkołą opiekował się też ktoś z miejscowych. W kwietniu 1864 roku król odznaczył Johanna Resecha z Hansfelde Powszechną Odznaką Honorową. Gazeta nazywa go przełożonym szkoły i ławnikiem wiejskim, po niemiecku Schulvorsteher i Gerichtsmann. Był ewangelikiem. Za co dokładnie dostał odznaczenie, nie napisano. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up)
+
 W marcu 1900 roku posada w szkole w Hansfelde była wolna. Kandydaci mieli się zgłaszać do inspektora Lettaua w Człuchowie. Kto odszedł i kto przyszedł, gazeta nie podała. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up)
 
 W 1911 roku szkoła w Hansfelde nadal miała jednego nauczyciela. Gdański almanach szkolny podaje tylko liczbę, bez nazwiska. [104](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
@@ -683,6 +685,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1844–1878** — Najstarsza z trzech teczek szkolnych w wykazie. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 **1858** — Książka adresowa: 366 mieszkańców, dobra należą do Livoniusa. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+
+**IV 1864** — Johann Resech, przełożony szkoły, dostaje królewskie odznaczenie. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up)
 
 **1868** — Publikacja podręcznika Jacobsona. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
 
@@ -1407,6 +1411,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego rejencji w Marienwerder, 1838, nr 46](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up) · DE  
    Ogłoszenie z Tütz z 29 sierpnia 1838 roku. „Hansfelde, sub Nro. 20”, Ludwig Genrich, 1 morga 114 prętów kwadratowych, 185 talarów, „Patrimonialgericht Polnisch Fuhlbeck”. — Odczyt ze skanu · XII 2026
+
+133. [Breslauer Zeitung, nr 176 z 15 IV 1864 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up) · DE  
+   Wiadomość urzędowa z Berlina z 14 kwietnia: „Johann Resech zu Hansfelde im Kreise Schlochau”. Wyznanie podaje ministerialny dziennik oświatowy z 1864 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
