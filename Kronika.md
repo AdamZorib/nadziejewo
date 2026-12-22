@@ -320,6 +320,10 @@ Gemeindelexikon, s. 158. Wiersz 37. Przy nazwie widać krzyżyk oraz powierzchni
 
 S. 159, ten sam numer na prawym skraju. W kolumnach wyznaniowych 338 ewangelików, 79 katolików i czworo Żydów. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+### Botanik w drodze do Bińcza
+
+22 sierpnia 1887 roku przez Nadziejewo przejechał Robert Caspary, profesor botaniki z Królewca. Badał tego dnia stawy młyńskie w Czarnem, a wracał przez Hansfelde, Wyczechy i hutę szkła do Bińcza. W notatkach z tej drogi nie ma żadnej rośliny spod Nadziejewa. Najpewniej się tu nie zatrzymał. [192](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
 ### Sto dziesięcioro dzieci
 
 W 1887 roku wykaz szkół wymienia w Nadziejewie jedną klasę, jednego nauczyciela i 110 uczniów. Dla Friedricha Draheima podaje datę urodzenia 11 listopada 1817 roku oraz seminarium w Tucholi z rokiem 1837. Określenie „jednoklasowa” opisuje organizację szkoły. Z tej rubryki nie wynika, że wszystkie dzieci siedziały w izbie jednocześnie. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
@@ -1782,6 +1786,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 191. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1856 r., dodatek, s. 51](https://www.digitale-sammlungen.de/de/view/bsb10795765?page=107) · DE  
    Poz. 139, 14 stycznia 1856 r.: sprzedaż baranów z Idashoff, podpis „Franz Livonius”. — Odczyt ze skanu · XII 2026
+
+192. [Bericht über die botanische Untersuchung der Gewässer des Kreises Schlochau durch Professor Caspary](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+   Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, XXIX, 1888, s. 89, dzień 22 VIII: „Rückfahrt über Hansfelde, Geglenfelde und Glashütte nach Bärenwalde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
