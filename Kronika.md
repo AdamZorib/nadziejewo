@@ -76,9 +76,21 @@ Hermann Freytag, s. 75. W dolnej części akapitu można odczytać nazwisko Fab
 
 Wykaz ze Słupska w wydaniu Freytaga, s. 367 i 370. Zestawiono numery 48 i 72. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up)
 
+W 1617 roku arcybiskup Wawrzyniec Gembicki przydzielił kościół w Hansfelde do dekanatu w Czarnem. Według Ernsta Bahra ani w 1570, ani w 1653 roku nie wymieniano innych miejscowości, które należałyby do tego kościoła. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
 W kwietniu 1627 roku pod Czarnem wojska Stanisława Koniecpolskiego pokonały oddziały zaciągnięte dla Szwecji. Pogląd, że walczono na dzisiejszych gruntach Nadziejewa, zapisał w naszych czasach Jerzy Terechów. Dwie relacje z epoki, które przeczytaliśmy, tego nie potwierdzają, ale też wprost nie wykluczają. Opisują walki pod samym miastem i potyczkę w nienazwanej wiosce w połowie drogi z Człuchowa. Nadziejewa nie wymieniają. [81](https://cbdu.ijppan.pl/id/eprint/3760/1/Z376.pdf) [82](https://archive.org/details/pamitnikiokonie00konigoog) Do wspomnień Terechowa wracamy w ostatnim rozdziale. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
 
-Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Po wojnie zostało pięć gospodarstw chłopskich, a według przywołanej przez gminę lustracji z 1664 roku ziemia folwarczna nadal leżała odłogiem. W wykazie powinności ocalały dwie podróże do Gdańska, jedna z miodem, druga z wełną. [1](https://czarne.pl/solectwo-nadziejewo.html)
+### Puste pola jeszcze przed potopem
+
+Po wojnie ze Szwecją z lat 1626–1629 dwaj królewscy wysłannicy, Wojciech Kadzidłowski i Jan Staniszewski, opisali stan starostwa hamersztyńskiego, do którego należało Nadziejewo. 14 marca 1633 roku Władysław IV oddał całe starostwo na 24 lata staroście Andrzejowi Stanisławowi Sapieże. W zamian Sapieha miał osadzić trzydziestu gburów, czterech zagrodników i ludzi innych zawodów. Ilu z nich przypadało na Nadziejewo, streszczenie dokumentu nie podaje. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183)
+
+Dwa lata później pojawiają się dwa nazwiska związane z samą wsią. 30 marca 1635 roku król pozwolił Sapieże odstąpić zasłużonemu żołnierzowi, Rydgierowi Helwide, części pól na trzech łanach w Hansfelde. Starosta miał je po śmierci Hansa Habnow. Pisownię obu nazwisk podajemy za streszczeniem. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183)
+
+3 października 1641 roku król zatwierdził Macieja Waleriana Okieńskiego w posiadaniu gruntów kupionych od Sapiehy. Były to cztery opuszczone włóki sołeckie w „Falkenwold”, czyli Sokolu, i trzy opuszczone włóki w „Mansfeld”. Wsi o tej drugiej nazwie w starostwie nie znamy. Najpewniej to Hansfeld, dzisiejsze Nadziejewo. Czy to te same trzy łany co w 1635 roku, wpis nie mówi. Pustki były tu więc najpewniej już czternaście lat przed potopem. [123](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139)
+
+W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol Radziwiłł. Według streszczenia miał dbać o lasy i granice i nie uciskać poddanych. [124](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
+
+Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Poprzednia wojna też mogła się do niego przyczynić, ale dokumentu o samym folwarku nie mamy. Po potopie zostało pięć gospodarstw chłopskich, a według przywołanej przez gminę lustracji z 1664 roku ziemia folwarczna nadal leżała odłogiem. W wykazie powinności ocalały dwie podróże do Gdańska, jedna z miodem, druga z wełną. [1](https://czarne.pl/solectwo-nadziejewo.html) Rękopisy lustracji z 1664 i 1765 roku opisano w 1917 roku w katalogu warszawskiego archiwum skarbowego. Ich kart o starostwie hamersztyńskim jeszcze nie czytaliśmy. [126](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
 
 ## 1700–1822 · Dzwon, który ma dwie daty
 
@@ -608,7 +620,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1591** — Joachim Fabricius dla Nadziejewa i Domisławia. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
+**1617** — Kościół w Hansfelde w dekanacie czarneńskim. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
 **1627** — Bitwa pod Czarnem w kwietniu. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77)
+
+**14 III 1633** — Sapieha dostaje starostwo na 24 lata i ma osadzić trzydziestu gburów. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183)
+
+**30 III 1635** — Rydgier Helwide ma przejąć pola na trzech łanach po Hansie Habnow. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183)
+
+**3 X 1641** — Okieński zatwierdzony na trzech pustych włókach, najpewniej w Nadziejewie. [123](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139)
+
+**1646** — Starostwo hamersztyńskie przechodzi na Michała Karola Radziwiłła. [124](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
 
 **1664** — Folwark po potopie nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
@@ -1338,6 +1360,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
    Elbing 1937. S. 45–46, wojna i pustki. Autor nie podaje sygnatury protokołu z 1437 roku. — Odczyt ze skanu · XII 2026
+
+122. [Wojciech Krawczuk, Sumariusz Metryki Koronnej, MK 180](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183) · PL  
+   Archiwum Główne Akt Dawnych. Pozycja 634, k. 431–432, dokument z 14 III 1633 wpisany w 1635 roku, PDF s. 164: starostwo dla Sapiehy. Pozycja 718, k. 477v–478, 30 III 1635, PDF s. 183: trzy łany w Hansfelde. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+
+123. [Wojciech Krawczuk, Sumariusz Metryki Koronnej, MK 185](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139) · PL  
+   Archiwum Główne Akt Dawnych. Pozycja 553/2825, k. 416–416v, Warszawa, 3 października, rok 1641 uzupełniony przez wydawcę. PDF s. 139. Grunty Macieja Waleriana Okieńskiego. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+
+124. [Janusz S. Dąbrowski, Sumariusz Metryki Koronnej, MK 189](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141) · PL  
+   Archiwum Główne Akt Dawnych. Pozycja 450/4415, k. 405v–406v, rok 1646, bez dnia i miesiąca. PDF s. 141. Starostwo hamersztyńskie dla Michała Karola Radziwiłła. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+
+125. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
+   „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Kościoły dekanatu czarneńskiego w 1617 roku oraz parafie w 1570 i 1653 roku, z odesłaniem do „Fontes”, z. 11–15. Samych wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+126. [Die Handschriften des Finanzarchivs zu Warschau, 1917](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up) · DE  
+   Katalog rękopisów dawnego skarbu koronnego, s. 171 i 174. Lustracja z 1664 roku: starostwo hamersztyńskie od k. 564. Lustracja z 1765 roku: od k. 92. Rękopisów nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
