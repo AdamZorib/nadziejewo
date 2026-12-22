@@ -162,6 +162,18 @@ W słowniku miejscowości Mützella z 1821 roku *Hannsfelde* jest już wsią szl
 
 Mützell, t. 2, s. 132. Pozycja 849, niżej Hannsfelderbrück, pozycja 851. Kolejno: rodzaj, powiat, dobra, parafia, mieszkańcy, poczta. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
 
+### Wojsko w okolicy, 1807 i 1813
+
+W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [145](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Nadziejewie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
+
+Sześć lat później Prusy powołały obronę krajową, Landwehrę. Nadziejewo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
+Wielu ludzi nie chciało iść do wojska. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Nadziejewa trafił do Landwehry, nie wiemy. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
+Urzędnicy w Kwidzynie oceniali wtedy, którym okolicom można ufać. Klucz hamersztyński zaliczyli do mieszanych, niemiecko-polskich, z przewagą Niemców. Nadziejewo należało do tych dóbr. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
+
 ### Nauczyciel bez opału
 
 Według gminnej historii w prywatnym domu pierwsze lekcje prowadziła kobieta. Nie podano jej imienia. Około 1776 roku uczyć miał Kretschmer, któremu powierzono 34 dzieci. Gdy poróżnił się z gospodarzami, ci nie dowieźli mu drewna na zimę. Po jego odejściu nauczanie przejął krawiec. To przekaz o początkach szkoły, którego nie potwierdzają jeszcze odnalezione akta z epoki. [1](https://czarne.pl/solectwo-nadziejewo.html)
@@ -183,6 +195,8 @@ Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 he
 Amtsblatt z 1834 roku, s. 216. Las, wsie czynszowe i zabudowania dworu. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
 
 Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już Livonius. Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. W 1858 roku jest już zapisany jako właściciel dóbr. [109](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+
+Z tą rodziną mogą się wiązać nazwy dwóch folwarków. Podręcznik szlachty pruskiej zapisuje Idashof, Franzenshof i Hansfelde przy Georgu Friedrichu Livoniusie. Urodził się w 1792 roku, szlachectwo dostał 10 marca 1860 roku, zmarł w styczniu 1867 roku. 20 listopada 1850 roku ożenił się w Hammersteinie po raz czwarty, z Idą von Damitz. Jego syn Franz był przez pewien czas panem na Hammersteinie. Idashof mógł więc dostać nazwę od Idy, a Franzenshof od Franza. To nasz domysł. Pasuje do niego to, że książka adresowa z 1858 roku Idashofu jeszcze nie wymienia. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
 ### Dwie sprzedaże i pole bez budynków
 
@@ -688,6 +702,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1789** — Hansfelde u Goldbecka: 23 dymy i dobra hrabiego Unruha. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
 
+**II 1807** — Wojska badeńskie i polska legia idą ze Szczecinka przez Człuchów pod Gdańsk. [145](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+**24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [146](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
 **1821** — Hannsfelde w słowniku Mützella: 200 mieszkańców. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
 
 **1821–1936** — Akta dotyczące napraw kościoła w Hansfelde. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
@@ -715,6 +733,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1844–1878** — Najstarsza z trzech teczek szkolnych w wykazie. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 **1858** — Książka adresowa: 366 mieszkańców, dobra należą do Livoniusa. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+
+**10 III 1860** — Georg Friedrich Livonius, pan na Hansfelde, dostaje szlachectwo. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up)
 
 **IV 1864** — Johann Resech, przełożony szkoły, dostaje królewskie odznaczenie. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up)
 
@@ -1477,6 +1497,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [Sumariusz Metryki Koronnej. Seria Nowa, t. II, MK 133](http://www.agad.gov.pl/pomoce/MK_133.xml) · PL  
    Archiwum Główne Akt Dawnych. Poz. 345, k. 561v–562, Lublin, 10 maja 1593 r. Dożywocie Michała i Doroty Konarskich. W przypisie wydawcy nadanie z 3 marca 1585 r., k. 190v–191. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+
+145. [Theophil von Barsewisch, Geschichte des Großherzoglich Badischen Leib-Grenadier-Regiments](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up) · DE  
+   Karlsruhe 1893. S. 43–44, marsz spod Szczecina do Starogardu Gdańskiego w lutym 1807 roku. — Odczyt ze skanu · XII 2026
+
+146. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
+   Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. S. 112, klucz hamersztyński. — Odczyt ze skanu · XII 2026
+
+147. [Handbuch des Preußischen Adels, t. 1](https://archive.org/details/11834031bsb/page/n359/mode/1up) · DE  
+   Berlin 1892. S. 346–348, von Livonius. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
