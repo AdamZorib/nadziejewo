@@ -992,7 +992,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Martin i Michel Dorau** — Kataster · 1772/73
 
-**Jędrzej (von) Grudowski** — Dobra sołeckie · 1775
+**Jędrzej Grudowski** — Siedem włók sołtyskich · 1765, najpewniej też 1775
 
 **Samuel Grolog** — Sołectwo · 1766
 
@@ -1632,7 +1632,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 33, punkt zbiórki odpadów w Nadziejewie. — Odczyt ze skanu · XII 2026
 
 160. [Metryka Koronna, Sigillata 30, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. K. 91 i 178v, 24 XII 1765, siedem włók dla Jędrzeja Grudowskiego. K. 100, 18 II 1766, przywilej na sołectwo. K. 125v, 25 VIII 1766, i k. 133v, 26 XI 1766, Samuel Grolog. K. 4v, 14 XII 1764, starostwo dla Raczyńskiego. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. K. 90v–91 i 178v, 24 XII 1765, siedem włók dla Jędrzeja Grudowskiego. K. 100, 18 II 1766, przywilej na sołectwo. K. 125v, 25 VIII 1766, i k. 133v, 26 XI 1766, Samuel Grolog. K. 4v, 14 XII 1764, starostwo dla Raczyńskiego. — Odczyt ze skanu · XII 2026
 
 161. [Metryka Koronna, Sigillata 31, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. K. 55v, 7 II 1766, pozwolenie dla Kazimierza Raczyńskiego, starosty hamersztyńskiego, na wyrób towarów leśnych. — Odczyt ze skanu · XII 2026
