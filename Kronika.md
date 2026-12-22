@@ -224,6 +224,8 @@ Długi dworu zmieniły też Hansfelde. Gdy chłopi przejmowali ziemię na własn
 
 W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
+Gerdes najpewniej już wtedy nie żył. We wrześniu 1823 roku ogłoszono licytację rzeczy po zmarłym landracie Gerdesie. Miała się zacząć 7 października w Niewieścinie koło Świecia. Na sprzedaż były między innymi meble, porcelana, książki i powóz na resorach. [173](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) W kwietniu 1825 roku kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po tym samym Gerdesie. Chętni mieli przyjść 16 maja do dworu w Hammersteinie. [174](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Zgadzają się nazwisko, tytuł i miejsce, więc chodzi najpewniej o jednego człowieka. Dobra Hammerstein licytowano zatem około dziesięciu lat po jego śmierci.
+
 W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że dobra Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Dłużnikiem był najpewniej Gerdes. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
 W 1834 roku na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Nadziejewo najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października 1834 roku. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
@@ -238,7 +240,7 @@ Z tą rodziną mogą się wiązać nazwy dwóch folwarków. Podręcznik szlacht
 
 Który Livonius miał wtedy dobra Hammerstein, a z nimi Hansfelde? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Hammerstein „Livonius, Amtsrath”. Taki tytuł nosili dwaj bracia, Georg i Alexander. Alexander miał Grunau w sąsiednim powiecie, a tam wykaz podaje Livoniusa bez tytułu. Księga pruskiej szlachty nazywa Georga panem na Hansfelde w powiecie człuchowskim. Chodzi więc najpewniej o niego, a nie o jego syna Franza. Franz też miał kiedyś Hammerstein, ale księga nie podaje lat. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) Osobnego wpisu dla Hansfelde w wykazie nie ma, najpewniej dlatego, że należało do tych dóbr. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
-Czas Livoniusów w Hansfelde skończył się najpewniej w 1874 roku. Latem gazeta w Toruniu pisała, że Livonius sprzedał dobra Hammerstein panu von Buchwaldowi, a zaraz potem miał je już von Carsten. Nowy właściciel wystawił na sprzedaż sześć majątków, wśród nich Hansfelde, Idashof i Franzenshof. Ludzie w okolicy bali się, że kupił dobra dla zysku i wytnie lasy. Las był dla nich źródłem taniego opału. Kto kupił Hansfelde, gazeta nie podaje. [172](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297581/page/n1/mode/1up)
+Czas Livoniusów w Hansfelde skończył się najpewniej w 1874 roku. Latem gazeta w Toruniu pisała, że Livonius sprzedał dobra Hammerstein panu von Buchwaldowi, a zaraz potem miał je już von Carsten. Nowy właściciel wystawił na sprzedaż sześć majątków, wśród nich Hansfelde, Idashof i Franzenshof. Ludzie w okolicy bali się, że kupił dobra dla zysku i wytnie lasy. Las był dla nich źródłem taniego opału. Kto kupił Hansfelde, gazeta nie podaje. [172](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297581/page/n1/mode/1up) W ogłoszeniu o sprzedaży nazwisko nowego właściciela zapisano „v. Carstenn”. [175](https://archive.org/details/jbc.bj.uj.edu.pl.0201_NDIGCZAS040439_106756380/page/n5/mode/1up) Samo Hansfelde opisano tam dokładniej.
 
 ### Dwie sprzedaże i pole bez budynków
 
@@ -522,6 +524,8 @@ W czasie wojny w niemieckich gospodarstwach Nadziejewa pracowali robotnicy prz
 
 W 1945 roku i w kolejnych latach ucieczki i wysiedlenia Niemców oraz osiedlanie się polskich rodzin zmieniły wieś. Dla samego Nadziejewa w wykorzystanych materiałach brakuje imiennej listy pierwszych powojennych mieszkańców. Zachowało się za to świadectwo zmiany w parafii. W spisie proboszczów Czarnego przy ks. Franciszku Rissie widnieje data 26 lutego 1945 roku, a przy ks. Alojzym Körnerze lata 1945–1947. W 1947 roku pojawiają się księża Teodor Jankowiak i Edmund Malich. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
 
+W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Nadziejewie było 45 rodzin polskich i 11 ukraińskich. Liczby osób tabela nie podaje. Ukraińska była więc prawie co piąta rodzina we wsi. [176](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
+
 ### Prośba o fotografię
 
 Trzy wpisy w dawnej niemieckiej księdze gości powiatu człuchowskiego zachowały historie rodzin związanych z Hansfelde. Wpis z 30 października 2002 roku, podpisany S. Möller, mówi o ucieczce przodkini, Agnes Peters, w 1945 roku. 4 stycznia 2006 roku pojawiło się pytanie o rodzinę Karla Stolpmanna. W sierpniu Monika Wiseman z domu Pawlaczyk, urodzona w Hansfelde w 1942 roku, szukała zdjęć wsi. Pisała z Kanady. Wymieniła rodziców, Luise z domu Raske i Waltera, który nie wrócił z wojny. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
@@ -568,7 +572,11 @@ Nazwy osad z wykazu z 1948 roku przetrwały krótko. Od stycznia 1950 roku Frank
 
 Latem 1947 roku powiat podzielono na cztery okręgi kominiarskie. Nadziejewo przydzielono do trzeciego, razem z Czarnem i Białym Borem. Według cennika starosty kominiarz miał przychodzić do domów raz w miesiącu. Za niewpuszczenie go groziła kara do 10 000 złotych. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) [113](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406096/page/n4/mode/1up)
 
+29 listopada 1951 roku Brązowy Krzyż Zasługi dostał Paweł Ławro, sołtys Nadziejewa. Nazwisko jest na liście odznaczonych w „Trybunie Ludu”. Krzyże przyznano „za patriotyczną postawę i wzorowe wykonanie obowiązków wobec państwa ludowego”. Czym dokładnie zasłużył się sołtys, gazeta nie pisze. [177](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up)
+
 Przed wyborami do Sejmu w 1952 roku mieszkańcom Nadziejewa wyznaczono lokal w Wyczechach, w siedzibie zespołu PGR. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
+
+W spisie telefonów na 1954 rok są dwa numery z Nadziejewa i okolicy, oba w sieci Czarne. Numer 5 miało sołectwo Nadziejewo. Numer 9 należał do państwowego gospodarstwa Idaszewo, dzisiejszego Wronkowa. Było ono częścią zespołu PGR Wyczechy. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [178](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 Do 1954 roku wieś znajdowała się w gminie Łoża z siedzibą w Biskupnicy. Po reformie nowa gromada Wyczechy złączyła pięć dotychczasowych gromad. Oprócz Nadziejewa i Wyczech znalazły się w niej Raciniewo, Łoża i Zalesie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -796,6 +804,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1822** — Podział gruntów, wspólne łąki i pastwiska. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
+**4 IX 1823** — Ogłoszenie o licytacji rzeczy po zmarłym landracie Gerdesie. [173](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
+
 **1824 i 1837** — Ogłoszenia o sprzedaży dobytku Semeraua i parceli Heisego. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
 
 **22 IX 1826** — Ponowny termin licytacji gospodarstwa Johanna Klawittera. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
@@ -898,9 +908,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 VII 1947** — Wieś w jednym okręgu kominiarskim z Czarnem. [112](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up)
 
+**14 IX 1947** — We wsi 45 rodzin polskich i 11 ukraińskich. [176](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
+
 **5 VIII 1948** — Wieś, dwa majątki, dwie leśniczówki, kolonia i wybudowanie. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 **I 1950** — Frankowo zostaje Wierzbnikiem, Idaszów Wronkowem. [114](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up)
+
+**29 XI 1951** — Sołtys Nadziejewa odznaczony Brązowym Krzyżem Zasługi. [177](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up)
+
+**1954** — Telefon ma sołectwo i gospodarstwo Idaszewo. [178](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 **1954** — W gromadzie Wyczechy. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -1687,6 +1703,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 172. [Thorner Zeitung, nr 174, 28 VII 1874](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297581/page/n1/mode/1up) · DE  
    Dział „Provinzielles”, wiadomość z powiatu człuchowskiego z 22 lipca: „Hansfelde, Idashof, Franzenshof, Domslaff, Farnhaide und Wehnershof”. — Odczyt ze skanu · XII 2026
+
+173. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) · DE  
+   S. 297–298 (obraz 341). Ogłoszenie z 4 września 1823 r.: „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
+
+174. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1825, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) · DE  
+   S. 115–116 (obrazy 265–266). Ogłoszenie z 1 kwietnia 1825 r., podpisał Konietzka, kurator dóbr Loosen i Geglenfelde. — Odczyt ze skanu · XII 2026
+
+175. [„Posener Zeitung”, nr 508, 24 VII 1874 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0201_NDIGCZAS040439_106756380/page/n5/mode/1up) · DE  
+   Ponowione ogłoszenie o sprzedaży sześciu majątków. Dobra Hammerstein „in den Besitz des Herrn v. Carstenn übergegangen”, Hansfelde 1296 mórg. — Odczyt ze skanu · XII 2026
+
+176. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) · PL  
+   Słupskie Studia Historyczne, nr 5, 1997, tabela 1 na s. 237. Stan na 14 IX 1947 według sprawozdania starostwa w Człuchowie. Nadziejewo: 45 rodzin polskich i 11 ukraińskich. — Odczyt ze skanu · XII 2026
+
+177. [„Trybuna Ludu”, nr 334, 2 XII 1951 r.](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up) · PL  
+   S. 1. Postanowienie Prezydenta z 29 XI 1951 r., Brązowy Krzyż Zasługi, poz. 31: sołtys gromady Nadziejewo, gmina Łoża. — Odczyt ze skanu · XII 2026
+
+178. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
+   S. 52, sieć Czarne: sołectwo Nadziejewo, numer 5; PGR, zespół Wyczechy: Idaszewo, numer 9. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
