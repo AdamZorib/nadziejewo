@@ -104,7 +104,9 @@ Deutsches Geschlechterbuch, t. 155, s. 75. Rok 1787 pod koniec czwartego wiersza
 
 W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Hansfelde* to w wykazie wieś królewska z filią katolickiej parafii w Czarnem. Są tu 23 dymy, czyli zamieszkane domostwa. Jako patrona podano króla. Pod tą samą nazwą jest też drugi wiersz: królewska nowa osada w wieczystej dzierżawie, z jednym dymem. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
 
-Część opisowa tej samej książki mówi co innego. Nadziejewo należy w niej do dóbr hamersztyńskich. Dawniej była to królewska domena, a teraz ma je na własność hrabia von Unruh. Dobra liczą 17 miejscowości i 123 dymy. Nie wiemy, skąd ta różnica. Możliwe, że wykaz powstał z wcześniejszych danych. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
+Część opisowa tej samej książki mówi co innego. Nadziejewo należy w niej do dóbr hamersztyńskich. Dawniej była to królewska domena, a teraz ma je na własność hrabia von Unruh. Dobra liczą 17 miejscowości i 123 dymy. Goldbeck wyjaśnia to kilka stron wcześniej. Po rozbiorze w zamku w Czarnem urządzono urząd królewskich dóbr. W 1787 roku król pruski oddał zamek i kilka miejscowości Unruhowi, bo dawny starosta potrafił dowieść, że kupił je za własne pieniądze. Wykaz najpewniej powstał z danych sprzed tej zmiany. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
+
+O ziemi wokół Czarnego Goldbeck pisze, że jest piaszczysta i zła. Wielu wieśniaków żyło więc z wypalania smoły i z bartnictwa. Zamiast uli mieli drzewa bartne w królewskim lesie. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
 
 ![Dobra hrabiego Unruha](assets/gold77.webp)
 
@@ -1191,7 +1193,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Hansfelde transformator 15 kW. — Odczyt ze skanu · XII 2026
 
 102. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n223/mode/1up) · DE  
-   Marienwerder 1789. Wykaz miejscowości, s. 74, dwa wiersze Hansfelde. [Część opisowa, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 5, dobra hamersztyńskie. — Odczyt ze skanu · XII 2026
+   Marienwerder 1789. Wykaz miejscowości, s. 74, dwa wiersze Hansfelde. [Część opisowa, s. 73–74](https://archive.org/details/10000859bsb/page/n88/mode/1up), zwrot dóbr Unruhowi w 1787 roku. [Tamże, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 5, dobra hamersztyńskie. — Odczyt ze skanu · XII 2026
 
 103. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 2](https://archive.org/details/10000946bsb/page/n137/mode/1up) · DE  
    Halle 1821, s. 132, poz. 849, Hannsfelde, i poz. 851, Hannsfelderbrück, powiat Schlochau. — Odczyt ze skanu · XII 2026
