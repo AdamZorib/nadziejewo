@@ -630,6 +630,14 @@ W statucie uchwalonym w listopadzie 2007 roku obok Nadziejewa znajdziemy Grabo
 
 Załącznik nr 10 do uchwały z 21 listopada 2007 r. Zasięg sołectwa określa § 1 ust. 2. [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
 
+### Plan z 2018 roku
+
+We wrześniu 2018 roku rada przyjęła plan odnowy Nadziejewa. Wieś zajmowała około 2433 hektarów. 11 kwietnia mieszkało w niej 178 osób, 90 mężczyzn i 88 kobiet. [155](https://bip.czarne.pl/dokumenty/4433)
+
+Spis powszechny z marca 2011 roku podaje znacznie więcej, 316 osób. Wronkowo nie ma w tym arkuszu osobnego wiersza. Najpewniej więc spis doliczył do wsi pobliskie osady. [154](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+21 września 2020 roku przy stawie wręczono wyróżnienia w Pomorskim Konkursie „Piękna Wieś”. Jedno dostało sołectwo Nadziejewo. [156](https://bip.czarne.pl/pobierz/9125)
+
 ### Świetlica otwiera się na nowo
 
 We wrześniu 2020 roku gmina ogłosiła zamówienie na przebudowę pomieszczeń świetlicy. 23 marca 2021 roku rada powołała w Nadziejewie klub Senior+. Od pierwszego roku współpracowały z nim miejscowe gospodynie, stowarzyszenie Inspiracja i centrum kultury. W 2024 roku piętnaścioro uczestników z gminy spotykało się m.in. na zajęciach z makramy, robienia świec z wosku sojowego i wspólnego gotowania. [51](https://bip.czarne.pl/zamowienia/pokaz/5786) [52](https://ops.czarne.pl/161-projekty-i-programy.html) [55](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html)
@@ -881,6 +889,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 2006** — Z Kanady przychodzi prośba o zdjęcia wsi. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
 **21 XI 2007** — W statucie sołectwa wymieniono pięć miejscowości. [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
+
+**31 III 2011** — Spis powszechny: 316 osób, najpewniej z pobliskimi osadami. [154](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+**10 IX 2018** — Plan odnowy wsi. Nadziejewo ma 178 mieszkańców. [155](https://bip.czarne.pl/dokumenty/4433)
+
+**21 IX 2020** — Wyróżnienie w konkursie „Piękna Wieś”. [156](https://bip.czarne.pl/pobierz/9125)
 
 **2021** — Powołanie klubu Senior+. [55](https://ops.czarne.pl/dzialalnosc-klubu-senior-w-nadziejewie-w-2024-r.html)
 
@@ -1550,6 +1564,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 153. [Metryka Koronna, księga MK 114, k. 92v–93](http://agadd2.home.net.pl/metrykalia/MK/0114/PL_1_4_1-114_0187.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Stefan Batory nadaje Czarne i Biały Bór Krzysztofowi Lanckorońskiemu, Warszawa, czerwiec 1576 r. Miejsce na dzień zostawiono w księdze puste. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+154. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
+   Arkusz GUS, stan na 31 III 2011 r. Nadziejewo, symbol 0742598: 316 osób, w tym 168 mężczyzn i 148 kobiet. — Odczyt danych · XII 2026
+
+155. [Plan Odnowy Miejscowości Nadziejewo na lata 2018–2024](https://bip.czarne.pl/dokumenty/4433) · PL  
+   Uchwała nr 0007.56.2018 Rady Miejskiej w Czarnem z 10 IX 2018 r. Powierzchnia na s. 6, liczba mieszkańców na s. 8. — Odczyt ze skanu · XII 2026
+
+156. [Raport o stanie Gminy Czarne za 2020 rok](https://bip.czarne.pl/pobierz/9125) · PL  
+   Wyróżnienie w Pomorskim Konkursie Piękna Wieś, wręczone 21 IX 2020 r. — Tekst cyfrowy · XII 2026
 
 ## O opracowaniu
 
