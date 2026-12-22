@@ -768,6 +768,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Hansfelde, Kreis Schlochau, Hammerstein*. Wieś podlegała urzędowi stanu cywilnego w Czarnem. W spisie z 1910 roku do Czarnego prowadzi też rubryka parafii ewangelickiej. Przy katolickiej wydrukowano samo Hansfelde, ale kościół był filią i własnych ksiąg nie prowadził. Katolickich wpisów szukaj więc w księgach Czarnego. [18](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) Dla wcześniejszych wieków uwzględnij pisownie Hannusfelde, Hanusfeld i Hanszweldt. [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
 
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
+
 W wykazie katolickich metryk z Czarnego są księgi chrztów, ślubów i pogrzebów od 1715 roku. Zajrzyj do części Diözesanarchiv Köslin. Przy rocznikach z XVIII wieku warto porównać opis mikrofilmów i zbiorów w Koszalinie. Katalog obejmuje całą parafię. [18](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639)
 
 Z księgami ewangelickimi jest gorzej. Według serwisu Westpreussen.de starsze spłonęły w 1755 roku, a późniejsze prawdopodobnie przepadły w czasie drugiej wojny światowej. [98](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=613)
