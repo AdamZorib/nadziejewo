@@ -234,13 +234,17 @@ W 1834 roku na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli 
 
 Amtsblatt z 1834 roku, s. 216. Las, wsie czynszowe i zabudowania dworu. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
 
-Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już Livonius. Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. W 1858 roku jest już zapisany jako właściciel dóbr. [109](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
+Wyniku nie znamy. Latem 1841 roku właścicielem dóbr był już Livonius. Tak podpisał się 9 lipca. [188](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=373) Imię, Georg, podaje berlińska gazeta z maja 1849 roku. [189](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=859) Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. Jako właściciela wymienia go też książka adresowa z 1858 roku. [109](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up)
 
 Z tą rodziną mogą się wiązać nazwy dwóch folwarków. Podręcznik szlachty pruskiej zapisuje Idashof, Franzenshof i Hansfelde przy Georgu Friedrichu Livoniusie. Urodził się w 1792 roku, szlachectwo dostał 10 marca 1860 roku, zmarł w styczniu 1867 roku. 20 listopada 1850 roku ożenił się w Hammersteinie po raz czwarty, z Idą von Damitz. Jego syn Franz był przez pewien czas panem na Hammersteinie. Idashof mógł więc dostać nazwę od Idy, a Franzenshof od Franza. To nasz domysł. Pasuje do niego to, że książka adresowa z 1858 roku Idashofu jeszcze nie wymienia. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) Sam folwark mógł powstać wcześniej, bo gmina podaje, że Wronkowo, czyli Idashof, wydzielono już w 1840 roku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
-Który Livonius miał wtedy dobra Hammerstein, a z nimi Hansfelde? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Hammerstein „Livonius, Amtsrath”. Taki tytuł nosili dwaj bracia, Georg i Alexander. Alexander miał Grunau w sąsiednim powiecie, a tam wykaz podaje Livoniusa bez tytułu. Księga pruskiej szlachty nazywa Georga panem na Hansfelde w powiecie człuchowskim. Chodzi więc najpewniej o niego, a nie o jego syna Franza. Franz też miał kiedyś Hammerstein, ale księga nie podaje lat. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) Osobnego wpisu dla Hansfelde w wykazie nie ma, najpewniej dlatego, że należało do tych dóbr. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+Który Livonius miał wtedy dobra Hammerstein, a z nimi Hansfelde? Wykaz dóbr rycerskich Prus z 1857 roku podaje przy Hammerstein „Livonius, Amtsrath”. Taki tytuł nosili dwaj bracia, Georg i Alexander. Alexander miał Grunau w sąsiednim powiecie, a tam wykaz podaje Livoniusa bez tytułu. Księga pruskiej szlachty nazywa Georga panem na Hansfelde w powiecie człuchowskim. W 1849 roku był też właścicielem Hammerstein. [189](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=859) Chodzi więc najpewniej o niego, a nie o jego syna Franza. Franz też miał kiedyś Hammerstein, ale księga nie podaje lat. [147](https://archive.org/details/11834031bsb/page/n359/mode/1up) Osobnego wpisu dla Hansfelde w wykazie nie ma, najpewniej dlatego, że należało do tych dóbr. [157](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 Czas Livoniusów w Hansfelde skończył się najpewniej w 1874 roku. Latem gazeta w Toruniu pisała, że Livonius sprzedał dobra Hammerstein panu von Buchwaldowi, a zaraz potem miał je już von Carsten. Nowy właściciel wystawił na sprzedaż sześć majątków, wśród nich Hansfelde, Idashof i Franzenshof. Ludzie w okolicy bali się, że kupił dobra dla zysku i wytnie lasy. Las był dla nich źródłem taniego opału. Kto kupił Hansfelde, gazeta nie podaje. [172](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297581/page/n1/mode/1up) W ogłoszeniu o sprzedaży nazwisko nowego właściciela zapisano „v. Carstenn”. [175](https://archive.org/details/jbc.bj.uj.edu.pl.0201_NDIGCZAS040439_106756380/page/n5/mode/1up) Samo Hansfelde opisano tam dokładniej.
+
+Idashofu, dzisiejszego Wronkowa, najpewniej nie udało się sprzedać. Już w styczniu 1875 roku szukano dla niego dzierżawcy na dwanaście lat. Majątek miał 1142 morgi. [186](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659266/page/n2/mode/1up)
+
+W 1891 roku do gminy Hansfelde przyłączono prawie 14 hektarów gospodarza Klaggego. Wcześniej jego pole należało do obszaru dworskiego Czarne. [187](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=455)
 
 ### Dwie sprzedaże i pole bez budynków
 
@@ -322,7 +326,7 @@ W 1887 roku wykaz szkół wymienia w Nadziejewie jedną klasę, jednego nauczy
 
 Draheim uczył tu wtedy od dawna. Posadę w Hansfelde dostał na stałe 12 sierpnia 1841 roku, w wieku dwudziestu trzech lat. [118](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up)
 
-Szkołą opiekował się też ktoś z miejscowych. W kwietniu 1864 roku król odznaczył Johanna Resecha z Hansfelde Powszechną Odznaką Honorową. Gazeta nazywa go przełożonym szkoły i ławnikiem wiejskim, po niemiecku Schulvorsteher i Gerichtsmann. Był ewangelikiem. Za co dokładnie dostał odznaczenie, nie napisano. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up)
+Szkołą opiekował się też ktoś z miejscowych. W kwietniu 1864 roku król odznaczył Johanna Resecha z Hansfelde Powszechną Odznaką Honorową. Gazeta nazywa go przełożonym szkoły i ławnikiem wiejskim, po niemiecku Schulvorsteher i Gerichtsmann. Był ewangelikiem. Za co dokładnie dostał odznaczenie, nie napisano. Może chodziło o dzwony. Trzy miesiące wcześniej urząd w Kwidzynie pochwalił ewangelików z Hansfelde, którzy złożyli się na dwa dzwony do swojego kościoła. Szczególnie pomógł w tym właśnie Resech. [185](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=58) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up)
 
 W marcu 1900 roku posada w szkole w Hansfelde była wolna. Kandydaci mieli się zgłaszać do inspektora Lettaua w Człuchowie. Kto odszedł i kto przyszedł, gazeta nie podała. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up)
 
@@ -1757,6 +1761,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 184. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 31 XII 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up) · PL  
    Poz. 87, s. 2. Uchwała nr 81/740/71 z 8 XII 1971 r. i tabela obniżonych stawek podatku gruntowego, powiat człuchowski, gromada Wyczechy. — Odczyt ze skanu · XII 2026
+
+185. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1864, s. 28, pkt 6](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=58) · DE  
+   Pochwała z 15 stycznia 1864 r. dla ewangelików z Hansfelde w powiecie człuchowskim za zakup dwóch dzwonów. — Odczyt ze skanu · XII 2026
+
+186. [Danziger Zeitung, nr 8949 z 31 I 1875 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659266/page/n2/mode/1up) · DE  
+   Ogłoszenie o dzierżawie majątku Idashof, 1142 morgi, na 12 lat. Podpisał O. B. Bagge, pełnomocnik von Carstenna. — Odczyt ze skanu · XII 2026
+
+187. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1891](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=455) · DE  
+   Uchwała wydziału powiatowego z 5 sierpnia 1891 r., ogłoszona 26 października: 13 ha 83 a 11 m² przechodzi z obszaru dworskiego Adl. Hammerstein do gminy Hansfelde. — Odczyt ze skanu · XII 2026
+
+188. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1841, dodatek, s. 195, nr 730](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=373) · DE  
+   Ogłoszenie z 9 lipca 1841 r. o oznakach leśników, podpisane „Livonius, Besitzer der Herrschaft Hammerstein”. Na oznakach litery „G. L.”. — Odczyt ze skanu · XII 2026
+
+189. [Königlich privilegirte Berlinische Zeitung z 11 V 1849 r.](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=859) · DE  
+   Ogłoszenie o wekslach: „Amtsrath und Deputirten der 1sten Kammer George Livonius, Besitzer von Hammerstein”, obok jego odpowiedź z 10 maja. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
