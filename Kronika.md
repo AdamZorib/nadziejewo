@@ -100,6 +100,22 @@ Z drugą żoną, Auguste Elisabeth Knak, miał w Hansfelde siedmioro dzieci. N
 
 Deutsches Geschlechterbuch, t. 155, s. 75. Rok 1787 pod koniec czwartego wiersza, nazwa wsi w następnym. [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
 
+### Dwa stare spisy, 1789 i 1821
+
+W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Hansfelde* to w wykazie wieś królewska z filią katolickiej parafii w Czarnem. Są tu 23 dymy, czyli zamieszkane domostwa. Jako patrona podano króla. Pod tą samą nazwą jest też drugi wiersz: królewska nowa osada w wieczystej dzierżawie, z jednym dymem. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
+
+Część opisowa tej samej książki mówi co innego. Nadziejewo należy w niej do dóbr hamersztyńskich. Dawniej była to królewska domena, a teraz ma je na własność hrabia von Unruh. Dobra liczą 17 miejscowości i 123 dymy. Nie wiemy, skąd ta różnica. Możliwe, że wykaz powstał z wcześniejszych danych. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
+
+![Dobra hrabiego Unruha](assets/gold77.webp)
+
+Goldbeck, część opisowa, s. 77, punkt 5. Hansfelde w piątym wierszu. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
+
+W słowniku miejscowości Mützella z 1821 roku *Hannsfelde* jest już wsią szlachecką, należącą do dóbr zamkowych Hammerstein. Zapisano 200 mieszkańców. Parafia i poczta były w Czarnem. Tę samą okrągłą liczbę słownik podaje przy Sokolu, może więc być przybliżona. Osobno wymieniono *Hannsfelderbrück*, późniejszy Janowiec, z jednym domostwem i sześcioma mieszkańcami. Dymów wsi słownik nie podaje, dlatego nie da się go porównać z Goldbeckiem. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
+
+![Hannsfelde, 200 mieszkańców](assets/mutzell-h.webp)
+
+Mützell, t. 2, s. 132. Pozycja 849, niżej Hannsfelderbrück, pozycja 851. Kolejno: rodzaj, powiat, dobra, parafia, mieszkańcy, poczta. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
+
 ### Nauczyciel bez opału
 
 Według gminnej historii w prywatnym domu pierwsze lekcje prowadziła kobieta. Nie podano jej imienia. Około 1776 roku uczyć miał Kretschmer, któremu powierzono 34 dzieci. Gdy poróżnił się z gospodarzami, ci nie dowieźli mu drewna na zimę. Po jego odejściu nauczanie przejął krawiec. To przekaz o początkach szkoły, którego nie potwierdzają jeszcze odnalezione akta z epoki. [1](https://czarne.pl/solectwo-nadziejewo.html)
@@ -546,6 +562,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1784–1800** — W Hansfelde rodzi się siedmioro dzieci Castnerów. [83](https://archive.org/details/genealogischesha155grli/page/n110/mode/1up)
 
+**1789** — Hansfelde u Goldbecka: 23 dymy i dobra hrabiego Unruha. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
+
+**1821** — Hannsfelde w słowniku Mützella: 200 mieszkańców. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
+
 **1821–1936** — Akta dotyczące napraw kościoła w Hansfelde. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 **1822** — Podział gruntów, wspólne łąki i pastwiska. [1](https://czarne.pl/solectwo-nadziejewo.html)
@@ -679,6 +699,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1773 | 210 | Liczba podana w opracowaniu Łukasza Sikorry. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) |
+| 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up) |
 | 1868 | 357 | Rok publikacji podręcznika, 41 budynków mieszkalnych. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
 | 1885 | 421 | Spis 1 grudnia, 49 domów i 72 gospodarstwa. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1910 | 334 | Spis 1 grudnia, 988,3 ha. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
@@ -1164,6 +1185,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 101. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Hansfelde transformator 15 kW. — Odczyt ze skanu · XII 2026
+
+102. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n223/mode/1up) · DE  
+   Marienwerder 1789. Wykaz miejscowości, s. 74, dwa wiersze Hansfelde. Część opisowa, s. 77, punkt 5, dobra hamersztyńskie: https://archive.org/details/10000859bsb/page/n92/mode/1up — Odczyt ze skanu · XII 2026
+
+103. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 2](https://archive.org/details/10000946bsb/page/n137/mode/1up) · DE  
+   Halle 1821, s. 132, poz. 849, Hannsfelde, i poz. 851, Hannsfelderbrück, powiat Schlochau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
