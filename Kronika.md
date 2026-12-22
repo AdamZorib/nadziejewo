@@ -48,7 +48,21 @@ Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronne
 
 Knutowie mogli te dobra stracić. W lutym 1503 roku zgodę na ich wykupienie dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał, bo 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie. Król dopisał mu na nich 100 florenów węgierskich za wierną służbę. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
-W czerwcu 1503 roku Knutowie dostali też zgodę na wykup młyna pod Czarnem i na odbudowę drugiego. Wpis wspomina przy tym Wronkow Młyn, stojący blisko miasta nad rzeką Czarną. Czy dzisiejsze Wronkowo ma od niego nazwę, nie wiemy. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+23 lutego 1507 roku w Krakowie nowy król, Zygmunt Stary, potwierdził Knutom ich prawa. Przepisany przy tej okazji dokument z 1502 roku zawiera ważny warunek. Miasto i wsie mógł wykupić tylko sam król, własnymi pieniędzmi i razem z zamkiem w Człuchowie. Nadziejewo zapisano w księdze jako *Hannusfelth*. [134](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
+
+![Trzy wsie Knutów w 1507 roku](assets/mk1507.webp)
+
+Po słowach „Item Byalborgk” stoją kolejno Domisław, Sokole i Nadziejewo: „domislaw, valkemvolth et hannusfelth”. Metryka Koronna, księga 23, s. 25. [134](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
+
+Chętnych mimo to nie brakowało. 30 czerwca 1526 roku król pozwolił wykupić Czarne z należącymi do niego wsiami Maciejowi Tuczyńskiemu, staroście wałeckiemu. Miasto trzymali wtedy Piotr Knut, jego syn Paweł i bratanek Andrzej. [135](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) Do wykupu najpewniej nie doszło. Już we wrześniu 1527 roku król zostawił dobra Andrzejowi i Pawłowi na całe życie. [136](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) W 1531 roku chciał je jednak odebrać. Wezwał Knutów z dokumentami i ustąpił dopiero po ich prośbach. [137](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) W marcu 1533 roku zgodę na wykup miasta dostał Joachim, starosta drahimski. [138](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html) Wsi w tych czterech wpisach nie wymieniono z nazwy.
+
+W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewoda łęczycki i starosta człuchowski. Zygmunt Stary pozwolił wykupić je od niego własnemu synowi, Zygmuntowi Augustowi. W marcu 1546 roku Janusz Kościelecki oddał królowi stare zapisy długów na dobrach człuchowskich. Na długiej liście wsi Nadziejewo nosi nazwę *Hansweth*. [139](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
+
+### Konarscy na starostwie
+
+Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. W 1557 roku zgodził się, by Konarski zabezpieczył na tych dobrach posag żony, Barbary z Zelisławia. [140](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [141](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [141](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Nadziejewa.
+
+W czerwcu 1503 roku Knutowie dostali też zgodę na wykup młyna pod Czarnem i na odbudowę drugiego. Wpis wspomina przy tym Wronkow Młyn, stojący blisko miasta nad rzeką Czarną. W 1526 roku młyn o nazwie *Wronckemuele* należał do Henninga de Wolde, razem z czterema łanami w Raciniewie. [142](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) Czy to ten sam młyn i czy dzisiejsze Wronkowo ma od niego nazwę, nie wiemy. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 ### Dwie karczmy i jeden rzemieślnik
 
@@ -625,6 +639,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 VI 1502** — Nadziejewo w dożywociu Kaspra i Piotra Knutów. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 **9 XII 1504** — Król dopisuje Knutowi 100 florenów na mieście i trzech wsiach. [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
+**23 II 1507** — Zygmunt Stary potwierdza prawa Knutów do Czarnego i trzech wsi. [134](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
+
+**1526–1533** — Tuczyński i Joachim z Drahimia dostają zgody na wykup, Knutowie się utrzymują. [135](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) [136](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) [137](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) [138](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html)
+
+**1545** — Czarne trzyma już Jan Kościelecki. [139](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
+
+**3 VII 1567** — Feliks i Barbara Konarscy dostają starostwo na całe życie. [141](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
 
 **1570** — Rejestr poborowy podaje 70 łanów. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
@@ -1414,6 +1436,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 133. [Breslauer Zeitung, nr 176 z 15 IV 1864 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up) · DE  
    Wiadomość urzędowa z Berlina z 14 kwietnia: „Johann Resech zu Hansfelde im Kreise Schlochau”. Wyznanie podaje ministerialny dziennik oświatowy z 1864 roku. — Odczyt ze skanu · XII 2026
+
+134. [Metryka Koronna, księga MK 23, s. 24–25](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt Stary potwierdza prawa Kaspra i Piotra Knutów, Kraków, 23 lutego 1507 r. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 4, poz. 32. — Odczyt ze skanu · XII 2026
+
+135. [Metryka Koronna, księga MK 40, s. 142–143](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup Czarnego z wsiami dla Macieja Tuczyńskiego, Gdańsk, 30 czerwca 1526 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+136. [Metryka Koronna, księga MK 43, s. 107–108](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Dożywocie Andrzeja i Pawła Knutów na Czarnem i Białym Borze, Kraków, wrzesień 1527 r. (data za streszczeniem). Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+137. [Metryka Koronna, księga MK 47, k. 64–64v](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Knutowie zostają przy dobrach hamersztyńskich, Kraków, 18 października 1531 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+138. [Metryka Koronna, księga MK 48, s. 689–690](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup Czarnego dla Joachima, starosty drahimskiego, Kraków, 6 marca 1533 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+139. [Metryka Koronna, księga MK 70, s. 108a–109 i 413–415a](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup Czarnego i Białego Boru dla Zygmunta Augusta, 26 czerwca 1545 r. Zwrot zapisów na dobrach człuchowskich przez Janusza Kościeleckiego, 1 marca 1546 r. Teksty łacińskie. — Odczyt ze skanu · XII 2026
+
+140. [Metryka Koronna, księga MK 89, k. 386–386v](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zapis posagu Barbary, żony Feliksa Konarskiego, na dobrach hamersztyńskich, Wilno, 9 czerwca 1557 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+141. [Metryka Koronna, księga MK 100, k. 368v–369](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Starostwa hamersztyńskie i białoborskie w dożywociu Feliksa Konarskiego i jego żony, Knyszyn, 3 lipca 1567 r. (data za streszczeniem). Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+142. [Metryka Koronna, księga MK 40, s. 95–97](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Przywilej dla Henninga de Wolde z młynem „Wronckemuele”, Gdańsk, 21 czerwca 1526 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
