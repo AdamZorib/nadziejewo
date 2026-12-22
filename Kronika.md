@@ -496,11 +496,17 @@ Wydruk uchwały nr 43/54. W punkcie 3 wyliczono wsie z dotychczasowej gminy Ł
 
 5 kwietnia 1960 roku kościół wraz z otoczeniem wpisano do rejestru zabytków. Gminny wykaz pozwala połączyć dawny numer 85 z obecnym A-174. Dla wyposażenia świątyni istnieje osobny wpis z 25 lipca 1994 roku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
 
+Dziennik urzędowy z lipca 1960 roku podaje więcej. Orzeczenie miało numer 277. Kościół datowano na połowę XVIII wieku i zaliczono do parafii w Czarnem. Z wyposażenia wymieniono ołtarz, chrzcielnicę, ambonę, emporę i krzyż procesyjny. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up)
+
 ### Dwie formy gospodarowania
 
 6 października 1969 roku odbiorcy energii w Nadziejewie mogli przeczytać o planowanej na następny dzień przerwie od siódmej do piętnastej. Ten sam komunikat obejmował m.in. zabudowania przy stacji Domisław i gospodarstwo w Sokolu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
 Gminny opis dla 1970 roku podaje 437 mieszkańców, 717 ha w posiadaniu PGR i 333 ha w rękach indywidualnych rolników. W latach siedemdziesiątych działały szkoła, kółko rolnicze, koło Związku Młodzieży Wiejskiej oraz Ludowy Zespół Sportowy. Mieszkańcy z pomocą władz wybudowali stadion. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+Spis dróg zakładowych według stanu z końca 1966 roku wymienia PGR Nadziejewo i PGR Idaszewo. Oboma dojazdami zarządzał PGR Idaszewo. To najpewniej dawny Idaszów, czyli Wronkowo. Urzędowo zmieniono tę nazwę już w 1950 roku, ale stara, jak widać, trzymała się dłużej. W spisie z końca 1971 roku jest już PGR Wronkowo. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [131](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
+
+Z Nadziejewa prowadziły w 1966 roku dwie drogi lokalne, jedna do Raciniewa i Janowca, druga do Domisławia. Pięć lat później w spisie zostało tylko połączenie przez Raciniewo do Łoży. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [130](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
 ![Dwie gromady w jedną](assets/gromada71.webp)
 
@@ -745,6 +751,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1954** — W gromadzie Wyczechy. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **1960** — Wpis do rejestru zabytków. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
+
+**31 XII 1966** — Wronkowo w spisie dróg jeszcze jako PGR Idaszewo. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
 **6 X 1969** — Zapowiedź przerwy w dostawie prądu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
@@ -1375,6 +1383,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Die Handschriften des Finanzarchivs zu Warschau, 1917](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up) · DE  
    Katalog rękopisów dawnego skarbu koronnego, s. 171 i 174. Lustracja z 1664 roku: starostwo hamersztyńskie od k. 564. Lustracja z 1765 roku: od k. 92. Rękopisów nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+127. [Dziennik Urzędowy WRN w Koszalinie, nr 7 z 15 VII 1960 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up) · PL  
+   Poz. 22, ogłoszenie o wpisach do rejestru zabytków, pkt 35: kościół w Nadziejewie, orzeczenie nr 277 z 5 IV 1960 r. — Odczyt ze skanu · XII 2026
+
+128. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi lokalne powiatu człuchowskiego, s. 7–8. — Odczyt ze skanu · XII 2026
+
+129. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi zakładowe powiatu człuchowskiego, nr 53–59. — Odczyt ze skanu · XII 2026
+
+130. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up) · PL  
+   Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi lokalne powiatu człuchowskiego, s. 6–7. — Odczyt ze skanu · XII 2026
+
+131. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up) · PL  
+   Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi zakładowe powiatu człuchowskiego, s. 36–37. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
