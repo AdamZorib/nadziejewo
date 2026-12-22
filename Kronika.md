@@ -648,7 +648,7 @@ Załącznik nr 10 do uchwały z 21 listopada 2007 r. Zasięg sołectwa określa
 
 Od 1997 roku odpady komunalne i rolnicze zwożono na gminne składowisko w Nadziejewie. W 2005 roku było wypełnione w jednej piątej. Miało służyć do 2020 roku. Na miejscu ręcznie wybierano surowce wtórne, najwyżej pięć procent całości. [158](https://bip.czarne.pl/dokumenty/2096)
 
-Zamknięto je wcześniej. Strategia z lutego 2016 roku mówi już o zamkniętym składowisku. Na jego terenie działał punkt, do którego mieszkańcy przywozili posegregowane odpady. Dnia zamknięcia nie znamy. [159](https://bip.czarne.pl/dokumenty/2813)
+Cztery lata później plan odnowy sąsiedniego Krzemieniewa podał już inne liczby. Składowisko zajmowało 10,61 hektara i było wypełnione w połowie. Termin jego użytkowania upływał w 2014 roku. [163](https://bip.czarne.pl/dokumenty/1610) Strategia z lutego 2016 roku mówi już o zamkniętym składowisku. Na jego terenie działał punkt, do którego mieszkańcy przywozili posegregowane odpady. Dnia zamknięcia nie znamy. [159](https://bip.czarne.pl/dokumenty/2813)
 
 ### Plan z 2018 roku
 
@@ -1623,6 +1623,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 162. [Metryka Koronna, Sigillata 33, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 7, 30 I 1768, zgoda na odstąpienie starostwa hamersztyńskiego przez Kazimierza Raczyńskiego Aleksandrowi Unruhowi. — Odczyt ze skanu · XII 2026
+
+163. [Plan Odnowy Miejscowości Krzemieniewo na lata 2007–2013](https://bip.czarne.pl/dokumenty/1610) · PL  
+   Uchwała nr XXX/202/09 Rady Miejskiej w Czarnem z 9 VI 2009 r. S. 19, pkt 3.2.13, składowisko w Nadziejewie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
