@@ -252,6 +252,8 @@ Jesienią 1824 roku sąd patrymonialny, czyli sąd właściciela dóbr Hammerste
 
 We wsi były wtedy też duże gospodarstwa w wieczystej dzierżawie. Jedno miał Johann Klawitter. Liczyło 261 mórg chełmińskich, czyli około 147 hektarów, i było warte 3576 talarów. W 1826 roku sąd dworski w Czarnem sprzedawał je za długi. Kolejny termin wypadł 22 września. Ogłoszenie mówi o terminie wyznaczonym „ponownie”, więc wcześniejsza licytacja nic nie dała. [166](https://www.digitale-sammlungen.de/de/view/bsb10795737?page=398)
 
+W 1831 roku spłonęły we wsi dwa domy mieszkalne. Przyczyny wykaz nie podaje. [193](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=302)
+
 Sześć lat później podobne gospodarstwo chciał sprzedać Kriesel. 3 marca 1832 roku pisał z Hansfelde, że ma 18 włók i 18 mórg miary magdeburskiej, dobrą ziemię i łąki na 36–40 fur siana. Czy to ta sama ziemia, którą miał Klawitter, nie wiemy. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
 
 W marcu 1839 roku urząd w Człuchowie ogłosił, że odda w wieczystą dzierżawę gospodarstwo należące do parafii. Były to pola, łąki i pastwiska, razem ponad 279 mórg magdeburskich, bez żadnych budynków. Po przeliczeniu wychodzi około 71 hektarów. Mniej więcej tyle miały cztery włóki, które plebanowi przyznano w 1374 roku i które zapisuje jeszcze rejestr z 1570 roku. Czy to ta sama ziemia, ogłoszenie nie mówi. Przeliczenie jest nasze. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
@@ -263,6 +265,8 @@ Oeffentlicher Anzeiger, 1839. Drugie ogłoszenie zaczyna się od słów Das zu a
 Długi miał też Christoph König. Na 4 marca 1841 roku wyznaczono licytację jego gospodarstwa nr 17 we wsi. Liczyło 130 mórg, czyli około 33 hektarów, a wyceniono je na 611 talarów. [116](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n48/mode/1up)
 
 W 1847 roku na licytację trafiło gospodarstwo zagrodnicze nr 37 po małżeństwie Andreasa Rügera: dom, stodoła i 11 mórg. Wyceniono je na 175 talarów. Termin wyznaczono na 25 lutego, żeby spadkobiercy mogli się podzielić. [117](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n729/mode/1up)
+
+Podobny los spotkał Carla i Wilhelmine Braunów. Mieli trzy kawałki ziemi w Hansfelde i jeden w Wyczechach, razem około siedmiu i pół hektara. Licytację wyznaczono na 17 stycznia 1882 roku o drugiej po południu, w domu gminnym w Hansfelde. [194](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1021)
 
 Nie każde Hansfelde w dawnych gazetach to Nadziejewo. W 1838 roku ogłoszono licytację zagrody Ludwiga Genricha w Hansfelde. Prowadził ją sąd w Polnisch Fuhlbeck, a to miejscowość z powiatu wałeckiego. Tam też leżała druga wieś Hansfelde, więc ogłoszenie najpewniej dotyczy jej. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
 
@@ -1789,6 +1793,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 192. [Bericht über die botanische Untersuchung der Gewässer des Kreises Schlochau durch Professor Caspary](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
    Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, XXIX, 1888, s. 89, dzień 22 VIII: „Rückfahrt über Hansfelde, Geglenfelde und Glashütte nach Bärenwalde”. — Odczyt ze skanu · XII 2026
+
+193. [Preußische Provinzial-Blätter, t. 6, 1831](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=302) · DE  
+   Wykaz pożarów w rejencji kwidzyńskiej: „2 Wohnhäuser zu Hansfelde, im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
+
+194. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1881, dodatek](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1021) · DE  
+   Ogłoszenie nr 108, sąd w Hammersteinie, 16 XI 1881 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
