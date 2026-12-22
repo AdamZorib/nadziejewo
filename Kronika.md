@@ -210,6 +210,8 @@ S. 159, ten sam numer na prawym skraju. W kolumnach wyznaniowych 338 ewangelik�
 
 W 1887 roku wykaz szkół wymienia w Nadziejewie jedną klasę, jednego nauczyciela i 110 uczniów. Dla Friedricha Draheima podaje datę urodzenia 11 listopada 1817 roku oraz seminarium w Tucholi z rokiem 1837. Określenie „jednoklasowa” opisuje organizację szkoły. Z tej rubryki nie wynika, że wszystkie dzieci siedziały w izbie jednocześnie. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
+W marcu 1900 roku posada w szkole w Hansfelde była wolna. Kandydaci mieli się zgłaszać do inspektora Lettaua w Człuchowie. Kto odszedł i kto przyszedł, gazeta nie podała. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up)
+
 W 1911 roku szkoła w Hansfelde nadal miała jednego nauczyciela. Gdański almanach szkolny podaje tylko liczbę, bez nazwiska. [104](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 ![Friedrich Draheim](assets/pom133.jpg)
@@ -639,6 +641,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1896** — Dogs zastępcą przełożonego okręgu. [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
 
 **1897–1921** — Dzierżawa gruntów parafii w aktach z Piły. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**III 1900** — Wolna posada nauczyciela w Hansfelde. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up)
 
 **1 II 1902** — Walther Dogs i Hugo Nitz w składzie klasy UI. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
 
@@ -1257,6 +1261,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 110. [Der Gesellige, nr 162 z 15 VII 1890 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_162_232205/page/n2/mode/1up) · DE  
    Sprawozdanie „Landwirthschaftlicher Verein Schlochau”. Bezirksverein Hansfelde na liście kół, dla których kupuje się Kornreinigungsmaschinen i Ringelwalzen. — Odczyt ze skanu · XII 2026
+
+111. [Thorner Presse, nr 62 z 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up) · DE  
+   Rubryka „Erledigte Schulstellen”: „Stelle an der Schule zu Hansfelde, evangelisch, Kreisschulinspektor Lettau-Schlochau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
