@@ -122,6 +122,8 @@ W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol R
 
 Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Poprzednia wojna też mogła się do niego przyczynić, ale dokumentu o samym folwarku nie mamy. Po potopie zostało pięć gospodarstw chłopskich, a według przywołanej przez gminę lustracji z 1664 roku ziemia folwarczna nadal leżała odłogiem. W wykazie powinności ocalały dwie podróże do Gdańska, jedna z miodem, druga z wełną. [1](https://czarne.pl/solectwo-nadziejewo.html) Rękopisy lustracji z 1664 i 1765 roku opisano w 1917 roku w katalogu warszawskiego archiwum skarbowego. Ich kart o starostwie hamersztyńskim jeszcze nie czytaliśmy. [126](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
 
+W XVIII wieku trzeba było ustalić, gdzie kończą się grunty wsi. 3 listopada 1722 roku król wyznaczył komisję do wytyczenia granicy między królewskim „Hansfeld” a sąsiednią Łożą, zapisaną jako „Losen”. Komisja miała też objąć grunt przy młynie „Franckenmühl”. Łożę miał najpewniej podpułkownik królewski de Manteuffel Kiełpiński, bo jego nazwisko stoi przy tych dobrach. Wyniku prac komisji nie znamy. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
+
 ## 1700–1822 · Dzwon, który ma dwie daty
 
 Najstarszy z dokładnie datowanych przez konserwatorkę elementów wyposażenia kościoła jest starszy od samego budynku. To antepedium z 1720 roku, ozdobna osłona przodu ołtarza wykonana z kurdybanu, czyli dekorowanej skóry. W galerii Narodowego Instytutu Dziedzictwa można je obejrzeć z bliska. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
@@ -751,6 +753,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1646** — Starostwo hamersztyńskie przechodzi na Michała Karola Radziwiłła. [124](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
 
 **1664** — Folwark po potopie nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**3 XI 1722** — Komisja ma wytyczyć granicę między Nadziejewem a Łożą. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
 **1753–1754** — Budowa i poświęcenie dzisiejszego kościoła. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
 
@@ -1654,6 +1658,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 167. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1832, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164) · DE  
    S. 2 dodatku, obraz 164. „Hansfelde b. Hammerstein den 3. März 1832. Kriesel.” — Odczyt ze skanu · XII 2026
+
+168. [Metryka Koronna, Sigillata 20, lata 1721–1724](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 21, dawna s. 41, 3 XI 1722, komisja w sprawie granicy między Nadziejewem a Łożą i gruntem młyna Franckenmühl. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
