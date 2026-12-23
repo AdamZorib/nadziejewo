@@ -22,6 +22,8 @@ Na początku strony nadanie 75 włók. Na dole przypis o nazwisku sołtysa. Tu 
 
 Wieś miała się urządzić na prawie chełmińskim. Z 75 włók cztery przeznaczono dla plebana, siedem wolnych wiązało się z dziedzicznym sołectwem, pozostawały 64. Zastrzeżono także cztery włóki na wypas w miejscach nienadających się pod orkę. Tekst mówi o wydzieleniu ich z wymienionych gruntów. Nie należy dodawać ich ponownie do 75. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+O czterech włókach dla plebana komtur kazał napisać uroczyście. Ksiądz Stanisław Kujot przełożył to w 1903 roku tak: dajemy je „Bogu na chwałę i wszystkim wiernym duszom na pociechę”, a plebanowi „na pożytek i pomoc”. Kościoły w Nadziejewie, Sokolu i Sierpowie stały zaledwie kilka kilometrów od siebie. Który był najstarszy, Kujot nie umiał powiedzieć. [214](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70)
+
 Od włóki obciążonej czynszem należało oddać czternaście skojców oraz dwie kury, z możliwością rozliczenia ptaków w pieniądzu. Termin płatności przypadał na święto Matki Boskiej Gromnicznej. Sołtysowi przyznano część wpływów z karczem i sądu. Jednym ze świadków był Clawko z sąsiednich Wyczech. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ### Skąd wzięło się 70 włók?
@@ -1922,6 +1924,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 213. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
    Kraków 1899, s. 173 i 179. Hansfelde, liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
+
+214. [Ks. Stanisław Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej?, cz. 1](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
+   1903, s. 313. Fragment przywileju dla Hannusfelde po polsku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
