@@ -342,6 +342,8 @@ W 1887 roku wykaz szkół wymienia w Nadziejewie jedną klasę, jednego nauczy
 
 Draheim uczył tu wtedy od dawna. Posadę w Hansfelde dostał na stałe 12 sierpnia 1841 roku, w wieku dwudziestu trzech lat. [118](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up)
 
+Na początku lat dziewięćdziesiątych nauczyciel Draheim z Hansfelde stał na czele koła pszczelarzy w Czarnem. Tak podaje kalendarz pszczelarski na 1892 rok, który przekręcił nazwę wsi na „Hausfelde”. Imienia nie ma. Jeśli to Friedrich, miał już ponad siedemdziesiąt lat. [203](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141)
+
 Szkołą opiekował się też ktoś z miejscowych. W kwietniu 1864 roku król odznaczył Johanna Resecha z Hansfelde Powszechną Odznaką Honorową. Gazeta nazywa go przełożonym szkoły i ławnikiem wiejskim, po niemiecku Schulvorsteher i Gerichtsmann. Był ewangelikiem. Za co dokładnie dostał odznaczenie, nie napisano. Może chodziło o dzwony. Trzy miesiące wcześniej urząd w Kwidzynie pochwalił ewangelików z Hansfelde, którzy złożyli się na dwa dzwony do swojego kościoła. Szczególnie pomógł w tym właśnie Resech. [185](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=58) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up)
 
 W marcu 1900 roku posada w szkole w Hansfelde była wolna. Kandydaci mieli się zgłaszać do inspektora Lettaua w Człuchowie. Kto odszedł i kto przyszedł, gazeta nie podała. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up)
@@ -1844,6 +1846,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 202. [Amtsblatt Marienwerder, 1885, s. 212](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1036) · DE  
    Viehstaedt (w druku Viestädt) z Hansfelde przełożonym okręgu Hammerstein, lato 1885 roku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+203. [„Witzgall’s Bienen-, Garten- und Hauskalender” na 1892 rok](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) · DE  
+   S. 137, powiat Schlochau: prezesi kół pszczelarskich. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
