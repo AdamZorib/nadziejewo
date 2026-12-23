@@ -214,6 +214,8 @@ Urzędnicy w Kwidzynie oceniali wtedy, którym okolicom można ufać. Klucz ham
 
 Według gminnej historii w prywatnym domu pierwsze lekcje prowadziła kobieta. Nie podano jej imienia. Około 1776 roku uczyć miał Kretschmer, któremu powierzono 34 dzieci. Gdy poróżnił się z gospodarzami, ci nie dowieźli mu drewna na zimę. Po jego odejściu nauczanie przejął krawiec. To przekaz o początkach szkoły, którego nie potwierdzają jeszcze odnalezione akta z epoki. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Hansfelde”. To pewny znak, że szkoła już wtedy działała. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [200](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
+
 W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali na własność połowę uprawianych gruntów, a łąki nad Czernicą i leśne pastwiska nadal użytkowali wspólnie. [1](https://czarne.pl/solectwo-nadziejewo.html) Część ziemi przypadła dworowi. W 1830 roku wyznaczono licytację tej ziemi, podzielonej na działki, bo dobra były zadłużone. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
 ## 1824–1895 · Jak daleko sięgała wieś
@@ -831,6 +833,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1822** — Podział gruntów, wspólne łąki i pastwiska. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
 **4 IX 1823** — Ogłoszenie o licytacji rzeczy po zmarłym landracie Gerdesie. [173](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
+
+**1823** — Wiejska szkoła zamawia drukowaną kronikę Prus. [200](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **1824 i 1837** — Ogłoszenia o sprzedaży dobytku Semeraua i parceli Heisego. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
 
@@ -1825,6 +1829,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 199. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
    S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+200. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX, lista zamawiających: „Die Dorfschule zu Hansfelde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
