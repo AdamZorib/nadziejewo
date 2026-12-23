@@ -88,6 +88,8 @@ Następnym starostą był Michał Konarski. Dostał starostwo na całe życie za
 
 Po pokoju toruńskim z 1466 roku wieś należała do dóbr królewskich starostwa hamersztyńskiego. W 1499 roku występuje wśród wsi, które miał przejąć Kasper Knut. W XVI wieku mieszkańcy uprawiali len i zakładali sady wiśniowe. Sołtysi mieli przewozić miód do Gdańska. [1](https://czarne.pl/solectwo-nadziejewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
+Około 1510 roku wieś płaciła dziesięcinę arcybiskupowi gnieźnieńskiemu. W spisie nazywa się Hansfeld i ma osiem łanów. Od każdego należało się sześć groszy, razem 48. Sąsiednie Sokole płaciło od dziewiętnastu, Czarne od jedenastu. [239](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) Sześćdziesiąt lat później w Nadziejewie było już 35 osiadłych łanów.
+
 W rejestrze z 1570 roku *Hanszweldt* sąsiaduje na papierze z Sokolem i Domisławiem. Z siedemdziesięciu łanów cztery przypadały plebanowi, trzydzieści jeden zapisano przy folwarku razem z pustkami, a trzydzieści pięć jako osiadłe. Zapisano też dwie karczmy dziedziczne i rzemieślnika. Wydawca w przypisie podał „Stary Dwór, Janpole”. Słownik nazw miejscowych wiąże ten konkretny wpis z Nadziejewem. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
 
 Stawki z rejestru dają 746 groszy. Przy przeliczniku 30 groszy za floren to 24 floreny i 26 groszy, o 16 groszy więcej, niż wynosi suma w druku. Skąd ta różnica? Warto byłoby porównać wydanie z rękopisem. [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [61](https://repozytorium.uni.lodz.pl/bitstream/handle/11089/38791/8346-Tekst_artykulu-21587-1-10-20200927.pdf?isAllowed=y&sequence=1#page=4)
@@ -351,6 +353,8 @@ W Nadziejewie stał katolicki kościół, choć większość mieszkańców był
 Spis wykazał 49 domów mieszkalnych i 72 gospodarstwa domowe. Na 421 osób przypadało 199 mężczyzn i 222 kobiety. Tym razem wydawcy wyodrębnili w tabeli czworo mieszkańców wyznania mojżeszowego. Nie ma podstaw, by utożsamiać ich z czterema osobami z poprzedniego zestawienia. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 W następnym spisie, 1 grudnia 1890 roku, naliczono już tylko 388 osób: 303 ewangelików, 80 katolików i pięcioro Żydów. Ubyli sami ewangelicy, bo katolików i Żydów było o jedną osobę więcej. Wszystkich katolików zapisano jako Niemców. Polski badacz Stefan Ramułt, który przedrukował te liczby w 1899 roku, nie wierzył w to. Uważał, że w parafii Czarne i kilku sąsiednich co najmniej co dziesiąty katolik był Kaszubą. [213](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+2 grudnia 1895 roku mieszkańców było 405, w 50 domach. Ewangelików naliczono dokładnie tylu co pięć lat wcześniej, 303. Przybyło za to katolików, z 80 do 98. Żydów było czworo. [238](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ![Hansfelde zamyka tabelę](assets/s167.jpg)
 
@@ -862,6 +866,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 II 1507** — Zygmunt Stary potwierdza prawa Knutów do Czarnego i trzech wsi. [134](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
 
+**1510–1511** — Wieś płaci arcybiskupowi dziesięcinę od ośmiu łanów. [239](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
+
 **1526–1533** — Tuczyński i Joachim z Drahimia dostają zgody na wykup, Knutowie się utrzymują. [135](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) [136](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) [137](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) [138](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html)
 
 **1545** — Czarne trzyma już Jan Kościelecki. [139](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
@@ -1009,6 +1015,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 X 1892** — Płoną dwa gospodarstwa, najpewniej w Hansfelde. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n2/mode/1up)
 
 **1894** — Franz Dogs w wykazie egzaminowanych w Debrznie. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up)
+
+**2 XII 1895** — Spis: 405 osób w 50 domach, w tym 98 katolików. [238](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **1896** — W klasie Quinta Walter Dogs z Hansfelde. [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12)
 
@@ -1177,6 +1185,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1868 | 357 | Rok publikacji podręcznika, 41 budynków mieszkalnych. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
 | 1885 | 421 | Spis 1 grudnia, 49 domów i 72 gospodarstwa. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 388 | Spis 1 grudnia. 303 ewangelików, 80 katolików, pięcioro Żydów. [213](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1895 | 405 | Spis 2 grudnia. 303 ewangelików, 98 katolików, czworo Żydów. [238](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1910 | 334 | Spis 1 grudnia, 988,3 ha. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 330 / 474 | Zestawienia internetowe oraz leksykon wydany w 1930 r. W leksykonie 1540,6 ha. [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
 | 1933 | 481 | Zestawienia dla gminy wiejskiej. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) |
@@ -2086,6 +2095,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 237. [„Konitzer Tageblatt”, Ławnicy sądu w Czarnem na 1890 rok](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) · DE  
    13 XI 1889, nr 266, s. 3. Wyniki losowania ławników. — Odczyt ze skanu · XII 2026
+
+238. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   Berlin 1898, powiat Schlochau. Gmina nr 37, s. 156–157. — Odczyt ze skanu · XII 2026
+
+239. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
+   Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Hansfeld, 8 łanów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
