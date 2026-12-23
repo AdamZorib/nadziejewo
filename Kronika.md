@@ -648,6 +648,14 @@ Siedem lat później korespondent gminnego pisma mógł przedstawić Zdzisława 
 
 Na dożynkach opisanych we wrześniu 1995 roku Z. Kozioł z Nadziejewa i B. Trzebiatowska z Krzemieniewa pełnili honory starostów. W tej samej relacji Zdzisław Kozioł figuruje wśród trzech osób wyróżnionych tytułem honorowego obywatela gminy. Marian Nowak otwiera listę laureatów konkursu wiedzy o rolnictwie, obok Haliny Bodnar z Bińcza i Jana Radzikowskiego z Domisławia. Najpiękniejszy wieniec przywieźli mieszkańcy Nadziejewa. Także za wystawę rękodzieła pierwszą nagrodę dostało Nadziejewo, a drugą Sokole. [75](https://bibliotekacyfrowa.eu/Content/29536/29711-0001.pdf#page=6)
 
+### Trzecie miejsce w klasie „A”
+
+W maju 1981 roku Nadziejewo miało dwie drużyny piłkarskie, seniorów i młodzików. Obie grały w południowej grupie klasy „A”, w której było dziesięć drużyn. Po meczach z 10 maja seniorzy zajmowali trzecie miejsce, za Kępicami i Czarnem. Zdobyli do tego czasu 47 bramek, a stracili 34. Wyprzedzali między innymi Rzeczenicę i Debrzno. Młodzicy byli na dziewiątym miejscu. [204](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=12)
+
+W następnym numerze gazeta podała, że Nadziejewo przegrało z Dębnicą Kaszubską 1:8 i z Czarnem 1:4. Trzecie miejsce mimo to utrzymało. Nazwisk zawodników nie wydrukowano. Może ktoś ma zdjęcie tej drużyny? [205](http://bibliotekacyfrowa.eu/Content/1680/Image001.pdf#page=12)
+
+Następny sezon był słabszy. W czerwcu 1982 roku LZS Nadziejewo skończył rozgrywki na ósmym miejscu wśród dziesięciu drużyn. Młodzicy też byli ósmi. [206](http://bibliotekacyfrowa.eu/Content/1781/Image001.pdf#page=10)
+
 ### Stoły, drogi i pokaz wideo
 
 Na miejsko-gminnych dożynkach w Bińczu w 1986 roku własne stoisko miały gospodynie z Nadziejewa. Wśród stołów kilku wsi reporter oglądał hafty, wełniane swetry, warzywa i owoce. Dwa lata później urzędowy spis dróg połączył Nadziejewo z fermą we Wronkowie, Sokolem oraz przez Janowiec z Zadębiem. 31 maja 1989 roku Głos Pomorza zaprosił dzieci do świetlicy wiejskiej na bezpłatny pokaz wideo następnego dnia o jedenastej. Za zaproszeniem stali kandydujący do Sejmu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
@@ -973,6 +981,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 I 1972** — Niższy podatek gruntowy dla dotychczasowej gromady Wyczechy. [184](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 **1972** — Uchwała o utworzeniu gminy Czarne. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**V 1981** — Piłkarze z Nadziejewa na trzecim miejscu w swojej grupie klasy „A”. [204](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=12)
 
 **1986** — Stoisko gospodyń na dożynkach w Bińczu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
@@ -1847,6 +1857,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 203. [„Witzgall’s Bienen-, Garten- und Hauskalender” na 1892 rok](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) · DE  
    S. 137, powiat Schlochau: prezesi kół pszczelarskich. — Odczyt ze skanu · XII 2026
+
+204. [„Parada tabel”, „Zbliżenia” nr 22 z maja 1981 r.](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=12) · PL  
+   S. 12: wyniki z 10 V 1981 r. i tabele klasy „A”, grupa „południe”, seniorzy i młodzicy. — Odczyt ze skanu · XII 2026
+
+205. [„Rozgrywki z 17 maja”, „Zbliżenia” nr 23 z czerwca 1981 r.](http://bibliotekacyfrowa.eu/Content/1680/Image001.pdf#page=12) · PL  
+   S. 12: wyniki i czołówka klasy „A”, grupa Południe. — Odczyt ze skanu · XII 2026
+
+206. [„Piłkarskie obrachunki”, „Zbliżenia” nr 19 z czerwca 1982 r.](http://bibliotekacyfrowa.eu/Content/1781/Image001.pdf#page=10) · PL  
+   S. 10: tabele klasy A po zakończeniu rozgrywek, seniorzy i młodzicy, grupa południe. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
