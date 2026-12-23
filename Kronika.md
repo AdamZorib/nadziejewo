@@ -44,6 +44,8 @@ Fragment dokumentu 4 w edycji W. Długokęckiego i R. Simińskiego, s. 187. Ś
 
 Zanim wieś przejął król polski, okolicę zniszczyły wojny zakonu. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię człuchowską. We wsiach zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Ile w Nadziejewie, historyk Karl Kasiske nie podaje. [121](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
+Podczas następnej wojny, trzynastoletniej, król Kazimierz Jagiellończyk zadłużył się u Włodka z Danaborza, który trzymał dla niego Człuchów. Był mu winien 12 000 węgierskich florenów. 19 lipca 1460 roku zapisał mu za ten dług pięć miast, w tym Czarne, i prawie czterdzieści wsi. Dwie nazwy stoją obok siebie: *Walgwolt* i *Hawszweth*. To najpewniej Sokole i Nadziejewo. Czarne zajmował wtedy przeciwnik i król mógł je tylko obiecać. O tym, kto w 1460 roku rządził w samej wsi, dokument milczy. [215](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+
 Kto brał wtedy dochody ze wsi? Mówią o tym wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. Nadziejewa dotyczy tylko część tych wpisów. Pełną historię dzierżawców Czarnego opowiada [kronika Domisławia](https://adamzorib.github.io/domislaw/#knut).
 
 W 1478 i 1484 roku Czarne trzymał Jerzy Tworkowski. [148](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html) [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) 3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić od niego miasto i trzy wsie: Nadziejewo, Domisław i Sokole. Najpóźniej w czerwcu 1501 roku Knut miał już te dobra. 15 czerwca 1502 roku król Aleksander oddał je Kasprowi i jego bratu Piotrowi na całe życie. W opracowaniach gminy dożywocie nosi datę 1499. Według tych wpisów była to dopiero zgoda na wykup. W 1499 roku Nadziejewo zapisano jako *Hamersfelt*, a w 1502 jako *Hannusfelth*. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
@@ -781,6 +783,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1374** — Przywilej dla Petira, 75 włók i poprawka w rękopisie. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1382–1405** — Bartnicy zaprzysięgają przebieg granicy. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
+
+**19 VII 1460** — Król zastawia Włodkowi z Danaborza Czarne i prawie czterdzieści wsi, najpewniej także Nadziejewo. [215](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
 
 **13 VI 1478** — Jerzy Tworkowski trzyma Czarne, Mikołaj Kościelecki może je wykupić. [148](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html)
 
@@ -1927,6 +1931,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 214. [Ks. Stanisław Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej?, cz. 1](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
    1903, s. 313. Fragment przywileju dla Hannusfelde po polsku. — Odczyt ze skanu · XII 2026
+
+215. [Codex epistolaris saeculi decimi quinti, t. 1, wyd. A. Sokołowski i J. Szujski](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · PL  
+   Kraków 1876, s. 199–200, nr 178. Zapis dla Włodka z Danaborza, Poznań, 19 lipca 1460 roku. Hansfelde jako „Hawszweth”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
