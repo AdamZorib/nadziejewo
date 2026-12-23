@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 ## 1374–1699 · Sołtys z poprawionym nazwiskiem
 
-Władze zakonu wystawiły dokument dla Nadziejewa w Człuchowie, w święto apostołów Szymona i Judy. W przeliczeniu na nasz kalendarz świąt był to 28 października 1374 roku. Kto czyta wydanie Paula Panskego od góry, najpierw musi przebrnąć przez umowę o młyn. Właściwa historia zaczyna się na samym dole strony 116, pod numerem 102. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+28 października 1374 roku, w święto apostołów Szymona i Judy, zakon krzyżacki wystawił w Człuchowie dokument dla Nadziejewa. Znamy go z wydania, które w 1921 roku przygotował ksiądz Paul Panske. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 > **W tej kronice**Dwie litery D w szkolnym wykazie z DebrznaW którym młynie mieszkał dziadek?Sianokosy w 1987 roku i sołtys Zdzisław KoziołJanowiec w granicach sołectwa
 
@@ -44,7 +44,7 @@ Zanim wieś przejął król polski, okolicę zniszczyły wojny zakonu. W 1433 r
 
 Kto brał wtedy dochody ze wsi? Mówią o tym wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. Nadziejewa dotyczy tylko część tych wpisów. Pełną historię dzierżawców Czarnego opowiada [kronika Domisławia](https://adamzorib.github.io/domislaw/#knut).
 
-W 1478 i 1484 roku Czarne trzymał Jerzy Tworkowski. [148](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html) [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) 3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić od niego miasto i trzy wsie: Nadziejewo, Domisław i Sokole. Najpóźniej w czerwcu 1501 roku Knut miał już te dobra. 15 czerwca 1502 roku król Aleksander oddał je Kasprowi i jego bratu Piotrowi na całe życie. W opracowaniach gminy dożywocie nosi datę 1499. Według tych wpisów była to dopiero zgoda na wykup. Nadziejewo zapisano tu jako *Hamersfelt*, a trzy lata później jako *Hannusfelth*. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+W 1478 i 1484 roku Czarne trzymał Jerzy Tworkowski. [148](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html) [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) 3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić od niego miasto i trzy wsie: Nadziejewo, Domisław i Sokole. Najpóźniej w czerwcu 1501 roku Knut miał już te dobra. 15 czerwca 1502 roku król Aleksander oddał je Kasprowi i jego bratu Piotrowi na całe życie. W opracowaniach gminy dożywocie nosi datę 1499. Według tych wpisów była to dopiero zgoda na wykup. W 1499 roku Nadziejewo zapisano jako *Hamersfelt*, a w 1502 jako *Hannusfelth*. [119](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [120](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 Samo Nadziejewo dostało w tym czasie własny dokument. Król Aleksander wystawił go w Krakowie 13 stycznia 1502 roku, a pisarz dał mu tytuł *Donacio ville Hannusfelth*, „Darowizna wsi Hannusfelth”. Kasper Knut, już dzierżawca Czarnego, powiedział królowi, że wieś nie jest dotąd nikomu zapisana. Król dołączył ją więc do jego dzierżawy. Po wykupieniu Czarnego miała wrócić do króla razem z miastem. [151](http://agadd2.home.net.pl/metrykalia/MK/0017/PL_1_4_1-017_0519.html)
 
@@ -126,7 +126,7 @@ Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szw
 
 ## 1700–1822 · Dzwon, który ma dwie daty
 
-Najstarszy z dokładnie datowanych przez konserwatorkę elementów wyposażenia kościoła jest starszy od samego budynku. To antepedium z 1720 roku, ozdobna osłona przodu ołtarza wykonana z kurdybanu, czyli dekorowanej skóry. W galerii Narodowego Instytutu Dziedzictwa można je obejrzeć z bliska. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
+W kościele jest rzecz starsza od niego samego. To antepedium z 1720 roku, ozdobna osłona przodu ołtarza z kurdybanu, czyli dekorowanej skóry. W galerii Narodowego Instytutu Dziedzictwa można je obejrzeć z bliska. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola)
 
 ### Granica z Łożą
 
@@ -142,16 +142,6 @@ Fot. Andrzej Remus, 28 maja 2011 r., Wikimedia Commons, [CC BY-SA 3.0 PL](https:
 
 Narodowy Instytut Dziedzictwa datuje świątynię na **1753** i tak odczytuje rok na chorągiewce. Diecezja podaje również dzień poświęcenia, **17 listopada 1754 roku**. Gminna historia przypisuje odbudowę wsparciu ks. Marcina Teofila Brossa i podaje rok 1755. Ten sam rok przypisuje dzwonowi, który w karcie NID ma datę 1775. Tę ostatnią różnicę mogłaby rozstrzygnąć czytelna fotografia inskrypcji na spiżu. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola) [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
 
-### Domy zapisane w pruskim katastrze
-
-Według gminnej historii w 1766 roku Stanisław August potwierdził przywileje mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html) Może chodzi o wpis z 18 lutego 1766 roku. Król potwierdził wtedy stary krzyżacki przywilej na sołectwo, czyli dokument, który dawał sołtysowi ziemię i prawa. To nasze przypuszczenie. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) Po pierwszym rozbiorze opis gminny wymienia po sześć gospodarstw czynszowych i szarwarkowych. Pierwsze płaciły czynsz, na drugich ciążyła praca na rzecz zwierzchności. Łukasz Sikorra podaje dla roku 1773 liczbę 210 mieszkańców, wszystkich wyznania ewangelickiego. Jest to informacja z opracowania, osobna od indeksu katastru. [1](https://czarne.pl/solectwo-nadziejewo.html) [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
-
-W indeksie Reubena Drefsa wyszukanie samego słowa *Hansfelde* prowadzi również w okolice Wałcza. Dla naszej wsi muszą się zgadzać kolejne pola *Hammerstein* i *Schlochau*. W tak wybranym zestawie jest 41 wierszy. Powtarza się wpis Michel Werner, w dwóch miejscach zamiast imienia widnieje pytajnik. Liczba wierszy nie daje pewnej liczby gospodarstw. [13](https://www.odessa3.org/collections/land/wprussia/) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt)
-
-Georg Dabinnus policzył z odpisów katastru, że w Nadziejewie mieszkało 168 osób. To o 42 mniej niż u Sikorry. Skąd różnica, nie wiemy. Wieś miała 28 włók. Wolnym sołtysem był dawny polski pułkownik von Grudowski, najpewniej ten, który siedem lat wcześniej dostał sołtyskie włóki. [195](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
-
-Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraima, Catharinę Wernerin i wdowę zapisaną jako Fetkenauerin. Indeks informuje, że na mikrofilmie można szukać także rubryk dotyczących dzieci i służby. Tych rubryk w internetowym wykazie nazwisk nie zamieszczono. [14](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [13](https://www.odessa3.org/collections/land/wprussia/)
-
 ### Siedem włók sołtyskich
 
 W lutym 1699 roku król potwierdził przywilej następcom Andrzeja Helwiga. Dotyczył pięciu łanów we wsi „Hansfeld”. [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm) W 1635 roku pola w tej wsi miał przejąć Rydgier Helwide. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183) Nazwiska są podobne, ale czy to jedna rodzina, nie wiemy.
@@ -161,6 +151,16 @@ W rejestrach królewskiej kancelarii zapisano też, kto miał dostać ziemię so
 ![Siedem włók dla Grudowskiego](assets/sig1765.webp)
 
 Wpis z 24 grudnia 1765 roku. Zaczyna się od słów „Siedm włok sołtyskich we wsi Hansfeld”, kończy „Jędrzeiowi Grudowskiemu dane”. Sigillata 30, k. 91. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
+### Domy zapisane w pruskim katastrze
+
+Według gminnej historii w 1766 roku Stanisław August potwierdził przywileje mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html) Może chodzi o wpis z 18 lutego 1766 roku. Król potwierdził wtedy stary krzyżacki przywilej na sołectwo, czyli dokument, który dawał sołtysowi ziemię i prawa. To nasze przypuszczenie. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) Po pierwszym rozbiorze opis gminny wymienia po sześć gospodarstw czynszowych i szarwarkowych. Pierwsze płaciły czynsz, na drugich ciążyła praca na rzecz zwierzchności. Łukasz Sikorra podaje dla roku 1773 liczbę 210 mieszkańców, wszystkich wyznania ewangelickiego. Jest to informacja z opracowania, osobna od indeksu katastru. [1](https://czarne.pl/solectwo-nadziejewo.html) [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
+
+W indeksie Reubena Drefsa wyszukanie samego słowa *Hansfelde* prowadzi również w okolice Wałcza. Dla naszej wsi muszą się zgadzać kolejne pola *Hammerstein* i *Schlochau*. W tak wybranym zestawie jest 41 wierszy. Powtarza się wpis Michel Werner, w dwóch miejscach zamiast imienia widnieje pytajnik. Liczba wierszy nie daje pewnej liczby gospodarstw. [13](https://www.odessa3.org/collections/land/wprussia/) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt)
+
+Georg Dabinnus policzył z odpisów katastru, że w Nadziejewie mieszkało 168 osób. To o 42 mniej niż u Sikorry. Skąd różnica, nie wiemy. Wieś miała 28 włók. Wolnym sołtysem był dawny polski pułkownik von Grudowski, najpewniej ten, który siedem lat wcześniej dostał sołtyskie włóki. [195](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
+
+Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraima, Catharinę Wernerin i wdowę zapisaną jako Fetkenauerin. Indeks informuje, że na mikrofilmie można szukać także rubryk dotyczących dzieci i służby. Tych rubryk w internetowym wykazie nazwisk nie zamieszczono. [14](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [13](https://www.odessa3.org/collections/land/wprussia/)
 
 Potem w rejestrze pojawia się ktoś inny. 18 lutego 1766 roku król potwierdził pierwotny krzyżacki przywilej na sołectwo w Hansfeld. Dla kogo, nie zapisano. 25 sierpnia król zachował przy sołectwie Samuela Grologa i jego następców. Nazwisko czytamy ze skanu, mogło brzmieć trochę inaczej. Pisarz dał mu określenie dla ludzi nieszlacheckich, „honestus”. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
 
@@ -218,8 +218,6 @@ Według gminnej historii w prywatnym domu pierwsze lekcje prowadziła kobieta. 
 
 W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Hansfelde”. To pewny znak, że szkoła już wtedy działała. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [200](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
-W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali na własność połowę uprawianych gruntów, a łąki nad Czernicą i leśne pastwiska nadal użytkowali wspólnie. [1](https://czarne.pl/solectwo-nadziejewo.html) Część ziemi przypadła dworowi. W 1830 roku wyznaczono licytację tej ziemi, podzielonej na działki, bo dobra były zadłużone. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
-
 ## 1824–1895 · Jak daleko sięgała wieś
 
 W 1840 roku administracyjnie wydzielono Wronkowo i Wierzbnik. Przynależność gruntów i zasięg urzędowych jednostek jeszcze wielokrotnie miały się zmieniać. Wronkowo powraca w historii wsi w spisach rolnych, w przebiegu drogi do szosy i w dzisiejszym planie wspólnych wydatków. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [58](https://bip.czarne.pl/pobierz/14108#page=6)
@@ -228,11 +226,13 @@ W 1840 roku administracyjnie wydzielono Wronkowo i Wierzbnik. Przynależność
 
 Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku straciły samodzielność. Miały już kuratora, czyli wyznaczonego zarządcę. Był nim Lesse, landrat, czyli naczelnik powiatu. W styczniu na polecenie ziemskiego towarzystwa kredytowego sprzedawał drewno z lasów dóbr Hammerstein. Były to dęby i powalona przez wiatr sosna znad Czernicy. [170](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
+W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali na własność połowę uprawianych gruntów, a łąki nad Czernicą i leśne pastwiska nadal użytkowali wspólnie. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
 Długi dworu zmieniły też Hansfelde. Gdy chłopi przejmowali ziemię na własność, część przypadła dworowi. W czerwcu 1830 roku dyrekcja towarzystwa kredytowego kazała podzielić ją na działki razem z folwarkiem w Czarnem i oddać w wieczystą dzierżawę. Było tego 1516 mórg pola i 276 mórg łąk. Licytację wyznaczono na 1 września i następne dni. Ile z tej ziemi leżało w Hansfelde, ogłoszenie nie podaje. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
 W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-Gerdes najpewniej już wtedy nie żył. We wrześniu 1823 roku ogłoszono licytację rzeczy po zmarłym landracie Gerdesie. Miała się zacząć 7 października w Niewieścinie koło Świecia. Na sprzedaż były między innymi meble, porcelana, książki i powóz na resorach. [173](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) W kwietniu 1825 roku kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po zmarłym landracie Gerdesie. Chętni mieli przyjść 16 maja do dworu w Hammersteinie. [174](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Nazwisko i tytuł są te same co w ogłoszeniu z 1833 roku, a majątek z 1825 roku obejmował sąsiednie dobra. Chodzi więc najpewniej o jednego człowieka. Jeśli tak, dobra Hammerstein licytowano co najmniej dziewięć lat po jego śmierci.
+Gerdes najpewniej już wtedy nie żył. Rzeczy po zmarłym landracie Gerdesie licytowano już jesienią 1823 roku. [173](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) Dwa lata później kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po nim. [174](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Tytuł i nazwisko są te same, chodzi więc najpewniej o jednego człowieka. Jeśli tak, dobra Hammerstein licytowano co najmniej dziewięć lat po jego śmierci.
 
 W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że dobra Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Dłużnikiem był najpewniej Gerdes. [108](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [164](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
@@ -262,7 +262,7 @@ We wsi były wtedy też duże gospodarstwa w wieczystej dzierżawie. Jedno mia�
 
 W 1831 roku spłonęły we wsi dwa domy mieszkalne. Przyczyny wykaz nie podaje. [193](https://www.digitale-sammlungen.de/de/view/bsb10013909?page=302)
 
-Sześć lat później podobne gospodarstwo chciał sprzedać Kriesel. 3 marca 1832 roku pisał z Hansfelde, że ma 18 włók i 18 mórg miary magdeburskiej, dobrą ziemię i łąki na 36–40 fur siana. Czy to ta sama ziemia, którą miał Klawitter, nie wiemy. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
+W 1832 roku podobne gospodarstwo chciał sprzedać Kriesel. 3 marca pisał z Hansfelde, że ma 18 włók i 18 mórg miary magdeburskiej, dobrą ziemię i łąki na 36–40 fur siana. Czy to ta sama ziemia, którą miał Klawitter, nie wiemy. [167](https://www.digitale-sammlungen.de/de/view/bsb10795743?page=164)
 
 W marcu 1839 roku urząd w Człuchowie ogłosił, że odda w wieczystą dzierżawę gospodarstwo należące do parafii. Były to pola, łąki i pastwiska, razem ponad 279 mórg magdeburskich, bez żadnych budynków. Po przeliczeniu wychodzi około 71 hektarów. Mniej więcej tyle miały cztery włóki, które plebanowi przyznano w 1374 roku i które zapisuje jeszcze rejestr z 1570 roku. Czy to ta sama ziemia, ogłoszenie nie mówi. Przeliczenie jest nasze. [86](https://archive.org/details/pbc.gda.pl.Nr_016_1_74489/page/n0/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
@@ -278,15 +278,13 @@ Podobny los spotkał Carla i Wilhelmine Braunów. Mieli trzy kawałki ziemi w Ha
 
 Nie każde Hansfelde w dawnych gazetach to Nadziejewo. W 1838 roku ogłoszono licytację zagrody Ludwiga Genricha w Hansfelde. Prowadził ją sąd w Polnisch Fuhlbeck, a to miejscowość z powiatu wałeckiego. Tam też leżała druga wieś Hansfelde, więc ogłoszenie najpewniej dotyczy jej. [132](https://archive.org/details/pbc.gda.pl.Nr_046_1_73769/page/n5/mode/1up)
 
-### Kto uprawiał kościelną ziemię
+### Gdzie szukać przodków z Hansfelde
 
-Przy drodze stoi kościół, ale granic należącej do niego ziemi nie widać dziś z drogi. W Pile zachował się opis teczki o dzierżawach gruntów parafialnych w Hansfelde z lat 1897–1921. W niemieckim tytule numeru 9003 najważniejsze jest słowo *Pfarrland*. Od niego warto zacząć, jeśli w rodzinie pamięta się, że dziadek uprawiał pole przydzielone przez parafię. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
-
-Rachunkom poświęcono odrębną jednostkę 9002 z lat 1879–1929. W jeszcze innej, pod numerem 8999, zebrano materiały o naprawach katolickiego kościoła. Pierwsza data w opisie to 1821 rok, ostatnia 1936. Umowa i rachunek mogłyby kiedyś połączyć nazwisko dzierżawcy z konkretnym kawałkiem ziemi. W publicznym katalogu tych nazwisk nie ma. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+Teczki o wsi leżą w archiwum w Pile. O dzierżawach ziemi parafialnej w Hansfelde z lat 1897–1921 mówi numer 9003, o rachunkach z lat 1879–1929 numer 9002, a o naprawach katolickiego kościoła z lat 1821–1936 numer 8999. Publiczny katalog nie podaje nazwisk dzierżawców. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 ### Gdzie szukać nazwisk nauczycieli
 
-W tym samym oddziale archiwum osobny dział dotyczy szkoły. Najstarsza z trzech teczek, 5572, obejmuje lata 1844–1878. Jeżeli w rodzinnych przekazach pojawia się budowa albo naprawa szkolnego budynku, właściwy będzie numer 5573 z lat 1884–1930. Żeby sprawdzić, kto uczył po Friedrichu Draheimie, trzeba sięgnąć do 5574. Akta o zatrudnianiu nauczycieli sięgają roku 1927. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
+Szkoły dotyczą trzy teczki: 5572 z lat 1844–1878, 5573 o budynku, z lat 1884–1930, i 5574 o zatrudnianiu nauczycieli, do 1927 roku. Z tej ostatniej można się dowiedzieć, kto uczył po Friedrichu Draheimie, nauczycielu z 1887 roku. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
 ### 108 budynków, 41 domów
 
@@ -398,7 +396,7 @@ Dlaczego przy Hugonie brakuje nazwy Domisław? Nagłówek wyjaśnia, że rubryka
 
 Wydanie z 1902 r., s. 58. Nagłówek drukuje 1 lutego 1901 r., ale liczby uczniów w klasach odpowiadają tabeli z 1 lutego 1902 r. Rok w nagłówku to najpewniej błąd druku. Pisownia imienia różni się od tej w wykazie absolwentów. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
 
-Uczeń z Debrzna to Franz Gustav Dogs z rodzinnej kroniki Luykenów. Wykaz egzaminowanych z 1894 roku podaje przy Franzu Dogsie Hansfelde i datę 21 sierpnia 1878 roku. Tę samą datę ma kronika. Jego ojciec był właścicielem majątku. Tak samo opisano ojca Waltera. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up) [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
+Drugi chłopiec, uczeń z Debrzna, to Franz Gustav Dogs. Szkolny wykaz z 1894 roku podaje przy nim Hansfelde i datę urodzenia: 21 sierpnia 1878 roku. Ta sama data stoi w kronice rodziny Luykenów, w której go wymieniono. Jego ojciec był właścicielem majątku. Tak samo opisano ojca Waltera. [91](https://archive.org/details/kpbc.umk.pl.1767_Programm_des_vollberechtiger_1894_001_242986/page/n8/mode/1up) [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8) [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12) [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
 
 W szkolnych wykazach jest jeszcze dwóch Dogsów, synów właściciela majątku z Hansfelde. Carl urodził się 23 grudnia 1866 roku i w 1884 roku dostał świadectwo w Debrznie. Hermann, urodzony 10 lutego 1869 roku, zdał maturę w Chojnicach na Wielkanoc 1888 roku i wybrał teologię. Carl, Hermann, Franz i Walter byli najpewniej braćmi, ale dokumentu, który mówi to wprost, nie znamy. [92](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17/mode/1up) [99](https://archive.org/details/kpbc.umk.pl.575_konitz_konigliches_1888_001_217369/page/n64/mode/1up)
 
@@ -440,7 +438,7 @@ W bydgoskiej gazecie z 19 maja 1904 roku pomiędzy drobnymi wiadomościami zam
 
 Ostdeutsche Presse, dodatek do numeru 116 z 19 maja. Krótka wiadomość w górze drugiej kolumny. [25](https://kpbc.umk.pl/Content/275732/Publikacja-117253.pdf#page=5)
 
-W rodzinnej kronice Luykenów widnieje Franz Gustav Dogs, urodzony 21 sierpnia 1878 roku w tej samej wsi. W 1923 roku był dyrektorem telegrafu w Düsseldorfie. Jego ojciec Friedrich, właściciel majątku, urodził się i zmarł w Hansfelde. Matka Albertine z domu Jäckel zmarła tu w 1919 roku. Nic w tych zapisach nie łączy Franza zawodowo z miejscową placówką. Franz i Walter byli najpewniej braćmi, ale wprost nikt tego nie zapisał w znanych nam źródłach. [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
+Kronika Luykenów mówi, co było z Franzem dalej. W 1923 roku był dyrektorem telegrafu w Düsseldorfie. Jego ojciec Friedrich, właściciel majątku, urodził się i zmarł w Hansfelde. Matka Albertine z domu Jäckel zmarła tu w 1919 roku. Nic w tych zapisach nie łączy Franza zawodowo z miejscową placówką. [26](https://www.familie-luyken.de/03Chronik/1923/1923chronikblatt.htm) [27](https://homepage.ruhr-uni-bochum.de/Raphael.Dammer/pafg580.htm)
 
 ### Piętnaście kilowatów dla Hansfelde
 
@@ -474,7 +472,7 @@ S. 52. Przy nazwie widać 988,3 ha, następnie 45 budynków mieszkalnych i w d
 
 S. 53. Numer 38 z prawej. Parafia ewangelicka to Hammerstein, przy katolickiej wpisano Hansfelde. Urząd stanu cywilnego był w Hammerstein. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Dla 1925 roku dwa internetowe zestawienia podają 330 osób. W pruskim leksykonie wydanym w 1930 roku wiersz 35 zawiera 474 mieszkańców, 73 domy, 97 gospodarstw domowych i 1540,6 ha. Zmieniła się skala jednostki. Wiadomo, że w 1927 roku przyłączono do niej 3,3421 ha z Wyczech. Taki fragment nie wystarcza do wyjaśnienia całej różnicy powierzchni. Leksykon podaje jednak stan z 1930 roku i oznacza go jako szacunkowy. Do jednostki zalicza też majątki Franzenhof i Idashof, leśniczówkę i młyny. To najpewniej tłumaczy dużą część różnicy. W tabeli porównawczej pozostawiamy obie wartości ludności. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
+Dla 1925 roku dwa internetowe zestawienia podają 330 osób. W pruskim leksykonie wydanym w 1930 roku wiersz 35 zawiera 474 mieszkańców, 73 domy, 97 gospodarstw domowych i 1540,6 ha. Zmieniła się skala jednostki. Wiadomo, że w 1927 roku przyłączono do niej 3,3421 ha z Wyczech. Taki fragment nie wystarcza do wyjaśnienia całej różnicy powierzchni. Leksykon podaje jednak stan z 1930 roku i oznacza go jako szacunkowy. Do jednostki zalicza też majątki Franzenhof i Idashof, leśniczówkę i młyny. To najpewniej tłumaczy dużą część różnicy. [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [31](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 ![Liczba 474 i jej kontekst](assets/lex.jpg)
 
@@ -546,7 +544,7 @@ W czasie wojny w niemieckich gospodarstwach Nadziejewa pracowali robotnicy prz
 
 W 1945 roku i w kolejnych latach ucieczki i wysiedlenia Niemców oraz osiedlanie się polskich rodzin zmieniły wieś. Dla samego Nadziejewa w wykorzystanych materiałach brakuje imiennej listy pierwszych powojennych mieszkańców. Zachowało się za to świadectwo zmiany w parafii. W spisie proboszczów Czarnego przy ks. Franciszku Rissie widnieje data 26 lutego 1945 roku, a przy ks. Alojzym Körnerze lata 1945–1947. W 1947 roku pojawiają się księża Teodor Jankowiak i Edmund Malich. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
 
-Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [198](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [199](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [198](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [199](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
 W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Nadziejewie było 45 rodzin polskich i 11 ukraińskich. Ukraińska była więc prawie co piąta rodzina we wsi. Liczby osób tabela nie podaje. [176](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
@@ -686,9 +684,9 @@ W lipcu 2000 roku na przetarg w Przechlewie wystawiono 34,5618 ha w obrębie 
 
 ### Dziesięcioro dzieci do dziesiątego roku życia
 
-Tylu najmłodszych zawodników wymagał skład reprezentacji opisany w 2001 roku. W Krzemieniewie Nadziejewo wygrało pięć z dwunastu konkurencji. Sołtys martwił się, czy w przyszłości zbierze drużynę. Sprzedawczyni pamiętała wakacje, gdy za pieniądze z jagód można było wyposażyć dzieci do szkoły i spłacić zakupy na kredyt. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4)
+W 2001 roku w skład drużyny na turniej wsi musiało wejść dziesięcioro dzieci do dziesiątego roku życia. W Krzemieniewie Nadziejewo wygrało pięć z dwunastu konkurencji. Sołtys martwił się, czy w przyszłości zbierze drużynę. Sprzedawczyni pamiętała wakacje, gdy za pieniądze z jagód można było wyposażyć dzieci do szkoły i spłacić zakupy na kredyt. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4)
 
-W 2002 roku organizację przejął Domisław. Grażyna Jastrzębowska tłumaczyła, że zwycięzcom sprzed roku brakowało warunków do przyjęcia gości. Nadziejewo zajęło drugie miejsce. W 2003 roku wygrało w Bińczu, a w 2004 roku gościło dożynki u siebie i ponownie zwyciężyło. Najpiękniejszy wieniec przyjechał wtedy z Sokola. [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) [49](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) [50](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5)
+W 2002 roku organizację turnieju przejął Domisław. Grażyna Jastrzębowska tłumaczyła, że zwycięzcom sprzed roku brakowało warunków do przyjęcia gości. Nadziejewo zajęło drugie miejsce. W 2003 roku wygrało w Bińczu, a w 2004 roku gościło dożynki u siebie i ponownie zwyciężyło. Najpiękniejszy wieniec przyjechał wtedy z Sokola. [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) [49](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) [50](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5)
 
 ### Janowiec zostaje w wykazie
 
@@ -720,7 +718,7 @@ We wrześniu 2020 roku gmina ogłosiła zamówienie na przebudowę pomieszczeń 
 
 ### Głaz, który pamiętał Jerzy Terechów
 
-W 2023 roku Jerzy Terechów opowiadał o granitowym głazie zapamiętanym z dzieciństwa na obrzeżach Nadziejewa. Wspominał napisy po niemiecku i szwedzku. W rozmowie wymienił Mariusza Birosza jako współpomysłodawcę tablicy informacyjnej i mówił o wykonanym stelażu. Tablica miała stanąć przy przystanku. Odsłonięty w samym Czarnem pomnik hetmana to osobne upamiętnienie. [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html) [54](https://dziendobrypomorze.pl/pl/14_kultura/56604_pomnik-hetmana-koniecpolskiego-w-czarnem-odsloniety-zdjecia-.html)
+W 2023 roku Jerzy Terechów opowiadał o granitowym głazie zapamiętanym z dzieciństwa na obrzeżach Nadziejewa. Wspominał napisy po niemiecku i szwedzku. W rozmowie wymienił Mariusza Birosza jako współpomysłodawcę tablicy informacyjnej i mówił o wykonanym stelażu. Tablica miała stanąć przy przystanku. Terechów łączy to miejsce z bitwą ze Szwedami z 1627 roku. Pomnik hetmana Koniecpolskiego w samym Czarnem to osobne upamiętnienie. [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html) [54](https://dziendobrypomorze.pl/pl/14_kultura/56604_pomnik-hetmana-koniecpolskiego-w-czarnem-odsloniety-zdjecia-.html)
 
 ### Dwie trasy do szkoły
 
