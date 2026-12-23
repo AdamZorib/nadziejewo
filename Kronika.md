@@ -28,7 +28,7 @@ Od włóki obciążonej czynszem należało oddać czternaście skojców oraz dw
 
 Gmina wspomina starszy dokument z 1351 roku na 70 włók. Nie udało się potwierdzić jego treści. Wydany przywilej z 1374 roku mówi wyraźnie o 75, a 70 rzeczywiście odnajdujemy w późniejszym rejestrze z 1570 roku. Czy wystawiono dwa przywileje, pozostaje pytaniem otwartym. [1](https://czarne.pl/solectwo-nadziejewo.html) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
-Dzieje osadnictwa są starsze. W wykazie archeologicznym dla obrębu Nadziejewo figurują m.in. osada neolityczna 25-28/42, stanowisko kultury wielbarskiej 25-28/36 i osady wczesnośredniowieczne. Zachowany układ wsi tworzą dwie pierzeje zagród wokół wspólnego placu, czyli nawsia. Nie można z samego układu zabudowy wywieść ciągłości osady od pradziejów. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+Dzieje osadnictwa są starsze. W wykazie archeologicznym dla obrębu Nadziejewo figurują m.in. osada neolityczna 25-28/42, stanowisko kultury wielbarskiej z pierwszych wieków naszej ery 25-28/36 i osady wczesnośredniowieczne. Zachowany układ wsi tworzą dwie pierzeje zagród wokół wspólnego placu, czyli nawsia. Nie można z samego układu zabudowy wywieść ciągłości osady od pradziejów. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 ### Ludzie, którzy znali granicę
 
@@ -108,7 +108,7 @@ Wykaz ze Słupska w wydaniu Freytaga, s. 367 i 370. Zestawiono numery 48 i 72
 
 W 1617 roku arcybiskup Wawrzyniec Gembicki przydzielił kościół w Hansfelde do dekanatu w Czarnem. Według Ernsta Bahra ani w 1570, ani w 1653 roku nie wymieniano innych miejscowości, które należałyby do tego kościoła. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
-Wiosną 1623 roku w Czarnem spalono osiem osób oskarżonych o czary. Według wyciągu z akt niektóre z nich miały należeć do bractwa we wsi Hansfelde, „gdzie mają swojego bożka”. W październiku tego samego roku Barbara Blingkrähe zeznała przed sądem w Chojnicach, że co roku w noc Walpurgi latała na Blocksberg, wysoką górę „w stronę Hansfelde”. Pytano ją także na torturach, a potem spalono. Te zeznania nie dowodzą, że bractwo istniało. Pokazują, jak ludzie z okolicy mówili wtedy o Nadziejewie. Nie wiemy, o które wzniesienie chodziło ani czy kogoś ze wsi też oskarżono. [201](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152)
+Wiosną 1623 roku w Czarnem spalono osiem osób oskarżonych o czary. Według wyciągu z akt niektóre z nich miały należeć do bractwa we wsi Hansfelde, „gdzie mają swojego bożka”. W październiku tego samego roku Barbara Blingkrähe zeznała przed sądem w Chojnicach, że co roku w noc Walpurgi, z 30 kwietnia na 1 maja, latała na Blocksberg, wysoką górę „w stronę Hansfelde”. Pytano ją także na torturach, a potem spalono. Te zeznania nie dowodzą, że bractwo istniało. Pokazują, jak ludzie z okolicy mówili wtedy o Nadziejewie. Nie wiemy, o które wzniesienie chodziło ani czy kogoś ze wsi też oskarżono. [201](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152)
 
 W kwietniu 1627 roku pod Czarnem wojska Stanisława Koniecpolskiego pokonały oddziały zaciągnięte dla Szwecji. Pogląd, że walczono na dzisiejszych gruntach Nadziejewa, zapisał w naszych czasach Jerzy Terechów. Dwie relacje z epoki, które przeczytaliśmy, tego nie potwierdzają, ale też wprost nie wykluczają. Opisują walki pod samym miastem i potyczkę w nienazwanej wiosce w połowie drogi z Człuchowa. Nadziejewa nie wymieniają. [81](https://cbdu.ijppan.pl/id/eprint/3760/1/Z376.pdf) [82](https://archive.org/details/pamitnikiokonie00konigoog) Do wspomnień Terechowa wracamy w ostatnim rozdziale. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
 
@@ -224,9 +224,9 @@ W 1840 roku administracyjnie wydzielono Wronkowo i Wierzbnik. Przynależność
 
 ### Las, czynsze i nowy pan
 
-Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku straciły samodzielność. Miały już kuratora, czyli wyznaczonego zarządcę. Był nim Lesse, landrat, czyli naczelnik powiatu. W styczniu na polecenie ziemskiego towarzystwa kredytowego sprzedawał drewno z lasów dóbr Hammerstein. Były to dęby i powalona przez wiatr sosna znad Czernicy. [170](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
-
 W 1822 roku nastąpił podział ziemi. Według opisu gminy gospodarze uzyskali na własność połowę uprawianych gruntów, a łąki nad Czernicą i leśne pastwiska nadal użytkowali wspólnie. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku straciły samodzielność. Miały już kuratora, czyli wyznaczonego zarządcę. Był nim Lesse, landrat, czyli naczelnik powiatu. W styczniu na polecenie ziemskiego towarzystwa kredytowego sprzedawał drewno z lasów dóbr Hammerstein. Były to dęby i powalona przez wiatr sosna znad Czernicy. [170](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
 Długi dworu zmieniły też Hansfelde. Gdy chłopi przejmowali ziemię na własność, część przypadła dworowi. W czerwcu 1830 roku dyrekcja towarzystwa kredytowego kazała podzielić ją na działki razem z folwarkiem w Czarnem i oddać w wieczystą dzierżawę. Było tego 1516 mórg pola i 276 mórg łąk. Licytację wyznaczono na 1 września i następne dni. Ile z tej ziemi leżało w Hansfelde, ogłoszenie nie podaje. [165](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663)
 
@@ -374,13 +374,13 @@ Sprawozdanie wydane w 1904 roku. Na s. 20 grupa a obejmuje maturzystów z Wie
 
 ### Franz w jednej kolumnie, Walter w drugiej księdze
 
-Dwie kartki ze szkolnych sprawozdań prowadzą z Nadziejewa do Debrzna. W roku szkolnym 1891/92 wśród uczniów klasy *Unter-Tertia* znalazł się Franz Dogs z Hansfelde. Jego nazwisko można odszukać między Ernstem Doehringiem i Ulrichem Dyesem. W tabeli miejsce po myślniku odróżnia przyjezdnych od licznych chłopców z samego Debrzna. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
+Dwie kartki ze szkolnych sprawozdań prowadzą z Nadziejewa do Debrzna. W roku szkolnym 1891/92 wśród uczniów klasy *Unter-Tertia*, czwartej od najmłodszej, znalazł się Franz Dogs z Hansfelde. Jego nazwisko można odszukać między Ernstem Doehringiem i Ulrichem Dyesem. W tabeli miejsce po myślniku odróżnia przyjezdnych od licznych chłopców z samego Debrzna. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
 
 ![Franz Dogs z Hansfelde](assets/franz92.jpg)
 
 Debrzno, rok szkolny 1891/92. W prawej kolumnie trzecie nazwisko pod nagłówkiem klasy. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
 
-Cztery lata później na liście młodszej klasy, *Quinta*, widnieje Walter Dogs. Wśród wyników automatycznego odczytu tej strony można znaleźć formę „Bogs”. Powiększmy pierwszą literę nazwiska i porównajmy ją z pierwszą literą w następnym wierszu, przy Walterze Drechslerze. Obaj Walterowie stoją tuż pod sobą. [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12)
+Cztery lata później na liście młodszej klasy, *Quinta*, drugiej od najmłodszej, widnieje Walter Dogs. Wśród wyników automatycznego odczytu tej strony można znaleźć formę „Bogs”. Powiększmy pierwszą literę nazwiska i porównajmy ją z pierwszą literą w następnym wierszu, przy Walterze Drechslerze. Obaj Walterowie stoją tuż pod sobą. [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12)
 
 ![Dwaj Walterowie](assets/walter96.jpg)
 
