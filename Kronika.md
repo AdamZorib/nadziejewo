@@ -152,6 +152,14 @@ W rejestrach królewskiej kancelarii zapisano też, kto miał dostać ziemię so
 
 Wpis z 24 grudnia 1765 roku. Zaczyna się od słów „Siedm włok sołtyskich we wsi Hansfeld”, kończy „Jędrzeiowi Grudowskiemu dane”. Sigillata 30, k. 91. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
 
+Potem w rejestrze pojawia się ktoś inny. 18 lutego 1766 roku król potwierdził pierwotny krzyżacki przywilej na sołectwo w Hansfeld. Dla kogo, nie zapisano. 25 sierpnia król zachował przy sołectwie Samuela Grologa i jego następców. Nazwisko czytamy ze skanu, mogło brzmieć trochę inaczej. Pisarz dał mu określenie dla ludzi nieszlacheckich, „honestus”. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
+26 listopada 1766 roku Grolog i niejaki Klokzin dostali list żelazny, czyli królewską ochronę na czas dochodzenia praw w sądzie. Wsi przy nich nie podano. Możliwe, że Grolog i Grudowski spierali się o to samo sołectwo, ale wpisy tego nie mówią. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
+Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci poprzedniego starosty, Weyhera. Na początku 1768 roku dostał zgodę, żeby odstąpić je Aleksandrowi Unruhowi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [161](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [162](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+
+Pruska lista z 1775 roku wymienia w Hansfelde właściciela szlacheckiego, von Grudowskiego, bez imienia i wieku. To najpewniej ten sam, który dziesięć lat wcześniej dostał siedem włók. Miał dobra sołeckie, po niemiecku *Schulzengut*. Obok stoi krótka uwaga: „nach Polen gegangen”, poszedł do Polski. Wydawca listy przypomina w przypisie, że sama wieś była królewska. Kiedy Grudowski wyjechał i kto przejął jego ziemię, nie wiemy. [106](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
+
 ### Domy zapisane w pruskim katastrze
 
 Według gminnej historii w 1766 roku Stanisław August potwierdził przywileje mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html) Może chodzi o wpis z 18 lutego 1766 roku. Król potwierdził wtedy stary krzyżacki przywilej na sołectwo, czyli dokument, który dawał sołtysowi ziemię i prawa. To nasze przypuszczenie. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) Po pierwszym rozbiorze opis gminny wymienia po sześć gospodarstw czynszowych i szarwarkowych. Pierwsze płaciły czynsz, na drugich ciążyła praca na rzecz zwierzchności. Łukasz Sikorra podaje dla roku 1773 liczbę 210 mieszkańców, wszystkich wyznania ewangelickiego. Jest to informacja z opracowania, osobna od indeksu katastru. [1](https://czarne.pl/solectwo-nadziejewo.html) [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
@@ -161,14 +169,6 @@ W indeksie Reubena Drefsa wyszukanie samego słowa *Hansfelde* prowadzi równie
 Georg Dabinnus policzył z odpisów katastru, że w Nadziejewie mieszkało 168 osób. To o 42 mniej niż u Sikorry. Skąd różnica, nie wiemy. Wieś miała 28 włók. Wolnym sołtysem był dawny polski pułkownik von Grudowski, najpewniej ten, który siedem lat wcześniej dostał sołtyskie włóki. [195](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
 
 Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraima, Catharinę Wernerin i wdowę zapisaną jako Fetkenauerin. Indeks informuje, że na mikrofilmie można szukać także rubryk dotyczących dzieci i służby. Tych rubryk w internetowym wykazie nazwisk nie zamieszczono. [14](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [13](https://www.odessa3.org/collections/land/wprussia/)
-
-Potem w rejestrze pojawia się ktoś inny. 18 lutego 1766 roku król potwierdził pierwotny krzyżacki przywilej na sołectwo w Hansfeld. Dla kogo, nie zapisano. 25 sierpnia król zachował przy sołectwie Samuela Grologa i jego następców. Nazwisko czytamy ze skanu, mogło brzmieć trochę inaczej. Pisarz dał mu określenie dla ludzi nieszlacheckich, „honestus”. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
-
-26 listopada 1766 roku Grolog i niejaki Klokzin dostali list żelazny, czyli królewską ochronę na czas dochodzenia praw w sądzie. Wsi przy nich nie podano. Możliwe, że Grolog i Grudowski spierali się o to samo sołectwo, ale wpisy tego nie mówią. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
-
-Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci poprzedniego starosty, Weyhera. Na początku 1768 roku dostał zgodę, żeby odstąpić je Aleksandrowi Unruhowi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [161](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [162](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
-
-Pruska lista z 1775 roku wymienia w Hansfelde właściciela szlacheckiego, von Grudowskiego, bez imienia i wieku. To najpewniej ten sam, który dziesięć lat wcześniej dostał siedem włók. Miał dobra sołeckie, po niemiecku *Schulzengut*. Obok stoi krótka uwaga: „nach Polen gegangen”, poszedł do Polski. Wydawca listy przypomina w przypisie, że sama wieś była królewska. Kiedy Grudowski wyjechał i kto przejął jego ziemię, nie wiemy. [106](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
 
 ### Siedmioro dzieci Ottona Castnera
 
@@ -536,7 +536,7 @@ Arkusz 2368, wycinek w skali oryginału 1∶25 000. Na dole tor kolejowy. W at
 
 W zestawieniach administracyjnych dla 1933 roku widnieje 481 mieszkańców, a dla 1939 roku 492. Po rozwiązaniu prowincji Marchia Graniczna Poznańskie–Prusy Zachodnie w 1938 roku powiat człuchowski znalazł się w prowincji Pomorze. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412)
 
-## 1939–1989 · Nadziejewo w dwóch urzędowych wykazach
+## 1939–1989 · Praca przymusowa
 
 W czasie wojny w niemieckich gospodarstwach Nadziejewa pracowali robotnicy przymusowi. Gmina podaje, że odzyskali wolność w 1945 roku. W pobliskim Czarnem działał niemiecki obóz jeniecki Stalag II B Hammerstein. Losy jeńców i cywilów wymagają odrębnych ustaleń. Nie znamy nazwisk ani statusu prawnego wszystkich osób skierowanych do pracy w samej wsi. [1](https://czarne.pl/solectwo-nadziejewo.html) [35](https://czarne.pl/obozy-jenieckie-w-czarnem.html)
 
@@ -1057,9 +1057,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Heinrich von Grobitz** — Komtur · 1374
 
-**Kasper i Piotr Knutowie** — Dzierżawcy · 1499–1504
+**Kasper i Piotr Knutowie** — Dzierżawcy · od 1499, co najmniej do 1507
 
-**Jerzy Tworkowski** — Zapis na Czarnem · 1484–1499
+**Jerzy Tworkowski** — Zapis na Czarnem · 1478–1499
 
 **Piotr Górski** — Dzierżawca Człuchowa · 1503
 
