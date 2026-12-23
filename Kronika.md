@@ -332,9 +332,15 @@ Gemeindelexikon, s. 158. Wiersz 37. Przy nazwie widać krzyżyk oraz powierzchni
 
 S. 159, ten sam numer na prawym skraju. W kolumnach wyznaniowych 338 ewangelików, 79 katolików i czworo Żydów. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+Sześć osób z Nadziejewa wyjeżdżało na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Podaje to tabela w książce Karla Kaergera z 1890 roku. Nazwę wsi wydrukowano w niej z błędem, „Hausfelde”. [210](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
 ### Botanik w drodze do Bińcza
 
 22 sierpnia 1887 roku przez Nadziejewo przejechał Robert Caspary, profesor botaniki z Królewca. Badał tego dnia stawy młyńskie w Czarnem, a wracał przez Hansfelde, Wyczechy i hutę szkła do Bińcza. W notatkach z tej drogi nie ma żadnej rośliny spod Nadziejewa. Najpewniej się tu nie zatrzymał. [192](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+### Rowerem z Kołobrzegu do Warszawy
+
+W 1896 roku niemiecki związek rowerzystów wydał przewodnik z trasami. Jedna, pod numerem 91, prowadziła z Kołobrzegu do Warszawy. Za Czarnem, po 4,1 kilometra, wymieniono Hansfelde. Potem jechało się 7,5 kilometra do huty Bärenwalde, czyli do dzisiejszej Biernatki, i dalej przez Barkowo do Człuchowa. Przy innych odcinkach są uwagi, czy droga jest dobra. Przy tym nie ma żadnej. [211](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=183)
 
 ### Sto dziesięcioro dzieci
 
@@ -902,6 +908,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1890** — Maszyna do czyszczenia ziarna dla koła rolniczego Hansfelde. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_162_232205/page/n2/mode/1up)
 
+**1890** — Książka o robotnikach sezonowych: z Nadziejewa sześć osób wyjeżdża „na saksy”. [210](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
 **VII 1891** — Viehstaedt znowu przełożonym okręgu Hammerstein. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up)
 
 **1892** — Franz Dogs na liście uczniów w Debrznie. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
@@ -913,6 +921,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1896** — W klasie Quinta Walter Dogs z Hansfelde. [63](https://kpbc.umk.pl/Content/243521/PDF/1769_Preusich_Friedland_Konigliches_Progymnasium_zu_1896_001.pdf#page=12)
 
 **VI 1896** — Dogs zastępcą przełożonego okręgu. [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
+
+**1896** — Przewodnik dla rowerzystów prowadzi trasę z Kołobrzegu do Warszawy przez Nadziejewo. [211](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=183)
 
 **1897–1921** — Dzierżawa gruntów parafii w aktach z Piły. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -1879,6 +1889,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 209. [„Danziger Neueste Nachrichten” 1898, nr 188](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188_95428/page/n9/mode/2up) · DE  
    Ostrzeżenie z 11 VIII o strzelaniu 15 VIII. Nazwa z błędem druku: „Hausfelde”. — Odczyt ze skanu · XII 2026
+
+210. [Karl Kaerger, Die Sachsengängerei](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   Berlin (Parey) 1890, tabela XVI, s. 263–264. Hansfelde, w druku „Hausfelde”: 421 mieszkańców, 6 wyjeżdżających, dochód gruntowy 13,5 marki na osobę. Roku tabela nie podaje. Najnowsze liczby dla powiatu w tekście są z 1888 r. — Odczyt ze skanu · XII 2026
+
+211. [Fahrtenbuch der Allgemeinen Radfahrer-Union, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=183) · DE  
+   1896, s. 179, trasa 91 „Von Colberg nach Warschau”: Hammerstein, 4,1 km Hansfelde, 7,5 km Glashütte Bärenwalde, 8,6 km Barkenfelde, 13,2 km Schlochau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
