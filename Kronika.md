@@ -108,6 +108,8 @@ Wykaz ze Słupska w wydaniu Freytaga, s. 367 i 370. Zestawiono numery 48 i 72
 
 W 1617 roku arcybiskup Wawrzyniec Gembicki przydzielił kościół w Hansfelde do dekanatu w Czarnem. Według Ernsta Bahra ani w 1570, ani w 1653 roku nie wymieniano innych miejscowości, które należałyby do tego kościoła. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
+Wiosną 1623 roku w Czarnem spalono osiem osób oskarżonych o czary. Według wyciągu z akt niektóre z nich miały należeć do bractwa we wsi Hansfelde, „gdzie mają swojego bożka”. W październiku tego samego roku Barbara Blingkrähe zeznała przed sądem w Chojnicach, że co roku w noc Walpurgi latała na Blocksberg, wysoką górę „w stronę Hansfelde”. Pytano ją także na torturach, a potem spalono. Te zeznania nie dowodzą, że bractwo istniało. Pokazują, jak ludzie z okolicy mówili wtedy o Nadziejewie. Nie wiemy, o które wzniesienie chodziło ani czy kogoś ze wsi też oskarżono. [201](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152)
+
 W kwietniu 1627 roku pod Czarnem wojska Stanisława Koniecpolskiego pokonały oddziały zaciągnięte dla Szwecji. Pogląd, że walczono na dzisiejszych gruntach Nadziejewa, zapisał w naszych czasach Jerzy Terechów. Dwie relacje z epoki, które przeczytaliśmy, tego nie potwierdzają, ale też wprost nie wykluczają. Opisują walki pod samym miastem i potyczkę w nienazwanej wiosce w połowie drogi z Człuchowa. Nadziejewa nie wymieniają. [81](https://cbdu.ijppan.pl/id/eprint/3760/1/Z376.pdf) [82](https://archive.org/details/pamitnikiokonie00konigoog) Do wspomnień Terechowa wracamy w ostatnim rozdziale. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
 
 ### Puste pola jeszcze przed potopem
@@ -783,6 +785,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1591** — Joachim Fabricius dla Nadziejewa i Domisławia. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
 **1617** — Kościół w Hansfelde w dekanacie czarneńskim. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
+**1623** — Hansfelde w zeznaniach z procesów o czary. [201](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152)
 
 **1627** — Bitwa pod Czarnem w kwietniu. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77)
 
@@ -1832,6 +1836,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 200. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX, lista zamawiających: „Die Dorfschule zu Hansfelde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+201. [N. G. Benwitz, Ein zu Conitz im Jahre 1623 verhandelter Hexen- und Diebsprozeß, „Preußische Provinzial-Blätter” 2 (1829)](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152) · DE  
+   S. 134: oskarżeni z Hammerstein i „Gilde, welche im Dorfe Hansfelde war”. S. 115: „Blocksberg, so nach Hansfelde wärts” w zeznaniu Barbary Blingkrähe. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
