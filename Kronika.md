@@ -1830,25 +1830,25 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 492–493: wypad podoficera Griesego z oddziału Schilla na Hammerstein i Ruthenberg. Odczyt ze skanu. Druk ma „Hersfelde”, najpewniej Hansfelde. — Odczyt ze skanu · XII 2026
 
 197. [A. G. H. Lambeck, Geschichte der Begründung und des Wachsthums der Reformation in Westpreußen, 1850](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177) · DE  
-   S. 165: nabożeństwa prowadzone przez nauczycieli w Hansfelde i Falkenwalde. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 165: nabożeństwa prowadzone przez nauczycieli w Hansfelde i Falkenwalde. — Odczyt ze skanu · XII 2026
 
 198. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
-   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. — Odczyt ze skanu · XII 2026
 
 199. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
-   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. — Odczyt ze skanu · XII 2026
 
 200. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
-   S. XXIX, lista zamawiających: „Die Dorfschule zu Hansfelde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. XXIX, lista zamawiających: „Die Dorfschule zu Hansfelde”. — Odczyt ze skanu · XII 2026
 
 201. [N. G. Benwitz, Ein zu Conitz im Jahre 1623 verhandelter Hexen- und Diebsprozeß, „Preußische Provinzial-Blätter” 2 (1829)](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152) · DE  
-   S. 134: oskarżeni z Hammerstein i „Gilde, welche im Dorfe Hansfelde war”. S. 115: „Blocksberg, so nach Hansfelde wärts” w zeznaniu Barbary Blingkrähe. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 134: oskarżeni z Hammerstein i „Gilde, welche im Dorfe Hansfelde war”. S. 115: „Blocksberg, so nach Hansfelde wärts” w zeznaniu Barbary Blingkrähe. — Odczyt ze skanu · XII 2026
 
 202. [Amtsblatt Marienwerder, 1885, s. 212](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1036) · DE  
-   Viehstaedt (w druku Viestädt) z Hansfelde przełożonym okręgu Hammerstein, lato 1885 roku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   Viehstaedt (w druku Viestädt) z Hansfelde przełożonym okręgu Hammerstein, lato 1885 roku. — Odczyt ze skanu · XII 2026
 
 203. [„Witzgall’s Bienen-, Garten- und Hauskalender” na 1892 rok](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141) · DE  
-   S. 137, powiat Schlochau: prezesi kół pszczelarskich. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 137, powiat Schlochau: prezesi kół pszczelarskich. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
