@@ -254,6 +254,8 @@ Idashofu, dzisiejszego Wronkowa, najpewniej nie udało się sprzedać. Już w st
 
 W 1891 roku do gminy Hansfelde przyłączono prawie 14 hektarów gospodarza Klaggego. Wcześniej jego pole należało do obszaru dworskiego Czarne. [187](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=455)
 
+Blisko wsi ćwiczyła artyleria z poligonu w Hammersteinie. Na 19 lipca 1897 roku, od ósmej do dziesiątej rano, zapowiedziano ostre strzelanie. Gazeta wymieniła miejscowości na skraju zagrożonego terenu, a wśród nich Hansfelde i jego wybudowania. [208](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161_92787/page/n8/mode/2up) Taką samą zapowiedź wydrukowano na 15 sierpnia 1898 roku. Wtedy miano strzelać od piątej do jedenastej. [209](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188_95428/page/n9/mode/2up)
+
 ### Licytacje i pole bez budynków
 
 Jesienią 1824 roku sąd patrymonialny, czyli sąd właściciela dóbr Hammerstein, wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
@@ -913,6 +915,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1896** — Dogs zastępcą przełożonego okręgu. [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
 
 **1897–1921** — Dzierżawa gruntów parafii w aktach z Piły. [65](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=5&_Seria_delta=200&_Seria_id_serii=486231&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**19 VII 1897** — Zapowiedziane ostre strzelanie artylerii koło wsi. [208](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161_92787/page/n8/mode/2up)
 
 **III 1900** — Wolna posada nauczyciela w Hansfelde. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up)
 
@@ -1869,6 +1873,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 207. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
    S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+208. [„Danziger Neueste Nachrichten” 1897, nr 161](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161_92787/page/n8/mode/2up) · DE  
+   Ostrzeżenie z 11 VII. Teren strzelania wyznaczają między innymi „Hansfelde” i „Abbau zu Hansfelde”. — Odczyt ze skanu · XII 2026
+
+209. [„Danziger Neueste Nachrichten” 1898, nr 188](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188_95428/page/n9/mode/2up) · DE  
+   Ostrzeżenie z 11 VIII o strzelaniu 15 VIII. Nazwa z błędem druku: „Hausfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
