@@ -106,7 +106,7 @@ Hermann Freytag, s. 75. W dolnej części akapitu można odczytać nazwisko Fab
 
 Wykaz ze Słupska w wydaniu Freytaga, s. 367 i 370. Zestawiono numery 48 i 72. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up)
 
-W 1617 roku arcybiskup Wawrzyniec Gembicki przydzielił kościół w Hansfelde do dekanatu w Czarnem. Według Ernsta Bahra ani w 1570, ani w 1653 roku nie wymieniano innych miejscowości, które należałyby do tego kościoła. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+W 1578 roku Nadziejewo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [207](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki przydzielił kościół w Hansfelde do dekanatu w Czarnem. Według Ernsta Bahra ani w 1570, ani w 1653 roku nie wymieniano innych miejscowości, które należałyby do tego kościoła. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 Wiosną 1623 roku w Czarnem spalono osiem osób oskarżonych o czary. Według wyciągu z akt niektóre z nich miały należeć do bractwa we wsi Hansfelde, „gdzie mają swojego bożka”. W październiku tego samego roku Barbara Blingkrähe zeznała przed sądem w Chojnicach, że co roku w noc Walpurgi, z 30 kwietnia na 1 maja, latała na Blocksberg, wysoką górę „w stronę Hansfelde”. Pytano ją także na torturach, a potem spalono. Te zeznania nie dowodzą, że bractwo istniało. Pokazują, jak ludzie z okolicy mówili wtedy o Nadziejewie. Nie wiemy, o które wzniesienie chodziło ani czy kogoś ze wsi też oskarżono. [201](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152)
 
@@ -1866,6 +1866,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 206. [„Piłkarskie obrachunki”, „Zbliżenia” nr 19 z czerwca 1982 r.](http://bibliotekacyfrowa.eu/Content/1781/Image001.pdf#page=10) · PL  
    S. 10: tabele klasy A po zakończeniu rozgrywek, seniorzy i młodzicy, grupa południe. — Odczyt ze skanu · XII 2026
+
+207. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
+   S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
