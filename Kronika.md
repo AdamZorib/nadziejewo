@@ -338,6 +338,8 @@ W Nadziejewie stał katolicki kościół, choć większość mieszkańców był
 
 Spis wykazał 49 domów mieszkalnych i 72 gospodarstwa domowe. Na 421 osób przypadało 199 mężczyzn i 222 kobiety. Tym razem wydawcy wyodrębnili w tabeli czworo mieszkańców wyznania mojżeszowego. Nie ma podstaw, by utożsamiać ich z czterema osobami z poprzedniego zestawienia. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+W następnym spisie, 1 grudnia 1890 roku, naliczono już tylko 388 osób: 303 ewangelików, 80 katolików i pięcioro Żydów. Ubyli sami ewangelicy, bo katolików i Żydów było o jedną osobę więcej. Wszystkich katolików zapisano jako Niemców. Polski badacz Stefan Ramułt, który przedrukował te liczby w 1899 roku, nie wierzył w to. Uważał, że w parafii Czarne i kilku sąsiednich co najmniej co dziesiąty katolik był Kaszubą. [213](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
 ![Hansfelde zamyka tabelę](assets/s167.jpg)
 
 Gemeindelexikon, s. 158. Wiersz 37. Przy nazwie widać krzyżyk oraz powierzchnię 984 ha. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -926,6 +928,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1890** — Książka o robotnikach sezonowych: z Nadziejewa sześć osób wyjeżdża „na saksy”. [210](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
+**1 XII 1890** — Spis: 388 mieszkańców, o 33 mniej niż pięć lat wcześniej. [213](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
 **VII 1891** — Viehstaedt znowu przełożonym okręgu Hammerstein. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up)
 
 **1892** — Franz Dogs na liście uczniów w Debrznie. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
@@ -1080,6 +1084,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1858 | 366 | Rok wydania książki adresowej. Dobra i wieś, bez leśniczówki. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
 | 1868 | 357 | Rok publikacji podręcznika, 41 budynków mieszkalnych. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
 | 1885 | 421 | Spis 1 grudnia, 49 domów i 72 gospodarstwa. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1890 | 388 | Spis 1 grudnia. 303 ewangelików, 80 katolików, pięcioro Żydów. [213](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1910 | 334 | Spis 1 grudnia, 988,3 ha. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 330 / 474 | Zestawienia internetowe oraz leksykon wydany w 1930 r. W leksykonie 1540,6 ha. [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [29](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
 | 1933 | 481 | Zestawienia dla gminy wiejskiej. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) |
@@ -1914,6 +1919,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 212. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    Toruń 1938, s. 466–467, „Wieś Hansfeldt”. Lustracja dzierżawy hamersztyńskiej z 10 listopada 1664 roku. Rok krzyżackiego przywileju wydrukowano dwa razy jako 1301. — Odczyt ze skanu · XII 2026
+
+213. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, s. 173 i 179. Hansfelde, liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
