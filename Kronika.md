@@ -160,6 +160,14 @@ Fot. Andrzej Remus, 28 maja 2011 r., Wikimedia Commons, [CC BY-SA 3.0 PL](https:
 
 Narodowy Instytut Dziedzictwa datuje świątynię na **1753** i tak odczytuje rok na chorągiewce. Diecezja podaje również dzień poświęcenia, **17 listopada 1754 roku**. Gminna historia przypisuje odbudowę wsparciu ks. Marcina Teofila Brossa i podaje rok 1755. Ten sam rok przypisuje dzwonowi, który w karcie NID ma datę 1775. Tę ostatnią różnicę mogłaby rozstrzygnąć czytelna fotografia inskrypcji na spiżu. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola) [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
 
+### Kościół, który chylił się ku ruinie
+
+Przed dzisiejszym kościołem stał we wsi starszy. W 1695 roku obejrzał go wizytator Jezierski, czyli wysłannik władz kościelnych. Zapisał po łacinie „ruinam spirans”, co można oddać słowami „grozi ruiną”. Była to filia parafii w Czarnem. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
+
+Do proboszcza należały we wsi cztery włóki, czyli mniej więcej siedemdziesiąt hektarów. Trzy oddał w dzierżawę za 42 złote, pięć gęsi i cztery kury rocznie. Czwartą uprawiał sam. Dwie morgi miał też sam kościół i te dzierżawiła wieś. Gospodarze dawali proboszczowi po dwa korce żyta, razem szesnaście. Wychodzi z tego ośmiu płacących. Za puste pola starosta dokładał sześć korców żyta i tyle samo owsa. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
+
+„Słownik geograficzny” z 1890 roku pomieszał tę wieś z drugim Hansfelde, pod Wałczem. Powierzchnia i liczba mieszkańców w tym haśle dotyczą tamtej wsi. Opis kościoła jest nasz, bo mowa w nim o filii Czarnego. Do filii w Nadziejewie autor zaliczył między innymi Wyczechy, Raciniewo i Łożę. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
+
 ### Siedem włók sołtyskich
 
 W lutym 1699 roku król potwierdził przywilej następcom Andrzeja Helwiga. Dotyczył pięciu łanów we wsi „Hansfeld”. Andrzej dostał je w 1618 roku, a w 1664 roku trzymał je jego syn Christian. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm) W 1635 roku pola w tej wsi miał przejąć Rydgier Helwide. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183) Nazwiska są podobne, ale czy to jedna rodzina, nie wiemy.
@@ -839,6 +847,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1646** — Starostwo hamersztyńskie przechodzi na Michała Karola Radziwiłła. [124](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
 
 **1664** — Lustratorzy zastają pięciu gburów. Przed potopem było siedmiu. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Folwark według gminy nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**1695** — Wizytator zapisuje, że kościół w Hansfelde grozi ruiną. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
 
 **II 1699** — Następcy Andrzeja Helwiga mają potwierdzony przywilej na pięć łanów. [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm)
 
@@ -1934,6 +1944,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 215. [Codex epistolaris saeculi decimi quinti, t. 1, wyd. A. Sokołowski i J. Szujski](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · PL  
    Kraków 1876, s. 199–200, nr 178. Zapis dla Włodka z Danaborza, Poznań, 19 lipca 1460 roku. Hansfelde jako „Hawszweth”. — Odczyt ze skanu · XII 2026
+
+216. [Słownik geograficzny Królestwa Polskiego, t. XI, s. 269, „Stary Dwór”](https://archive.org/details/slownik-11/page/269/mode/1up) · PL  
+   Warszawa 1890. Dawniejszy kościół według wizytacji Jezierskiego z 1695 roku i lista miejscowości filii. Hasło myli Nadziejewo z Hansfelde pod Wałczem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
