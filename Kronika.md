@@ -540,6 +540,8 @@ W czasie wojny w niemieckich gospodarstwach Nadziejewa pracowali robotnicy prz
 
 W 1945 roku i w kolejnych latach ucieczki i wysiedlenia Niemców oraz osiedlanie się polskich rodzin zmieniły wieś. Dla samego Nadziejewa w wykorzystanych materiałach brakuje imiennej listy pierwszych powojennych mieszkańców. Zachowało się za to świadectwo zmiany w parafii. W spisie proboszczów Czarnego przy ks. Franciszku Rissie widnieje data 26 lutego 1945 roku, a przy ks. Alojzym Körnerze lata 1945–1947. W 1947 roku pojawiają się księża Teodor Jankowiak i Edmund Malich. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
 
+Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [198](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [199](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
 W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Nadziejewie było 45 rodzin polskich i 11 ukraińskich. Ukraińska była więc prawie co piąta rodzina we wsi. Liczby osób tabela nie podaje. [176](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12)
 
 ### Prośba o fotografię
@@ -1817,6 +1819,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 197. [A. G. H. Lambeck, Geschichte der Begründung und des Wachsthums der Reformation in Westpreußen, 1850](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177) · DE  
    S. 165: nabożeństwa prowadzone przez nauczycieli w Hansfelde i Falkenwalde. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+198. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+199. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
