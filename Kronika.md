@@ -424,7 +424,7 @@ Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Walte
 
 ### Dwaj gospodarze w jednym urzędzie
 
-W lipcu 1891 roku dziennik urzędowy ogłosił, że Viehstaedt po upływie kadencji znowu został przełożonym okręgu Hammerstein. Taki *Amtsvorsteher* odpowiadał za porządek w okolicznych wsiach i majątkach. W czerwcu 1896 roku zastępcą przełożonego mianowano Dogsa, też z Hansfelde. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
+Latem 1885 roku Viehstaedt, właściciel majątku w Hansfelde, został przełożonym okręgu Hammerstein. Taki *Amtsvorsteher* odpowiadał za porządek w okolicznych wsiach i majątkach. Jego zastępcą był Nankowitz, zarządca dóbr w Czarnem. [202](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1036) W lipcu 1891 roku dziennik urzędowy ogłosił, że po upływie kadencji Viehstaedt objął ten urząd znowu. W czerwcu 1896 roku zastępcą przełożonego mianowano Dogsa, też z Hansfelde. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
 
 Rolnicy z okolicy mieli wtedy własne koło towarzystwa rolniczego z Człuchowa. Latem 1890 roku towarzystwo postanowiło kupić dla koła Hansfelde maszynę do czyszczenia ziarna. Wał pierścieniowy, do ugniatania roli, koło miało dostać później. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_162_232205/page/n2/mode/1up)
 
@@ -883,6 +883,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1877** — Ewangelicy na stałe w parafii w Czarnem. [87](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
 **1885** — 421 mieszkańców i 72 gospodarstwa domowe. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+**lato 1885** — Viehstaedt został przełożonym okręgu Hammerstein. [202](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1036)
 
 **1887** — 110 uczniów i jeden nauczyciel w wykazie szkół. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
@@ -1839,6 +1841,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 201. [N. G. Benwitz, Ein zu Conitz im Jahre 1623 verhandelter Hexen- und Diebsprozeß, „Preußische Provinzial-Blätter” 2 (1829)](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152) · DE  
    S. 134: oskarżeni z Hammerstein i „Gilde, welche im Dorfe Hansfelde war”. S. 115: „Blocksberg, so nach Hansfelde wärts” w zeznaniu Barbary Blingkrähe. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+202. [Amtsblatt Marienwerder, 1885, s. 212](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1036) · DE  
+   Viehstaedt (w druku Viestädt) z Hansfelde przełożonym okręgu Hammerstein, lato 1885 roku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
