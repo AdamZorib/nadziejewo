@@ -376,6 +376,8 @@ W 1887 roku wykaz szkół wymienia w Nadziejewie jedną klasę, jednego nauczy
 
 Draheim uczył tu wtedy od dawna. Posadę w Hansfelde dostał na stałe 12 sierpnia 1841 roku, w wieku dwudziestu trzech lat. [118](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up)
 
+1 listopada 1887 roku, dziesięć dni przed siedemdziesiątymi urodzinami, Draheim obchodził pięćdziesięciolecie pracy. W okolicy znano go z dużej szkółki drzew. Inspektor szkolny wręczył mu od króla order dla nauczycieli, Orła Posiadaczy Orderu Domowego Hohenzollernów. Pastor B., najpewniej Below z Czarnego, przemówił do niego i do jego rodziny. Draheim nie zamierzał jeszcze odchodzić ze szkoły. [235](https://bibliotekacyfrowa.eu/Content/84423/90220.pdf#page=2)
+
 Na początku lat dziewięćdziesiątych nauczyciel Draheim z Hansfelde stał na czele koła pszczelarzy w Czarnem. Tak podaje kalendarz pszczelarski na 1892 rok, który przekręcił nazwę wsi na „Hausfelde”. Imienia nie ma. Jeśli to Friedrich, miał już ponad siedemdziesiąt lat. [203](https://www.digitale-sammlungen.de/de/view/bsb11560167?page=141)
 
 Szkołą opiekował się też ktoś z miejscowych. W kwietniu 1864 roku król odznaczył Johanna Resecha z Hansfelde Powszechną Odznaką Honorową. Gazeta nazywa go przełożonym szkoły i ławnikiem wiejskim, po niemiecku Schulvorsteher i Gerichtsmann. Był ewangelikiem. Za co dokładnie dostał odznaczenie, nie napisano. Może chodziło o dzwony. Trzy miesiące wcześniej urząd w Kwidzynie pochwalił ewangelików z Hansfelde, którzy złożyli się na dwa dzwony do swojego kościoła. Szczególnie pomógł w tym właśnie Resech. [185](https://www.digitale-sammlungen.de/de/view/bsb10014936?page=58) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0176_NDIGCZAS041932_112229219/page/n0/mode/1up)
@@ -461,6 +463,10 @@ Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Walte
 ### Dwaj gospodarze w jednym urzędzie
 
 Latem 1885 roku Viehstaedt, właściciel majątku w Hansfelde, został przełożonym okręgu Hammerstein. Taki *Amtsvorsteher* odpowiadał za porządek w okolicznych wsiach i majątkach. Jego zastępcą był Nankowitz, zarządca dóbr w Czarnem. [202](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1036) W lipcu 1891 roku dziennik urzędowy ogłosił, że po upływie kadencji Viehstaedt objął ten urząd znowu. W czerwcu 1896 roku zastępcą przełożonego mianowano Dogsa, też z Hansfelde. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
+
+Obaj gospodarze prowadzili też koło rolnicze. Na początku 1889 roku towarzystwo rolnicze z Człuchowa podzieliło powiat na dziesięć kół, które miały razem kupować ziarno siewne i nawozy sztuczne. Jedno objęło dobra w Czarnem, Nadziejewo i Sokole. Przewodniczył mu Viehstaedt, a zastępował go Dogs. [236](https://bibliotekacyfrowa.eu/Content/84926/91880.pdf#page=2)
+
+9 listopada 1889 roku sąd w Czarnem losował ławników na następny rok. Dogsowi przypadły cztery terminy: 18 stycznia, 12 kwietnia, 28 czerwca i 1 listopada. Miał sądzić razem z Dämickem z Sokola. [237](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3)
 
 Rolnicy z okolicy mieli wtedy własne koło towarzystwa rolniczego z Człuchowa. Latem 1890 roku towarzystwo postanowiło kupić dla koła Hansfelde maszynę do czyszczenia ziarna. Wał pierścieniowy, do ugniatania roli, koło miało dostać później. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_162_232205/page/n2/mode/1up)
 
@@ -650,6 +656,8 @@ W Nadziejewie działała spółdzielnia produkcyjna „Pokój”, w której zi
 
 Dziennik urzędowy z lipca 1960 roku podaje więcej. Orzeczenie miało numer 277. Kościół datowano na połowę XVIII wieku i zaliczono do parafii w Czarnem. Z wyposażenia wymieniono ołtarz, chrzcielnicę, ambonę, emporę i krzyż procesyjny. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up)
 
+Po 1991 roku parafianie wyremontowali dzwonnicę w Nadziejewie. Wymieniono też okna i drzwi kościoła, a do środka kupiono nowe tabernakulum. W 2009 roku do mszy służyło tu sześciu ministrantów. Odpust wypadał 30 listopada, w dzień świętego Andrzeja. [231](https://bibliotekacyfrowa.eu/Content/82461/89591.pdf#page=8)
+
 ### Dwie formy gospodarowania
 
 6 października 1969 roku odbiorcy energii w Nadziejewie mogli przeczytać o planowanej na następny dzień przerwie od siódmej do piętnastej. Ten sam komunikat obejmował m.in. zabudowania przy stacji Domisław i gospodarstwo w Sokolu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
@@ -669,6 +677,16 @@ Paragraf 2 pkt 5 uchwały z 29 września. Z obszarów Sierpowa i Wyczech pows
 ![Nadziejewo w gminie Czarne](assets/gmina72.webp)
 
 Uchwała z 9 grudnia 1972 roku, wykaz sołectw. Nazwa wsi jest rozdzielona między dwa wiersze. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+### Drugie boisko w kraju
+
+Boisko, które zbudowali mieszkańcy Nadziejewa, było gotowe już przed wiosną 1967 roku. Na krajowym zjeździe Ludowych Zespołów Sportowych w Warszawie ogłoszono wtedy wyniki konkursu na społeczną budowę boisk na wsi. LZS Nadziejewo zajął drugie miejsce w kraju. Nagroda wynosiła 15 tysięcy złotych. [217](https://bibliotekacyfrowa.eu/Content/66458/PDF/72620.pdf#page=8)
+
+Około 1966 roku mieszkańcy zbudowali też w czynie społecznym świetlicę. Miała salę telewizyjną i klubokawiarnię. Był to pierwszy taki budynek w całej gromadzie Wyczechy, wcześniejszy niż stadion w samych Wyczechach. Na 1969 rok zapowiadano w Nadziejewie wodociąg i łaźnię. Czy powstały wtedy, gazeta już nie podała. [218](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
+
+Jesienią 1971 roku prezes kółka rolniczego Józef Pietras opowiedział w gazecie, jak do wsi trafił lepszy jęczmień. Dwa lata wcześniej rolnicy poprosili agronoma o nowe odmiany. Załatwił ziarno siewne na około dwadzieścia hektarów i pokazał, jak nawozić. Pietras zebrał z dwóch hektarów około stu kwintali. [219](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
+
+Latem 1972 roku w świetlicy i Klubie Rolnika działał dzieciniec, czyli letnie przedszkole na czas prac polowych. Chodziło do niego piętnaścioro dzieci. Opiekowała się nimi Krystyna Kossobudzka. Śniadania dzieci przynosiły z domu, a obiady gotowały u siebie gospodynie z koła, któremu przewodniczyła Sabina Walas. Obiecany sprzęt jeszcze wtedy nie dotarł. [220](https://bibliotekacyfrowa.eu/Content/71955/PDF/77834.pdf#page=3)
 
 ### Pół hektara przy rowie
 
@@ -696,15 +714,37 @@ Następny sezon był słabszy. W czerwcu 1982 roku LZS Nadziejewo skończył roz
 
 Na miejsko-gminnych dożynkach w Bińczu w 1986 roku własne stoisko miały gospodynie z Nadziejewa. Wśród stołów kilku wsi reporter oglądał hafty, wełniane swetry, warzywa i owoce. Dwa lata później urzędowy spis dróg połączył Nadziejewo z fermą we Wronkowie, Sokolem oraz przez Janowiec z Zadębiem. 31 maja 1989 roku Głos Pomorza zaprosił dzieci do świetlicy wiejskiej na bezpłatny pokaz wideo następnego dnia o jedenastej. Za zaproszeniem stali kandydujący do Sejmu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
 
+W 1985 roku we wsi działał klub. Gminna Spółdzielnia z Czarnego kupiła do niego dobry sprzęt. Takie same zakupy zrobiła dla Bińcza, Wyczech i Domisławia. [221](https://bibliotekacyfrowa.eu/Content/3364/Image001.pdf#page=8)
+
+Wiosną 1985 roku urzędnicy objechali wszystkie sołectwa gminy. Sprawdzali porządek i zabezpieczenie przed pożarem. Najlepiej wypadło Sokole, ale wyróżniono też Nadziejewo. [222](https://bibliotekacyfrowa.eu/Content/3386/Image001.pdf#page=8)
+
+Na niedzielę 30 kwietnia 1989 roku zapowiedziano dużą imprezę na stadionie w Nadziejewie. Miał być turniej piłki nożnej, potem przegląd zespołów z całej gminy, a wieczorem zabawa. [225](https://bibliotekacyfrowa.eu/Content/3979/Image001.pdf#page=7)
+
+Na przegląd przyjechało wielu ludzi z miasta i z sąsiednich wsi. Wystąpiły „Pomorzanki”, „Sokolanki” z Sokola, „Wesołe Nutki” z Wyczech, dziecięcy zespół z Krzemieniewa i grupa rockowa „Danger”. Nadziejewo wystawiło dziecięcy zespół instrumentalny. Twórcy pokazali rzeźby, obrazy, tkaniny i hafty. PGR dał transport, a Gminna Spółdzielnia otworzyła bufet. [226](https://bibliotekacyfrowa.eu/Content/4004/Image001.pdf#page=7)
+
+### Po obrządku na próbę
+
+Gospodynie z Nadziejewa śpiewały w zespole „Pomorzanki” z Czarnego. Chór zaczął się od kilku kobiet, które śpiewały wieczorami w domach. Potem dołączyły do nich mieszkanki Nadziejewa, Wyczech, Domisławia i Raciniewa, razem siedemnaście. Dom kultury kupił materiał, a stroje wyhaftowały same. Piosenek uczyły się przy pracy w polu. Do lipca 1985 roku wystąpiły trzydzieści razy. [223](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
+
 ## 1990–2026 · Co się stało z czterema pucharami?
 
 W 2001 roku Nadziejewo miało cztery turniejowe puchary, jeden sklep i zamkniętą świetlicę. Można dziś zapytać, gdzie stoją trofea. Zachował się podpis pod zdjęciem z wręczenia jednego z nich. Obok starosty człuchowskiego Aleksandra Gappy stoi sołtys Zdzisław Orzłowski. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4)
 
 W 2005 roku strategia gminy odnotowała, że świetlica jest już po kapitalnym remoncie. Miała też pracownika na cały etat. W większości wsi w gminie takiego etatu nie było. [158](https://bip.czarne.pl/dokumenty/2096)
 
+### Najstarsze koło gospodyń w gminie
+
+Wiosną 2006 roku Koło Gospodyń Wiejskich w Nadziejewie liczyło 23 kobiety i było najstarsze w gminie. Od szesnastu lat przewodniczyła mu Aleksandra Nowak. Należały do niego trzy pokolenia. Włodzimiera Wieczorek pamiętała czasy, gdy koło prowadziło kursy gotowania, pieczenia i robótek. Panie jeździły wtedy autobusem do szkółek po drzewka i krzewy, a także do fabryki porcelany w Chodzieży. Wyjazdy organizowała Maria Sabiniarz. [228](https://bibliotekacyfrowa.eu/Content/81573/89218.pdf#page=6)
+
+Remont świetlicy kosztował około 100 tysięcy złotych. Naprawiono dach i podłogę, a pomagała cała wieś. Kupiono stół do tenisa i kino domowe. Gospodyniom przeszkadzało jedno: w soboty i niedziele świetlica była zamknięta. [228](https://bibliotekacyfrowa.eu/Content/81573/89218.pdf#page=6)
+
+Wiosną 2008 roku gospodynie z Nadziejewa, Wyczech i Sokola pojechały na dwa dni na południe. Rano modliły się w Częstochowie, potem były w Oświęcimiu i w kopalni soli w Bochni. Nocowały w Krakowie. Jedna z uczestniczek mówiła, że ostatni raz widziała te miasta prawie trzydzieści lat wcześniej. [230](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=14)
+
 ### Dwie drogi przez Wronkowo
 
 Kto pamięta, że do Wronkowa jeździło się do zakładu, a kto jeździł do fermy? W spisie dróg z 1988 roku pod numerem porządkowym 20 znajdziemy zakład rolny, do którego prowadziła droga od szosy nr 202 w stronę szosy nr 201. Dwa wiersze niżej figuruje inny odcinek. Zaczynał się przy szosie nr 201, biegł przez fermę i kończył się w Nadziejewie. [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+W 2007 roku fermy drobiu w Nadziejewie i Wronkowie należały do firmy Janiny i Jana Wąsikowskich z Czarnego. Zaczynali czterdzieści lat wcześniej. Mieli przedwojenne niemieckie inkubatory i samochód warszawa, którym rozwozili kaczki po wsiach. W jubileuszowym roku ich wylęgarnia mogła dać 22 miliony piskląt rocznie. [229](https://bibliotekacyfrowa.eu/Content/82264/89388.pdf#page=7)
 
 ![Zakład i ferma we Wronkowie](assets/ferma88.jpg)
 
@@ -713,6 +753,8 @@ Dwa wpisy o Wronkowie oraz początek drogi z Nadziejewa do Sokola. W wykazie 
 ### Książki na miejscu
 
 A gdyby ktoś zapamiętał z dzieciństwa wyprawę do Nadziejewa po książkę? Jesienią 1989 roku miejscowa wypożyczalnia była jednym z czterech punktów bibliotecznych gminy. Pozostałe działały w Sierpowie, Krzemieniewie i Bińczu. W pobliskich Wyczechach czytelnicy mieli do dyspozycji filię, którą prowadziła Anna Strzałek. Gdzie dokładnie oddawało się książki w samym Nadziejewie, tego z gazety się nie dowiemy. [76](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
+
+Trzy lata wcześniej, zimą 1986 roku, takich punktów było w gminie siedem. Prowadzono je społecznie. Do każdego co miesiąc przywożono nowy zestaw dwustu książek. Nadziejewo obsługiwała filia w Wyczechach. Biblioteka nie miała własnego samochodu, więc za każdym razem musiała kogoś prosić o podwiezienie. [224](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
 
 ### Cmentarze przy szosie i wśród pól
 
@@ -732,6 +774,8 @@ W 2001 roku w skład drużyny na turniej wsi musiało wejść dziesięcioro dzie
 
 W 2002 roku organizację turnieju przejął Domisław. Grażyna Jastrzębowska tłumaczyła, że zwycięzcom sprzed roku brakowało warunków do przyjęcia gości. Nadziejewo zajęło drugie miejsce. W 2003 roku wygrało w Bińczu, a w 2004 roku gościło dożynki u siebie i ponownie zwyciężyło. Najpiękniejszy wieniec przyjechał wtedy z Sokola. [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) [49](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) [50](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5)
 
+W 2005 roku turniej rozegrano podczas dożynek w Czarnem. Stanęło siedem drużyn. Nadziejewo wygrało trzeci raz z rzędu, przed Krzemieniewem i Sokolem. Wśród konkurencji były rodzinna jazda na hulajnodze i wieszanie prania przez mężczyzn. [227](https://bibliotekacyfrowa.eu/Content/81957/89192.pdf#page=9)
+
 ### Janowiec zostaje w wykazie
 
 We wrześniu 2001 roku „Dziennik Człuchowski” zaliczył Nadziejewo i Wyczechy do wsi całkowicie skanalizowanych. To ocena podana w relacji z gminy. Osobną sprawą są daty przyłączenia poszczególnych domów i to, jak daleko poza zwartą zabudowę sięgała wówczas sieć. [77](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
@@ -748,11 +792,19 @@ Od 1997 roku odpady komunalne i rolnicze zwożono na gminne składowisko w Nadzi
 
 Cztery lata później plan odnowy sąsiedniego Krzemieniewa podał już inne liczby. Składowisko zajmowało 10,61 hektara i było wypełnione w połowie. Termin jego użytkowania upływał w 2014 roku. [163](https://bip.czarne.pl/dokumenty/1610) Strategia z lutego 2016 roku mówi już o zamkniętym składowisku. Na jego terenie działał punkt, do którego mieszkańcy przywozili posegregowane odpady. Dnia zamknięcia nie znamy. [159](https://bip.czarne.pl/dokumenty/2813)
 
+Pod koniec 2009 roku w okolicy planowano wiatraki. Inwestor miał już decyzje dla trzech, koło Grabowca i Nadziejewa. Podpisał też umowy z właścicielami gruntów i liczył, że skończy budowę w 2010 roku. Inna firma chciała postawić aż trzydzieści wiatraków między Nadziejewem a Wyczechami. To były zamiary. Artykuł nie mówi o żadnym gotowym wiatraku. [232](https://bibliotekacyfrowa.eu/Content/82471/89601.pdf#page=6)
+
 ### Plan z 2018 roku
 
 We wrześniu 2018 roku rada przyjęła plan odnowy Nadziejewa. Wieś zajmowała około 2433 hektarów. 11 kwietnia mieszkało w niej 178 osób, 90 mężczyzn i 88 kobiet. [155](https://bip.czarne.pl/dokumenty/4433)
 
 Spis powszechny z marca 2011 roku podaje znacznie więcej, 316 osób. Wronkowo nie ma w tym arkuszu osobnego wiersza. Najpewniej więc spis doliczył do wsi pobliskie osady. [154](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+W lipcu 2010 roku całe sołectwo miało około 350 mieszkańców. W samym Nadziejewie żyło około 180 osób, we Wronkowie 98, w Grabowcu 60, w Wierzbniku pięć, a w Janowcu dwie. Sołtys pamiętał, że kiedyś w samej wsi było ich 370. [234](https://bibliotekacyfrowa.eu/Content/82636/89807.pdf#page=6)
+
+W tym samym roku sołectwo po raz pierwszy wydawało własny fundusz, ponad 13 tysięcy złotych. Zebranie wybrało plac zabaw. Kosztował 25 tysięcy, resztę dołożyła gmina. Rok wcześniej pogłębiono staw. Brakowało dróg: asfalt leżał na jednej ulicy, i to dziurawy. Grabowiec i Wronkowo nie miały kanalizacji, a stadion prądu ani wody. [234](https://bibliotekacyfrowa.eu/Content/82636/89807.pdf#page=6)
+
+W 2010 roku pierwsze żurawie przyleciały do Nadziejewa 6 marca. Zdjęcie wysłał do gazety Marcin Adamiec. [233](https://bibliotekacyfrowa.eu/Content/82617/89612.pdf#page=2)
 
 21 września 2020 roku przy stawie wręczono wyróżnienia w Pomorskim Konkursie „Piękna Wieś”. Jedno dostało sołectwo Nadziejewo. [156](https://bip.czarne.pl/pobierz/9125)
 
@@ -938,7 +990,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — 110 uczniów i jeden nauczyciel w wykazie szkół. [22](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=133)
 
+**1 XI 1887** — Friedrich Draheim obchodzi pięćdziesięciolecie pracy i dostaje order. [235](https://bibliotekacyfrowa.eu/Content/84423/90220.pdf#page=2)
+
 **1888** — Hermann Dogs zdaje maturę w Chojnicach. [99](https://archive.org/details/kpbc.umk.pl.575_konitz_konigliches_1888_001_217369/page/n64/mode/1up)
+
+**II 1889** — Viehstaedt i Dogs prowadzą nowe koło rolnicze dla Czarnego, Nadziejewa i Sokola. [236](https://bibliotekacyfrowa.eu/Content/84926/91880.pdf#page=2)
 
 **VII 1890** — Maszyna do czyszczenia ziarna dla koła rolniczego Hansfelde. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_162_232205/page/n2/mode/1up)
 
@@ -1022,6 +1078,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **31 XII 1966** — Wronkowo w spisie dróg jeszcze jako PGR Idaszewo. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
+**ok. 1966** — Mieszkańcy budują świetlicę z salą telewizyjną i klubokawiarnią. [218](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
+
+**IV 1967** — LZS Nadziejewo drugi w kraju w konkursie na społeczną budowę boisk na wsi. [217](https://bibliotekacyfrowa.eu/Content/66458/PDF/72620.pdf#page=8)
+
 **6 X 1969** — Zapowiedź przerwy w dostawie prądu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
 **1970** — PGR, gospodarstwa indywidualne i 437 mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html)
@@ -1032,7 +1092,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1972** — Uchwała o utworzeniu gminy Czarne. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+**lato 1972** — Gospodynie prowadzą letni dzieciniec dla piętnaściorga dzieci. [220](https://bibliotekacyfrowa.eu/Content/71955/PDF/77834.pdf#page=3)
+
 **V 1981** — Piłkarze z Nadziejewa na trzecim miejscu w swojej grupie klasy „A”. [204](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=12)
+
+**VII 1985** — Gospodynie z Nadziejewa śpiewają w zespole „Pomorzanki”. [223](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
 
 **1986** — Stoisko gospodyń na dożynkach w Bińczu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
@@ -1045,6 +1109,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1989** — Zapowiedź pokazu wideo dla dzieci. [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
 
 **X 1989** — Biblioteka wymienia punkt wypożyczania w Nadziejewie. [76](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
+
+**30 IV 1989** — Turniej piłki, przegląd zespołów z gminy i zabawa na stadionie. [225](https://bibliotekacyfrowa.eu/Content/3979/Image001.pdf#page=7)
 
 **1992** — Inwentaryzacja cmentarza przy szosie. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
 
@@ -1066,9 +1132,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 X 2002** — Zapis o losach Agnes Peters. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
+**IX 2005** — Trzecie z rzędu zwycięstwo Nadziejewa w turnieju wsi. [227](https://bibliotekacyfrowa.eu/Content/81957/89192.pdf#page=9)
+
 **VIII 2006** — Z Kanady przychodzi prośba o zdjęcia wsi. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
+**III 2006** — Najstarsze koło gospodyń w gminie liczy 23 kobiety z trzech pokoleń. [228](https://bibliotekacyfrowa.eu/Content/81573/89218.pdf#page=6)
+
 **21 XI 2007** — W statucie sołectwa wymieniono pięć miejscowości. [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
+
+**2007** — Fermy w Nadziejewie i Wronkowie należą do firmy Wąsikowskich, która kończy czterdzieści lat. [229](https://bibliotekacyfrowa.eu/Content/82264/89388.pdf#page=7)
+
+**XII 2009** — Plany budowy trzech wiatraków koło Grabowca i Nadziejewa. [232](https://bibliotekacyfrowa.eu/Content/82471/89601.pdf#page=6)
+
+**VII 2010** — Pierwszy fundusz sołecki. Wieś buduje za niego plac zabaw. [234](https://bibliotekacyfrowa.eu/Content/82636/89807.pdf#page=6)
 
 **31 III 2011** — Spis powszechny: 316 osób, najpewniej z pobliskimi osadami. [154](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
@@ -1947,6 +2023,69 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 216. [Słownik geograficzny Królestwa Polskiego, t. XI, s. 269, „Stary Dwór”](https://archive.org/details/slownik-11/page/269/mode/1up) · PL  
    Warszawa 1890. Dawniejszy kościół według wizytacji Jezierskiego z 1695 roku i lista miejscowości filii. Hasło myli Nadziejewo z Hansfelde pod Wałczem. — Odczyt ze skanu · XII 2026
+
+217. [„Głos Słupski”, Wyróżnienia dla koszalińskich LZS](https://bibliotekacyfrowa.eu/Content/66458/PDF/72620.pdf#page=8) · PL  
+   28 IV 1967, nr 102, s. 8. Wyniki konkursów ogłoszone na krajowym zjeździe Ludowych Zespołów Sportowych w Warszawie. — Odczyt ze skanu · XII 2026
+
+218. [„Głos Słupski”, reportaż o czynach społecznych w gromadzie Wyczechy](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3) · PL  
+   26 IX 1968, nr 232, s. 3. Rozmowa z przewodniczącym rady gromadzkiej o budowach we wsiach. — Odczyt ze skanu · XII 2026
+
+219. [„Głos Słupski”, Józef Pietras, Służba rolna, a nie administracyjna](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3) · PL  
+   9 X 1971, nr 282, s. 3. Wypowiedź prezesa kółka rolniczego w Nadziejewie. — Odczyt ze skanu · XII 2026
+
+220. [„Głos Słupski”, artykuł o wiejskich dziecińcach](https://bibliotekacyfrowa.eu/Content/71955/PDF/77834.pdf#page=3) · PL  
+   3 VIII 1972, nr 216, s. 3. O letniej opiece nad dziećmi w kilku wsiach województwa. — Odczyt ze skanu · XII 2026
+
+221. [„Głos Pomorza”, Najważniejsza jakość obsługi](https://bibliotekacyfrowa.eu/Content/3364/Image001.pdf#page=8) · PL  
+   16 IV 1985, nr 88, s. 8. O usługach i wydatkach Gminnej Spółdzielni w Czarnem. — Odczyt ze skanu · XII 2026
+
+222. [„Głos Pomorza”, Aby nawyk porządku stał się powszechny](https://bibliotekacyfrowa.eu/Content/3386/Image001.pdf#page=8) · PL  
+   29 IV 1985, nr 99, s. 8. O kontroli porządku we wsiach gminy Czarne. — Odczyt ze skanu · XII 2026
+
+223. [„Głos Pomorza”, Wieczorami, po obrządku choćby chwilę pośpiewać…](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8) · PL  
+   30 VII 1985, nr 175, s. 8. O zespole śpiewaczym „Pomorzanki” z Czarnego. — Odczyt ze skanu · XII 2026
+
+224. [„Głos Pomorza”, W tej bibliotece każdy znajdzie coś interesującego](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8) · PL  
+   6 II 1986, nr 31, s. 8. O pracy biblioteki i jej punktów na wsi. — Odczyt ze skanu · XII 2026
+
+225. [„Głos Pomorza”, 1-majowe imprezy w Czarnem i Nadziejewie](https://bibliotekacyfrowa.eu/Content/3979/Image001.pdf#page=7) · PL  
+   28 IV 1989, nr 100, s. 7. Zapowiedź imprez w gminie Czarne. — Odczyt ze skanu · XII 2026
+
+226. [„Głos Pomorza”, Drugie miejsce w województwie](https://bibliotekacyfrowa.eu/Content/4004/Image001.pdf#page=7) · PL  
+   30 V 1989, nr 125, s. 7. O przeglądzie dorobku kulturalnego gminy Czarne. — Odczyt ze skanu · XII 2026
+
+227. [„Dziennik Człuchowski”, Piotr Furtak, „Dziękuję” za chleb](https://bibliotekacyfrowa.eu/Content/81957/89192.pdf#page=9) · PL  
+   16 IX 2005, nr 37, s. 9. Relacja z gminnych dożynek w Czarnem, o jubileuszu strażaków, turnieju wsi i wieńcach. — Odczyt ze skanu · XII 2026
+
+228. [„Dziennik Człuchowski”, Życie Kołem się toczy…](https://bibliotekacyfrowa.eu/Content/81573/89218.pdf#page=6) · PL  
+   10 III 2006, nr 10, s. 6. O Kole Gospodyń Wiejskich w Nadziejewie. — Odczyt ze skanu · XII 2026
+
+229. [„Dziennik Człuchowski”, Drobiarska feta u Wąsikowskich](https://bibliotekacyfrowa.eu/Content/82264/89388.pdf#page=7) · PL  
+   5 X 2007, nr 40, s. 7. Czterdziestolecie rodzinnej firmy drobiarskiej z Czarnego. — Odczyt ze skanu · XII 2026
+
+230. [„Dziennik Człuchowski”, W odwiedzinach u smoka](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=14) · PL  
+   18 IV 2008, nr 16, s. 14. O wycieczce kół gospodyń z Wyczech, Nadziejewa i Sokola. — Odczyt ze skanu · XII 2026
+
+231. [„Dziennik Człuchowski”, Rozalia Zając, Wiele się zmieniło](https://bibliotekacyfrowa.eu/Content/82461/89591.pdf#page=8) · PL  
+   23 X 2009, nr 43, s. 8–9. Rozmowa z proboszczem z Czarnego w cyklu „Nasze parafie”. — Odczyt ze skanu · XII 2026
+
+232. [„Dziennik Człuchowski”, Wojciech Piepiorka, Wiatraki zakręcą się u nas](https://bibliotekacyfrowa.eu/Content/82471/89601.pdf#page=6) · PL  
+   31 XII 2009, nr 53, s. 6. Gdzie firmy chcą stawiać elektrownie wiatrowe. — Odczyt ze skanu · XII 2026
+
+233. [„Dziennik Człuchowski”, Zwiastuny wiosny już są…](https://bibliotekacyfrowa.eu/Content/82617/89612.pdf#page=2) · PL  
+   12 III 2010, s. 2. Notatka ze zdjęciem żurawia. — Odczyt ze skanu · XII 2026
+
+234. [„Dziennik Człuchowski”, Beata Gliwka, Nadziejewo, spokojna wieś](https://bibliotekacyfrowa.eu/Content/82636/89807.pdf#page=6) · PL  
+   23 VII 2010, nr 29, s. 6. Odcinek cyklu „Sołectwo pod lupą”. — Odczyt ze skanu · XII 2026
+
+235. [„Konitzer Tageblatt”, Pięćdziesiąt lat nauczyciela Draheima](https://bibliotekacyfrowa.eu/Content/84423/90220.pdf#page=2) · DE  
+   4 XI 1887, nr 258, s. 2. Jubileusz nauczyciela z Nadziejewa. — Odczyt ze skanu · XII 2026
+
+236. [„Konitzer Tageblatt”, Dziesięć kół rolniczych](https://bibliotekacyfrowa.eu/Content/84926/91880.pdf#page=2) · DE  
+   15 II 1889, nr 39, s. 2. Podział towarzystwa rolniczego z Człuchowa na koła. — Odczyt ze skanu · XII 2026
+
+237. [„Konitzer Tageblatt”, Ławnicy sądu w Czarnem na 1890 rok](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) · DE  
+   13 XI 1889, nr 266, s. 3. Wyniki losowania ławników. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
