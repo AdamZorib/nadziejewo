@@ -26,7 +26,7 @@ Od włóki obciążonej czynszem należało oddać czternaście skojców oraz dw
 
 ### Skąd wzięło się 70 włók?
 
-Gmina wspomina starszy dokument z 1351 roku na 70 włók. Nie udało się potwierdzić jego treści. Wydany przywilej z 1374 roku mówi wyraźnie o 75, a 70 rzeczywiście odnajdujemy w późniejszym rejestrze z 1570 roku. Czy wystawiono dwa przywileje, pozostaje pytaniem otwartym. [1](https://czarne.pl/solectwo-nadziejewo.html) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+Gmina wspomina starszy dokument z 1351 roku na 70 włók. Dokumentu nie znamy. W 1664 roku sołtys pokazał jednak lustratorom niemiecki przywilej krzyżacki, także na 70 włók. Rok wydrukowano jako 1301. To najpewniej pomyłka i chodzi o ten sam dokument. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Wydany przywilej z 1374 roku mówi wyraźnie o 75, a 70 rzeczywiście odnajdujemy w późniejszym rejestrze z 1570 roku. Czy wystawiono dwa przywileje, pozostaje pytaniem otwartym. [1](https://czarne.pl/solectwo-nadziejewo.html) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 Dzieje osadnictwa są starsze. W wykazie archeologicznym dla obrębu Nadziejewo figurują m.in. osada neolityczna 25-28/42, stanowisko kultury wielbarskiej z pierwszych wieków naszej ery 25-28/36 i osady wczesnośredniowieczne. Zachowany układ wsi tworzą dwie pierzeje zagród wokół wspólnego placu, czyli nawsia. Nie można z samego układu zabudowy wywieść ciągłości osady od pradziejów. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
@@ -118,11 +118,25 @@ Po wojnie ze Szwecją z lat 1626–1629 dwaj królewscy wysłannicy, Wojciech K
 
 Dwa lata później pojawiają się dwa nazwiska związane z samą wsią. 30 marca 1635 roku król pozwolił Sapieże odstąpić zasłużonemu żołnierzowi, Rydgierowi Helwide, części pól na trzech łanach w Hansfelde. Starosta miał je po śmierci Hansa Habnow. Pisownię obu nazwisk podajemy za streszczeniem. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183)
 
-3 października 1641 roku król zatwierdził Macieja Waleriana Okieńskiego w posiadaniu gruntów kupionych od Sapiehy. Były to cztery opuszczone włóki sołeckie w „Falkenwold”, czyli Sokolu, i trzy opuszczone włóki w „Mansfeld”. Wsi o tej drugiej nazwie w starostwie nie znamy. Najpewniej to Hansfeld, dzisiejsze Nadziejewo. Czy to te same trzy łany co w 1635 roku, wpis nie mówi. Pustki były tu więc najpewniej już czternaście lat przed potopem. [123](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139)
+3 października 1641 roku król zatwierdził Macieja Waleriana Okieńskiego w posiadaniu gruntów kupionych od Sapiehy. Były to cztery opuszczone włóki sołeckie w „Falkenwold”, czyli Sokolu, i trzy opuszczone włóki w „Mansfeld”. To Hansfeld, dzisiejsze Nadziejewo. W opisie wsi z 1664 roku trzy puste włóki ma tu Maciej Okiński, na mocy dokumentu z tego samego dnia. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Czy to te same trzy łany co w 1635 roku, nie wiemy. Pustki były tu więc najpewniej już czternaście lat przed potopem. [123](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139)
 
 W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol Radziwiłł. Według streszczenia miał dbać o lasy i granice i nie uciskać poddanych. [124](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
 
-Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Poprzednia wojna też mogła się do niego przyczynić, ale dokumentu o samym folwarku nie mamy. Po potopie zostało pięć gospodarstw chłopskich, a według przywołanej przez gminę lustracji z 1664 roku ziemia folwarczna nadal leżała odłogiem. W wykazie powinności ocalały dwie podróże do Gdańska, jedna z miodem, druga z wełną. [1](https://czarne.pl/solectwo-nadziejewo.html) Rękopisy lustracji z 1664 i 1765 roku opisano w 1917 roku w katalogu warszawskiego archiwum skarbowego. Ich kart o starostwie hamersztyńskim jeszcze nie czytaliśmy. [126](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
+Zniszczenie folwarku przekaz gminny wiąże z późniejszą wojną, potopem szwedzkim z lat 1655–1660. Poprzednia wojna też mogła się do niego przyczynić, ale dokumentu o samym folwarku nie mamy. Według gminy ziemia folwarczna w 1664 roku nadal leżała odłogiem. [1](https://czarne.pl/solectwo-nadziejewo.html) Opis z tego roku przeczytaliśmy w wydaniu z 1938 roku. O folwarku w Nadziejewie nic w nim nie ma. Jest za to zniesiony folwark w sąsiednim Sokolu. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Rękopisów, także lustracji z 1765 roku, nie widzieliśmy. [126](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
+
+### Sobota ma być wolna
+
+10 listopada 1664 roku starostwo opisali lustratorzy, czyli kontrolerzy królewskich dóbr. Należały do niego już tylko dwie wsie, Nadziejewo i Sokole. „Hansfeldt” miał 70 włók: cztery dla plebana, siedem sołtyskich, pięć lemańskich, czyli nadanych za służbę wojskową, i 54 gburskie. Przed wojną gospodarowało tu siedmiu gburów, teraz pięciu. Każdy uprawiał trzy włóki. Reszta pól leżała pusto. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Dawniej gburzy pracowali dla zamku w Czarnem cztery dni w tygodniu. Potem kazano im przychodzić codziennie. Lustratorzy zapisali, że sobotę mają mieć wolną. Co roku każdy oddawał po trzy korce żyta, owsa i jęczmienia, sześć kur i złoty i dziesięć groszy za łąki. Do tego cztery sztuki przędzy. W sztuce miało być czterdzieści pasm po dwadzieścia nici, a len dawał zamek. Dwaj gospodarze nie mieli zwierząt do pracy, więc wszystko robili rękami. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Sołtysów było dawniej dwóch. Został Christian Pas. Co rok jechał dwa razy do Gdańska parą bydła, raz z miodem, raz z wełną. Trzy razy woził coś bliżej, najdalej na trzy mile. Piwo mógł robić na własną potrzebę. Drugą połowę sołectwa miała Urszula, wdowa po sołtysie Jakobie Scheicholtzu. Była zbyt biedna, żeby wypełniać obowiązki, i zgodziła się w ciągu roku ziemię sprzedać. Nowy sołtys miał dostać rok bez powinności. Kto nim został, nie wiemy. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![Hansfeldt w 1664 roku](assets/lus1664n.webp)
+
+Pierwsza strona opisu wsi w wydaniu z 1938 roku. W siódmym wierszu wolna sobota, na końcu wdowa Urszula. S. 466. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Włóki lemańskie trzymał Christian Helwigk. Jego ojciec Andrzej dostał je w 1618 roku od starościny Doroty Konarskiej. Helwigk i Okiński nic zamkowi nie oddawali. Musieli za to stawać na pospolite ruszenie, czyli iść na wojnę razem ze szlachtą powiatu. Z całej wsi zamek miał 55 złotych i 20 groszy. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ## 1700–1822 · Dzwon, który ma dwie daty
 
@@ -144,7 +158,7 @@ Narodowy Instytut Dziedzictwa datuje świątynię na **1753** i tak odczytuje r
 
 ### Siedem włók sołtyskich
 
-W lutym 1699 roku król potwierdził przywilej następcom Andrzeja Helwiga. Dotyczył pięciu łanów we wsi „Hansfeld”. [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm) W 1635 roku pola w tej wsi miał przejąć Rydgier Helwide. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183) Nazwiska są podobne, ale czy to jedna rodzina, nie wiemy.
+W lutym 1699 roku król potwierdził przywilej następcom Andrzeja Helwiga. Dotyczył pięciu łanów we wsi „Hansfeld”. Andrzej dostał je w 1618 roku, a w 1664 roku trzymał je jego syn Christian. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm) W 1635 roku pola w tej wsi miał przejąć Rydgier Helwide. [122](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=183) Nazwiska są podobne, ale czy to jedna rodzina, nie wiemy.
 
 W rejestrach królewskiej kancelarii zapisano też, kto miał dostać ziemię sołtysa. 24 grudnia 1765 roku siedem włók sołtyskich „we wsi Hansfeld” dostał Jędrzej Grudowski, czyli Andrzej. Były wolne po ostatnim prawnym posiadaczu. Siedem wolnych włók miał przy sołectwie już przywilej dla wsi. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -802,6 +816,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1617** — Kościół w Hansfelde w dekanacie czarneńskim. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
+**1618** — Dorota Konarska nadaje Andrzejowi Helwigkowi pięć włók lemańskich. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
 **1623** — Hansfelde w zeznaniach z procesów o czary. [201](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152)
 
 **1627** — Bitwa pod Czarnem w kwietniu. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77)
@@ -814,7 +830,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1646** — Starostwo hamersztyńskie przechodzi na Michała Karola Radziwiłła. [124](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
 
-**1664** — Folwark po potopie nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
+**1664** — Lustratorzy zastają pięciu gburów. Przed potopem było siedmiu. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Folwark według gminy nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
 **II 1699** — Następcy Andrzeja Helwiga mają potwierdzony przywilej na pięć łanów. [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0032.htm)
 
@@ -1895,6 +1911,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 211. [Fahrtenbuch der Allgemeinen Radfahrer-Union, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11809197?page=183) · DE  
    1896, s. 179, trasa 91 „Von Colberg nach Warschau”: Hammerstein, 4,1 km Hansfelde, 7,5 km Glashütte Bärenwalde, 8,6 km Barkenfelde, 13,2 km Schlochau. — Odczyt ze skanu · XII 2026
+
+212. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   Toruń 1938, s. 466–467, „Wieś Hansfeldt”. Lustracja dzierżawy hamersztyńskiej z 10 listopada 1664 roku. Rok krzyżackiego przywileju wydrukowano dwa razy jako 1301. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
