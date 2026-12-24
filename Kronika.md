@@ -354,6 +354,10 @@ Do szkoły w Hansfelde przypisano za to dwie kolonie, Groß i Klein Hasselberg
 
 Cegielnię z tego ogłoszenia da się wskazać na mapie. W tym samym 1874 roku teren mierzył Sztab Generalny. Na jego arkuszu podpis *Zgl.*, od *Ziegelei*, stoi przy rozstaju dróg na południowy wschód od wsi, a obok jest kilka małych budynków. W latach trzydziestych XX wieku cegielni już nie było. Mapa pokazuje w tym miejscu trzy doły z wodą, najpewniej po kopaniu gliny. [250](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#nadziejewo).
 
+![Cegielnia, a potem trzy doły](assets/cegielnia-1874.webp)
+
+Ten sam rozstaj za wsią. Z lewej mapa z pomiaru 1874 roku ze skrótem Zgl., z prawej mapa z lat trzydziestych. [250](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
+
 ![Ziemia pszenna, łąki i cegielnia](assets/sprzed5.jpg)
 
 Dodatek do Posener Zeitung, 9 lipca 1874. Na końcu pierwszej oferty słowa Ziegelei vorhanden. Dokument potwierdza zamiar sprzedaży. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
