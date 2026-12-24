@@ -152,7 +152,7 @@ W kościele jest rzecz starsza od niego samego. To antepedium z 1720 roku, ozdob
 
 ### Granica z Łożą
 
-W XVIII wieku trzeba było ustalić, gdzie kończą się królewskie grunty, a zaczyna sąsiednia Łoża. 5 lipca 1720 roku król wyznaczył komisję, która miała oddzielić od Łoży grunt królewskiego młyna „Frankenmil”. [169](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) 3 listopada 1722 roku wyznaczył następną. Miała wytyczyć granicę między królewskim „Hansfeld” w starostwie hamersztyńskim a Łożą, zapisaną jako „Losen”, i też zająć się gruntem przy młynie, tym razem zapisanym jako „Frankenmühl”. Łożę miał najpewniej podpułkownik królewski de Manteuffel Kiełpiński, bo jego nazwisko stoi przy tych dobrach. Wyniku prac komisji nie znamy. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
+W XVIII wieku trzeba było ustalić, gdzie kończą się królewskie grunty, a zaczyna sąsiednia [Łoża](https://adamzorib.github.io/loza/). 5 lipca 1720 roku król wyznaczył komisję, która miała oddzielić od Łoży grunt królewskiego młyna „Frankenmil”. [169](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0297.htm) 3 listopada 1722 roku wyznaczył następną. Miała wytyczyć granicę między królewskim „Hansfeld” w starostwie hamersztyńskim a Łożą, zapisaną jako „Losen”, i też zająć się gruntem przy młynie, tym razem zapisanym jako „Frankenmühl”. Łożę miał najpewniej podpułkownik królewski de Manteuffel Kiełpiński, bo jego nazwisko stoi przy tych dobrach. Wyniku prac komisji nie znamy. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
 ### Jak czytać drewniane ściany
 
@@ -178,7 +178,7 @@ Pół wieku później okolicę objechał arcybiskup Krzysztof Szembek. Wydał po
 
 W 1749 roku Nadziejewo, zapisane jako Hahnsfeld, było jedną z czterech filii Czarnego. Proboszczem był Marcin Kazimierz Dega. [240](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Przy budowie nowego kościoła wspomina się już księdza Marcina Teofila Brossa. Proboszcz zmienił się więc najpewniej w tych kilku latach.
 
-„Słownik geograficzny” z 1890 roku pomieszał tę wieś z drugim Hansfelde, pod Wałczem. Powierzchnia i liczba mieszkańców w tym haśle dotyczą tamtej wsi. Opis kościoła jest nasz, bo mowa w nim o filii Czarnego. Do filii w Nadziejewie autor zaliczył między innymi Wyczechy, Raciniewo i Łożę. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
+„Słownik geograficzny” z 1890 roku pomieszał tę wieś z drugim Hansfelde, pod Wałczem. Powierzchnia i liczba mieszkańców w tym haśle dotyczą tamtej wsi. Opis kościoła jest nasz, bo mowa w nim o filii Czarnego. Do filii w Nadziejewie autor zaliczył między innymi [Wyczechy](https://adamzorib.github.io/wyczechy/), [Raciniewo](https://adamzorib.github.io/raciniewo/) i Łożę. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
 
 ### Siedem włók sołtyskich
 
@@ -232,7 +232,7 @@ Kilka lat później wieś zmierzyli kartografowie. Na mapie z lat 1796–1802 wi
 
 Goldbeck, część opisowa, s. 77, punkt 5. Hansfelde w piątym wierszu. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
 
-W słowniku miejscowości Mützella z 1821 roku *Hannsfelde* jest już wsią szlachecką, należącą do dóbr zamkowych Hammerstein. Zapisano 200 mieszkańców. Parafia i poczta były w Czarnem. Tę samą okrągłą liczbę słownik podaje przy Sokolu, może więc być przybliżona. Osobno wymieniono *Hannsfelderbrück*, późniejszy Janowiec, z jednym domostwem i sześcioma mieszkańcami. Dymów wsi słownik nie podaje, dlatego nie da się go porównać z Goldbeckiem. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
+W słowniku miejscowości Mützella z 1821 roku *Hannsfelde* jest już wsią szlachecką, należącą do dóbr zamkowych Hammerstein. Zapisano 200 mieszkańców. Parafia i poczta były w Czarnem. Tę samą okrągłą liczbę słownik podaje przy [Sokolu](https://adamzorib.github.io/sokole/), może więc być przybliżona. Osobno wymieniono *Hannsfelderbrück*, późniejszy Janowiec, z jednym domostwem i sześcioma mieszkańcami. Dymów wsi słownik nie podaje, dlatego nie da się go porównać z Goldbeckiem. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up)
 
 ![Hannsfelde, 200 mieszkańców](assets/mutzell-h.webp)
 
@@ -426,7 +426,7 @@ Latem 1897 roku gazeta z Grudziądza zbierała pieniądze dla ofiar powodzi. 5 
 
 ## 1903–1939 · Telegram z Hansfelde
 
-Wiosną 1903 roku w jednej grupie absolwentów szczecineckiego gimnazjum znaleźli się urodzony w Domisławiu Hugo Nitz i Walter Dogs z Nadziejewa. Pierwszy wybrał filologię, drugi chemię. Przy nazwisku Waltera zapisano datę 24 maja 1881 roku, wyznanie ewangelickie i zajęcie ojca, właściciela majątku w Hansfelde. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
+Wiosną 1903 roku w jednej grupie absolwentów szczecineckiego gimnazjum znaleźli się urodzony w [Domisławiu](https://adamzorib.github.io/domislaw/) Hugo Nitz i Walter Dogs z Nadziejewa. Pierwszy wybrał filologię, drugi chemię. Przy nazwisku Waltera zapisano datę 24 maja 1881 roku, wyznanie ewangelickie i zajęcie ojca, właściciela majątku w Hansfelde. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20)
 
 ![Dwaj absolwenci z sąsiednich wsi](assets/perf20.jpg)
 
@@ -786,7 +786,7 @@ Dwa wpisy o Wronkowie oraz początek drogi z Nadziejewa do Sokola. W wykazie 
 
 ### Książki na miejscu
 
-A gdyby ktoś zapamiętał z dzieciństwa wyprawę do Nadziejewa po książkę? Jesienią 1989 roku miejscowa wypożyczalnia była jednym z czterech punktów bibliotecznych gminy. Pozostałe działały w Sierpowie, Krzemieniewie i Bińczu. W pobliskich Wyczechach czytelnicy mieli do dyspozycji filię, którą prowadziła Anna Strzałek. Gdzie dokładnie oddawało się książki w samym Nadziejewie, tego z gazety się nie dowiemy. [76](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
+A gdyby ktoś zapamiętał z dzieciństwa wyprawę do Nadziejewa po książkę? Jesienią 1989 roku miejscowa wypożyczalnia była jednym z czterech punktów bibliotecznych gminy. Pozostałe działały w [Sierpowie](https://adamzorib.github.io/sierpowo/), [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/) i [Bińczu](https://adamzorib.github.io/bincze/). W pobliskich Wyczechach czytelnicy mieli do dyspozycji filię, którą prowadziła Anna Strzałek. Gdzie dokładnie oddawało się książki w samym Nadziejewie, tego z gazety się nie dowiemy. [76](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
 
 Trzy lata wcześniej, zimą 1986 roku, takich punktów było w gminie siedem. Prowadzono je społecznie. Do każdego co miesiąc przywożono nowy zestaw dwustu książek. Nadziejewo obsługiwała filia w Wyczechach. Biblioteka nie miała własnego samochodu, więc za każdym razem musiała kogoś prosić o podwiezienie. [224](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
 
@@ -1383,7 +1383,7 @@ Między stacją a wsią Domisław kartograf zaznaczył czworobok zabudowań z 
 
 We wspólnym zapisie z 1591 roku występują obie wsie. Ponad cztery stulecia później Nadziejewo pojechało tu na turniej. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Sokole](https://adamzorib.github.io/sokole/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Łoża](https://adamzorib.github.io/loza/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Kijno](https://adamzorib.github.io/kijno/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Od szosy do torów
 
