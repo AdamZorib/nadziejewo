@@ -1329,6 +1329,8 @@ Fotografia dawnego głazu, podpisane zdjęcie klasy po 1945 roku, świadectwo sz
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#nadziejewo)
+
 Dotknij punktu na mapie, aby poznać jego związek z Nadziejewem. Możesz przełączać polskie i niemieckie podpisy.
 
 ### Nadziejewo (Hansfelde)
