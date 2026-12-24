@@ -352,6 +352,8 @@ Do szkoły w Hansfelde przypisano za to dwie kolonie, Groß i Klein Hasselberg
 
 9 lipca 1874 roku Posener Zeitung zamieściła ofertę sprzedaży sześciu majątków należących do dóbr Hammerstein. Listę otwiera Hansfelde. Na 1296 mórg składało się 500 mórg ciężkiej ziemi pod pszenicę, 666 ziemi średniej, 80 lżejszej, 30 łąk i 20 ogrodu. W dwóch ostatnich słowach opisu odnotowano cegielnię. Oferty do 27 lipca przyjmował Johannes Otzen. Ogłoszenie dotyczy majątku, nie całej wsi. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
 
+Cegielnię z tego ogłoszenia da się wskazać na mapie. W tym samym 1874 roku teren mierzył Sztab Generalny. Na jego arkuszu podpis *Zgl.*, od *Ziegelei*, stoi przy rozstaju dróg na południowy wschód od wsi, a obok jest kilka małych budynków. W latach trzydziestych XX wieku cegielni już nie było. Mapa pokazuje w tym miejscu trzy doły z wodą, najpewniej po kopaniu gliny. [250](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#nadziejewo).
+
 ![Ziemia pszenna, łąki i cegielnia](assets/sprzed5.jpg)
 
 Dodatek do Posener Zeitung, 9 lipca 1874. Na końcu pierwszej oferty słowa Ziegelei vorhanden. Dokument potwierdza zamiar sprzedaży. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
@@ -1011,6 +1013,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1874** — Ogłoszenie o sprzedaży majątku z cegielnią. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
 
 **1 X 1874** — Urodzenia, śluby i zgony z Nadziejewa zapisuje odtąd burmistrz Czarnego jako urzędnik stanu cywilnego. [245](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405)
+
+**1874** — Cegielnia przy rozstaju za wsią na mapie sztabowej. [250](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **1877** — Ewangelicy na stałe w parafii w Czarnem. [87](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
@@ -2163,6 +2167,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 249. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Czarne Północne](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
    Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+250. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
