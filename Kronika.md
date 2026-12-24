@@ -32,6 +32,8 @@ Gmina wspomina starszy dokument z 1351 roku na 70 włók. Dokumentu nie znamy. 
 
 Dzieje osadnictwa są starsze. W wykazie archeologicznym dla obrębu Nadziejewo figurują m.in. osada neolityczna 25-28/42, stanowisko kultury wielbarskiej z pierwszych wieków naszej ery 25-28/36 i osady wczesnośredniowieczne. Zachowany układ wsi tworzą dwie pierzeje zagród wokół wspólnego placu, czyli nawsia. Nie można z samego układu zabudowy wywieść ciągłości osady od pradziejów. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
+Przed Krzyżakami okolicą rządził najpewniej kasztelan ze Szczytna, urzędnik pomorskiego księcia. Mieszkało tu niewielu ludzi. Okolica należała do arcybiskupstwa gnieźnieńskiego, a w całej jego pomorskiej części stało wtedy tylko sześć kościołów. [246](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) O kasztelanach i ich grodzie opowiada strona [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+
 ### Ludzie, którzy znali granicę
 
 W opisie pogranicza księstwa słupskiego i komturstwa człuchowskiego obok rycerzy, rajców i mierniczego znaleźli się bartnicy z Nadziejewa i Wyczech. Zaprzysięgli przebieg granicy. Badacze datują niedatowany zapis na lata 1382–1405. [5](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=19)
@@ -2141,6 +2143,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 245. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) · DE  
    Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 5, nr 35, Hammerstein. — Odczyt ze skanu · XII 2026
+
+246. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
