@@ -704,6 +704,10 @@ Boisko, które zbudowali mieszkańcy Nadziejewa, było gotowe już przed wiosną
 
 Około 1966 roku mieszkańcy zbudowali też w czynie społecznym świetlicę. Miała salę telewizyjną i klubokawiarnię. Był to pierwszy taki budynek w całej gromadzie Wyczechy, wcześniejszy niż stadion w samych Wyczechach. Na 1969 rok zapowiadano w Nadziejewie wodociąg i łaźnię. Czy powstały wtedy, gazeta już nie podała. [218](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
 
+Woda przyszła niedługo potem. Pierwszą głęboką studnię dla wsi wywiercono w 1970 roku, drugą w 1976. Mają 120 i 119 metrów. Pod Nadziejewem trzeba było wiercić aż do piasków starszych niż epoka lodowa. [248](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
+
+Boisko widać na mapie ze stanem na 1986 rok. Leży przy szosie i jest obsadzone drzewami. Na wschód od wsi mapa pokazuje duże podwórze PGR z silosami i osadnikami, a na zachodzie bazę z podpisem OMT. To najpewniej ośrodek maszyn i traktorów. [249](https://www.geoportal.gov.pl/pl/dane/mapy/) [Drzewa wokół boiska rosną do dziś](https://adamzorib.github.io/czarne/rok-1986.html#nadziejewo).
+
 Jesienią 1971 roku prezes kółka rolniczego Józef Pietras opowiedział w gazecie, jak do wsi trafił lepszy jęczmień. Dwa lata wcześniej rolnicy poprosili agronoma o nowe odmiany. Załatwił ziarno siewne na około dwadzieścia hektarów i pokazał, jak nawozić. Pietras zebrał z dwóch hektarów około stu kwintali. [219](https://bibliotekacyfrowa.eu/Content/71270/PDF/77398-0001.pdf#page=3)
 
 Latem 1972 roku w świetlicy i Klubie Rolnika działał dzieciniec, czyli letnie przedszkole na czas prac polowych. Chodziło do niego piętnaścioro dzieci. Opiekowała się nimi Krystyna Kossobudzka. Śniadania dzieci przynosiły z domu, a obiady gotowały u siebie gospodynie z koła, któremu przewodniczyła Sabina Walas. Obiecany sprzęt jeszcze wtedy nie dotarł. [220](https://bibliotekacyfrowa.eu/Content/71955/PDF/77834.pdf#page=3)
@@ -1115,6 +1119,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1970** — PGR, gospodarstwa indywidualne i 437 mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
 **1970** — Rolnicy z Nadziejewa mają 333 hektary, ponad połowę ziemi gospodarzy z całej gromady Wyczechy. [244](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+**1970** — Pierwsza głęboka studnia dla wsi, 120 metrów. [248](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
 
 **29 IX 1971** — Uchwała o połączeniu gromad. [40](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
@@ -2151,6 +2157,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 247. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+248. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Rzeczenica (0162)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf) · PL  
+   Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
+
+249. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Czarne Północne](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
