@@ -342,7 +342,7 @@ Jacobson, s. 132. Hansfelde ma numer 113 i status Dorf. W kolejnych kolumnach 
 
 Jacobson, s. 133. Wiersz zaczyna się od Hansfelde jako obwodu szkolnego. Po polu z powierzchnią w morgach następują dane o budynkach. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
 
-Wśród 108 budynków wyodrębniono 41 mieszkalnych. Wieś liczyła 357 osób. Dwie widoczne rubryki wyznaniowe dają 268 ewangelików i 85 katolików, razem 353. Z tej tabeli nie dowiemy się, do jakiej wspólnoty należały pozostałe cztery osoby. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214)
+Wśród 108 budynków wyodrębniono 41 mieszkalnych. Wieś liczyła 357 osób. Dwie widoczne rubryki wyznaniowe dają 268 ewangelików i 85 katolików, razem 353. Z tej tabeli nie dowiemy się, do jakiej wspólnoty należały pozostałe cztery osoby. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) W grudniu 1867 roku spis naliczył 368 osób, a cztery lata później 416. [253](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 Osobne wiersze mają trzy miejsca, które po wojnie znalazły się w gromadzie Nadziejewo. W majątku Idashof, późniejszym Idaszowie, mieszkało 19 osób, a w folwarku Franzenshof, późniejszym Frankowie, 12. Razem miały 1894,47 morgi, czyli około 484 hektarów. W leśniczówce Hansfelderbrück, późniejszym Janowcu, mieszkało 13 osób. W każdym z tych miejsc był jeden dom, a wszyscy mieszkańcy byli ewangelikami. Należeli do obwodu szkolnego dóbr w Czarnem, nie do szkoły w Hansfelde. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
@@ -1222,7 +1222,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1773 | 210 | Liczba podana w opracowaniu Łukasza Sikorry. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) |
 | 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up) |
 | 1858 | 366 | Rok wydania książki adresowej. Dobra i wieś, bez leśniczówki. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
-| 1868 | 357 | Rok publikacji podręcznika, 41 budynków mieszkalnych. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
+| przed 1867 | 357 | 41 budynków mieszkalnych. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
+| 1867 | 368 | Spis powszechny. [253](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 416 | 47 domów. 231 osób urodziło się na miejscu. [253](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 421 | Spis 1 grudnia, 49 domów i 72 gospodarstwa. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 388 | Spis 1 grudnia. 303 ewangelików, 80 katolików, pięcioro Żydów. [213](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 405 | Spis 2 grudnia. 303 ewangelików, 98 katolików, czworo Żydów. [238](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
@@ -2184,6 +2186,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 252. [Wykazy oddziałów roboczych Stalagu II B](http://stalag2b.free.fr/leskommandos.htm) · FR  
    Dwa spisy z francuskiego archiwum w Caen i powojenna kartoteka angielska, zdjęcia na stronie o obozie. Oddział nr 836: raz Hansfelde, raz zakład Hansen w Pile. Odczyt ze zdjęć dokumentów. — Strona internetowa · XII 2026
+
+253. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 38 „Hansfelde”: 416 osób, 47 domów, 231 urodzonych na miejscu; w 1867 roku 368 osób. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
