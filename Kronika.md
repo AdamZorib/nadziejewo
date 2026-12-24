@@ -800,7 +800,7 @@ W centrum, na rozwidleniu dróg, gmina odnotowała dawny cmentarz katolicki z 
 
 W lipcu 1994 roku Głos Czarnego przedstawił Dariusza Kownackiego. Jego urząd pocztowy obsługiwał Wyczechy, Łożę, Domisław i Nadziejewo. W tej samej gazecie odnotowano spotkanie domu kultury z dziećmi z Nadziejewa 13 lipca. Wronkowo przechodziło wówczas inną zmianę. Według programu gminnego tamtejsze gospodarstwo państwowe zlikwidowano w 1994 roku. [45](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
-W lipcu 2000 roku na przetarg w Przechlewie wystawiono 34,5618 ha w obrębie Nadziejewo po zlikwidowanym PGR Wyczechy. Działkę 303/2 wyceniono na starcie na 70 850 zł. Ogłoszenie pozwala wskazać konkretny grunt, ale nie mówi, czy znalazł nabywcę. [46](https://bibliotekacyfrowa.eu/Content/32734/34349-0001.pdf#page=14)
+W lipcu 2000 roku na przetarg w [Przechlewie](https://adamzorib.github.io/przechlewo/) wystawiono 34,5618 ha w obrębie Nadziejewo po zlikwidowanym PGR Wyczechy. Działkę 303/2 wyceniono na starcie na 70 850 zł. Ogłoszenie pozwala wskazać konkretny grunt, ale nie mówi, czy znalazł nabywcę. [46](https://bibliotekacyfrowa.eu/Content/32734/34349-0001.pdf#page=14)
 
 ### Dziesięcioro dzieci do dziesiątego roku życia
 
