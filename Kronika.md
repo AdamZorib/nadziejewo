@@ -606,6 +606,8 @@ Ile ziemi mieli gospodarze? W 1939 roku było tu 55 gospodarstw rolnych. Osiemna
 
 W czasie wojny w niemieckich gospodarstwach Nadziejewa pracowali robotnicy przymusowi. Gmina podaje, że odzyskali wolność w 1945 roku. W pobliskim Czarnem działał niemiecki obóz jeniecki Stalag II B Hammerstein. Losy jeńców i cywilów wymagają odrębnych ustaleń. Nie znamy nazwisk ani statusu prawnego wszystkich osób skierowanych do pracy w samej wsi. [1](https://czarne.pl/solectwo-nadziejewo.html) [35](https://czarne.pl/obozy-jenieckie-w-czarnem.html)
 
+Jest jeden ślad, ale niepewny. Powojenna angielska kartoteka umieszcza w Hansfelde oddział roboczy jeńców numer 836. Dwa francuskie spisy dają jednak ten sam numer zakładowi Hansen w Pile, gdzie 272 jeńców pracowało przy samolotach. Najpewniej ktoś pomylił podobne nazwy. Dowodu na oddział jeńców w Nadziejewie więc nie mamy. [252](http://stalag2b.free.fr/leskommandos.htm) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
+
 ### Zmiana mieszkańców
 
 W 1945 roku i w kolejnych latach ucieczki i wysiedlenia Niemców oraz osiedlanie się polskich rodzin zmieniły wieś. Dla samego Nadziejewa w wykorzystanych materiałach brakuje imiennej listy pierwszych powojennych mieszkańców. Zachowało się za to świadectwo zmiany w parafii. W spisie proboszczów Czarnego przy ks. Franciszku Rissie widnieje data 26 lutego 1945 roku, a przy ks. Alojzym Körnerze lata 1945–1947. W 1947 roku pojawiają się księża Teodor Jankowiak i Edmund Malich. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
@@ -2179,6 +2181,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 251. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) · DE  
    Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Hansfelde: gospodarstwa według wielkości w 1939 roku. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
+
+252. [Wykazy oddziałów roboczych Stalagu II B](http://stalag2b.free.fr/leskommandos.htm) · FR  
+   Dwa spisy z francuskiego archiwum w Caen i powojenna kartoteka angielska, zdjęcia na stronie o obozie. Oddział nr 836: raz Hansfelde, raz zakład Hansen w Pile. Odczyt ze zdjęć dokumentów. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
