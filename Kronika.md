@@ -226,6 +226,8 @@ Część opisowa tej samej książki mówi co innego. Nadziejewo należy w niej 
 
 O ziemi wokół Czarnego Goldbeck pisze, że jest piaszczysta i zła. Wielu wieśniaków żyło więc z wypalania smoły i z bartnictwa. Zamiast uli mieli drzewa bartne w królewskim lesie. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
 
+Kilka lat później wieś zmierzyli kartografowie. Na mapie z lat 1796–1802 widać dwa długie rzędy zagród z kościołem bliżej południowo-wschodniego końca. Trakt z Czarnego do Człuchowa mija Nadziejewo od północy. Pagórek na południowy zachód od wsi nazywał się *Rehberg*, Sarnia Góra. [247](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Starą mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#nadziejewo).
+
 ![Dobra hrabiego Unruha](assets/gold77.webp)
 
 Goldbeck, część opisowa, s. 77, punkt 5. Hansfelde w piątym wierszu. [102](https://archive.org/details/10000859bsb/page/n223/mode/1up)
@@ -2146,6 +2148,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 246. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
+
+247. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
