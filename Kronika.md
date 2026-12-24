@@ -600,6 +600,8 @@ Arkusz 2368, wycinek w skali oryginału 1∶25 000. Na dole tor kolejowy. W at
 
 W zestawieniach administracyjnych dla 1933 roku widnieje 481 mieszkańców, a dla 1939 roku 492. Po rozwiązaniu prowincji Marchia Graniczna Poznańskie–Prusy Zachodnie w 1938 roku powiat człuchowski znalazł się w prowincji Pomorze. [30](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412)
 
+Ile ziemi mieli gospodarze? W 1939 roku było tu 55 gospodarstw rolnych. Osiemnaście miało mniej niż pięć hektarów, dwanaście od pięciu do dziesięciu, czternaście od dziesięciu do dwudziestu, a osiem od dwudziestu do stu. Trzy były większe niż sto hektarów. Liczby podaje książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. [251](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein)
+
 ## 1939–1989 · Praca przymusowa
 
 W czasie wojny w niemieckich gospodarstwach Nadziejewa pracowali robotnicy przymusowi. Gmina podaje, że odzyskali wolność w 1945 roku. W pobliskim Czarnem działał niemiecki obóz jeniecki Stalag II B Hammerstein. Losy jeńców i cywilów wymagają odrębnych ustaleń. Nie znamy nazwisk ani statusu prawnego wszystkich osób skierowanych do pracy w samej wsi. [1](https://czarne.pl/solectwo-nadziejewo.html) [35](https://czarne.pl/obozy-jenieckie-w-czarnem.html)
@@ -2174,6 +2176,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 250. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
    Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
+
+251. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/hammerstein) · DE  
+   Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Hansfelde: gospodarstwa według wielkości w 1939 roku. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
 
 ## O opracowaniu
 
