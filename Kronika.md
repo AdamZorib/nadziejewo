@@ -1002,6 +1002,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1874** — Ogłoszenie o sprzedaży majątku z cegielnią. [59](https://jbc.bj.uj.edu.pl/Content/660993/0164_NDIGCZAS040439_106756278.pdf?handler=pdf#page=5)
 
+**1 X 1874** — Urodzenia, śluby i zgony z Nadziejewa zapisuje odtąd burmistrz Czarnego jako urzędnik stanu cywilnego. [245](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405)
+
 **1877** — Ewangelicy na stałe w parafii w Czarnem. [87](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
 **1885** — 421 mieszkańców i 72 gospodarstwa domowe. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -1306,6 +1308,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 ### Gdzie szukać śladów rodziny?
 
 W niemieckich wykazach szukaj zestawu *Hansfelde, Kreis Schlochau, Hammerstein*. Wieś podlegała urzędowi stanu cywilnego w Czarnem. W spisie z 1910 roku do Czarnego prowadzi też rubryka parafii ewangelickiej. Przy katolickiej wydrukowano samo Hansfelde, ale kościół był filią i własnych ksiąg nie prowadził. Katolickich wpisów szukaj więc w księgach Czarnego. [18](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) Dla wcześniejszych wieków uwzględnij pisownie Hannusfelde, Hanusfeld i Hanszweldt. [19](https://westpreussen.de/pages/forschungshilfen/ortsverzeichnis/details.php?ID=2412) [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331)
+
+Urząd stanu cywilnego działał od 1 października 1874 roku. Nadziejewo od początku przypisano do Czarnego. Miał tam powstać osobny okręg dla wsi, numer 35, ale tymczasem połączono go z miejskim. Akta prowadził więc burmistrz. [245](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) Gdzie są dziś najstarsze księgi, trzeba pytać w archiwum w Słupsku.
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
@@ -2132,6 +2136,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 244. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 74 i 172: gromada Wyczechy, kółka rolnicze. — Odczyt ze skanu · XII 2026
+
+245. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) · DE  
+   Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 5, nr 35, Hammerstein. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
