@@ -162,11 +162,19 @@ Fot. Andrzej Remus, 28 maja 2011 r., Wikimedia Commons, [CC BY-SA 3.0 PL](https:
 
 Narodowy Instytut Dziedzictwa datuje świątynię na **1753** i tak odczytuje rok na chorągiewce. Diecezja podaje również dzień poświęcenia, **17 listopada 1754 roku**. Gminna historia przypisuje odbudowę wsparciu ks. Marcina Teofila Brossa i podaje rok 1755. Ten sam rok przypisuje dzwonowi, który w karcie NID ma datę 1775. Tę ostatnią różnicę mogłaby rozstrzygnąć czytelna fotografia inskrypcji na spiżu. [9](https://zabytek.pl/pl/obiekty/nadziejewo-kosciol-fil-pw-sw-andrzeja-apostola) [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
 
+Z Nadziejewem połączono kiedyś cudowną figurę. W 1921 roku wydano w Warszawie katalog wystawy dawnych drzeworytów ludowych. Pod numerem szóstym jest Matka Boska z drugiej połowy XVIII wieku. Autor, Jerzy Kieszkowski, podał jej wzór: „Cudowna statua M. B. z Hansfelde (powiat człuchowski, Prusy zachodnie)”. [243](https://polona.pl/preview/cc5ffe7b-59ed-4e17-85ed-12df55cde9cc) Innej wiadomości o takiej figurze nie mamy.
+
+Napis na drzeworycie brzmi jednak „S. Maria Hanswicka”. Lepiej pasuje do Hanswijk w mieście Mechelen, w dzisiejszej Belgii. Jest tam znane miejsce pielgrzymek z dawną figurą Maryi. [242](https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Hanswijk) Autor katalogu najpewniej pomylił dwie podobne nazwy. To nasz wniosek.
+
 ### Kościół, który chylił się ku ruinie
 
 Przed dzisiejszym kościołem stał we wsi starszy. W 1695 roku obejrzał go wizytator Jezierski, czyli wysłannik władz kościelnych. Zapisał po łacinie „ruinam spirans”, co można oddać słowami „grozi ruiną”. Była to filia parafii w Czarnem. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
 
 Do proboszcza należały we wsi cztery włóki, czyli mniej więcej siedemdziesiąt hektarów. Trzy oddał w dzierżawę za 42 złote, pięć gęsi i cztery kury rocznie. Czwartą uprawiał sam. Dwie morgi miał też sam kościół i te dzierżawiła wieś. Gospodarze dawali proboszczowi po dwa korce żyta, razem szesnaście. Wychodzi z tego ośmiu płacących. Za puste pola starosta dokładał sześć korców żyta i tyle samo owsa. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
+
+Pół wieku później okolicę objechał arcybiskup Krzysztof Szembek. Wydał potem dekret dla całego archidiakonatu kamieńskiego. Kościoły zbyt stare, zbudowane jak proste chaty, kazał przerobić albo rozebrać i postawić od nowa, z pomocą dobrego rzemieślnika. [240](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Nadziejewa z nazwy nie wymienił. W 1753 roku stanął tu jednak nowy kościół. Czy to skutek dekretu, źródła nie mówią.
+
+W 1749 roku Nadziejewo, zapisane jako Hahnsfeld, było jedną z czterech filii Czarnego. Proboszczem był Marcin Kazimierz Dega. [240](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Przy budowie nowego kościoła wspomina się już księdza Marcina Teofila Brossa. Proboszcz zmienił się więc najpewniej w tych kilku latach.
 
 „Słownik geograficzny” z 1890 roku pomieszał tę wieś z drugim Hansfelde, pod Wałczem. Powierzchnia i liczba mieszkańców w tym haśle dotyczą tamtej wsi. Opis kościoła jest nasz, bo mowa w nim o filii Czarnego. Do filii w Nadziejewie autor zaliczył między innymi Wyczechy, Raciniewo i Łożę. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
 
@@ -608,6 +616,8 @@ Plan warto odszukać i sprawdzić, czy podpisano na nim domy nazwiskami. Tego w
 
 Przejściową nazwę Stary Dwór odnotowuje także słownik nazw miejscowych. Samorząd podaje 1 listopada 1946 roku jako początek urzędowego użycia nazwy Nadziejewo. Dwa odnalezione druki z 1947 roku potwierdzają jej użycie wiosną i ogólnokrajowe rozporządzenie latem. Nie rozstrzygają, kiedy po raz pierwszy pojawiła się na miejscu. [3](https://rcin.org.pl/ijp/Content/242334/NMPol7.pdf#page=331) [1](https://czarne.pl/solectwo-nadziejewo.html) [36](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [37](https://monitorpolski.gov.pl/M1947111000001.pdf#page=5)
 
+Dawnej polskiej nazwy nie było do czego przywrócić. Skorowidz do polskiej mapy wojskowej z 1920 roku ma przy Hansfelde puste miejsce. Autorzy zostawiali je tam, gdzie polskiej nazwy nie znaleźli albo jej nie było. [241](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
+
 ![Wiersz 31 w wykazie powiatowym](assets/nazwa47.webp)
 
 Na s. 251 Szczecińskiego Dziennika Wojewódzkiego, blisko dolnej krawędzi, zestawiono Nadziejewo z Hansfelde. [36](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
@@ -667,6 +677,8 @@ Po 1991 roku parafianie wyremontowali dzwonnicę w Nadziejewie. Wymieniono też 
 6 października 1969 roku odbiorcy energii w Nadziejewie mogli przeczytać o planowanej na następny dzień przerwie od siódmej do piętnastej. Ten sam komunikat obejmował m.in. zabudowania przy stacji Domisław i gospodarstwo w Sokolu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
 Gminny opis dla 1970 roku podaje 437 mieszkańców, 717 ha w posiadaniu PGR i 333 ha w rękach indywidualnych rolników. W latach siedemdziesiątych działały szkoła, kółko rolnicze, koło Związku Młodzieży Wiejskiej oraz Ludowy Zespół Sportowy. Mieszkańcy z pomocą władz wybudowali stadion. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+Na tle sąsiadów Nadziejewo było wsią rolników. We wszystkich wsiach gromady Wyczechy gospodarze uprawiali w 1970 roku 649 hektarów, z tego 333 w Nadziejewie, czyli ponad połowę. Na całą gromadę działało jedno kółko rolnicze. [244](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Było to najpewniej kółko z Nadziejewa. Rok później gazeta rozmawiała z jego prezesem. O ziemi rocznik pisze tak: 151 hektarów klasy III, 538 klasy IV, a 361 najsłabszej, V i VI. [244](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 Spis dróg zakładowych według stanu z końca 1966 roku wymienia PGR Nadziejewo i PGR Idaszewo. Oboma dojazdami zarządzał PGR Idaszewo. To najpewniej dawny Idaszów, czyli Wronkowo. Urzędowo zmieniono tę nazwę już w 1950 roku, ale stara, jak widać, trzymała się dłużej. W spisie z końca 1971 roku jest już PGR Wronkowo. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [131](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
@@ -914,6 +926,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 XI 1722** — Komisja ma wytyczyć granicę między Nadziejewem a Łożą. [168](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
+**1749** — Kościół w Nadziejewie jest jedną z czterech filii parafii w Czarnem. [240](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+
 **1753–1754** — Budowa i poświęcenie dzisiejszego kościoła. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
 
 **24 XII 1765** — Jędrzej Grudowski dostaje siedem włók sołtyskich. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm)
@@ -1093,6 +1107,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 X 1969** — Zapowiedź przerwy w dostawie prądu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
 **1970** — PGR, gospodarstwa indywidualne i 437 mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html)
+
+**1970** — Rolnicy z Nadziejewa mają 333 hektary, ponad połowę ziemi gospodarzy z całej gromady Wyczechy. [244](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **29 IX 1971** — Uchwała o połączeniu gromad. [40](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
@@ -2101,6 +2117,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 239. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
    Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Hansfeld, 8 łanów. — Odczyt ze skanu · XII 2026
+
+240. [Georg Schwengel, Ad historiam ecclesiasticam Pomeraniae apparatus pauper](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) · PL  
+   Wyd. Toruń 1912–1915, po łacinie. S. 468–469: filie Czarnego w 1749 roku. S. 471–478: dekret arcybiskupa Krzysztofa Szembeka dla archidiakonatu kamieńskiego. — Odczyt ze skanu · XII 2026
+
+241. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 119. Przy Hansfelde w powiecie człuchowskim rubryka z polską nazwą jest pusta. — Odczyt ze skanu · XII 2026
+
+242. [Basilica of Our Lady of Hanswijk](https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Hanswijk) · DE  
+   Wikipedia, po angielsku. Bazylika w Mechelen, dawna nazwa miejsca „Hanswijck”, figura koronowana w 1876 roku. — Odczyt ze skanu · XII 2026
+
+243. [Zwięzły katalog wystawy dawnych drzeworytów ludowych zebranych i wydanych przez Zygmunta Łazarskiego](https://polona.pl/preview/cc5ffe7b-59ed-4e17-85ed-12df55cde9cc) · PL  
+   Tekst Jerzy Kieszkowski, Warszawa 1921, s. 22, nr 6: „N. P. Marja z Hansfelde”, napis „S. Maria Hanswicka”. — Odczyt ze skanu · XII 2026
+
+244. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 74 i 172: gromada Wyczechy, kółka rolnicze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
