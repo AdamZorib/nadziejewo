@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 ## 1374–1699 · Sołtys z poprawionym nazwiskiem
 
-28 października 1374 roku, w święto apostołów Szymona i Judy, zakon krzyżacki wystawił w Człuchowie dokument dla Nadziejewa. Znamy go z wydania, które w 1921 roku przygotował ksiądz Paul Panske. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+28 października 1374 roku, w święto apostołów Szymona i Judy, zakon krzyżacki wystawił w [Człuchowie](https://adamzorib.github.io/czluchow/) dokument dla Nadziejewa. Znamy go z wydania, które w 1921 roku przygotował ksiądz Paul Panske. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 > **W tej kronice**Dwie litery D w szkolnym wykazie z DebrznaW którym młynie mieszkał dziadek?Sianokosy w 1987 roku i sołtys Zdzisław KoziołJanowiec w granicach sołectwa
 
