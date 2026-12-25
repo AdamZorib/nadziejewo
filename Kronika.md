@@ -1156,9 +1156,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1989** — Zapowiedź pokazu wideo dla dzieci. [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
 
-**X 1989** — Biblioteka wymienia punkt wypożyczania w Nadziejewie. [76](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
-
 **30 IV 1989** — Turniej piłki, przegląd zespołów z gminy i zabawa na stadionie. [225](https://bibliotekacyfrowa.eu/Content/3979/Image001.pdf#page=7)
+
+**X 1989** — Biblioteka wymienia punkt wypożyczania w Nadziejewie. [76](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
 
 **1992** — Inwentaryzacja cmentarza przy szosie. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
 
@@ -1182,9 +1182,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2005** — Trzecie z rzędu zwycięstwo Nadziejewa w turnieju wsi. [227](https://bibliotekacyfrowa.eu/Content/81957/89192.pdf#page=9)
 
-**VIII 2006** — Z Kanady przychodzi prośba o zdjęcia wsi. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
-
 **III 2006** — Najstarsze koło gospodyń w gminie liczy 23 kobiety z trzech pokoleń. [228](https://bibliotekacyfrowa.eu/Content/81573/89218.pdf#page=6)
+
+**VIII 2006** — Z Kanady przychodzi prośba o zdjęcia wsi. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
 **21 XI 2007** — W statucie sołectwa wymieniono pięć miejscowości. [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
 
