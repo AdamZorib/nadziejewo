@@ -366,6 +366,8 @@ Dodatek do Posener Zeitung, 9 lipca 1874. Na końcu pierwszej oferty słowa Zieg
 
 ### Od 1877 roku na stałe w parafii
 
+W 1850 roku szkoła służyła też za miejsce modlitwy. Co dwa tygodnie i w święta rano nauczyciel prowadził w niej nabożeństwo dla ewangelików. Wieś należała do parafii w Czarnem. [197](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177)
+
 W Nadziejewie stał katolicki kościół, choć większość mieszkańców była ewangelikami. Dokument z 15 września 1877 roku, podpisany w Królewcu już 3 sierpnia, przypisał ich na stałe do ewangelickiej parafii w Czarnem. Razem z nimi trafili tam mieszkańcy między innymi Falkenwalde, Idashof i Franzenshof. Wcześniej część wymienionych miejscowości, na mocy decyzji z 12 listopada 1816 roku, należała do kościoła w Czarnem gościnnie, a część nie miała przydziału. Do której grupy zaliczało się Hansfelde, dokument nie mówi. Wykaz z 1868 roku podaje już Czarne jako jego parafię ewangelicką. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) [87](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
 ### Pierwszego grudnia 1885
@@ -524,7 +526,7 @@ Dnia, w którym włączono tu prąd, nie znamy. Plan nie mówi też, czy docier
 
 ### Trzy razy na nowe miejsce
 
-W poniedziałek 9 września 1912 roku na polach między Uniechowem a Czarnem ćwiczyło wojsko. Był z nim następca tronu Wilhelm. O drugiej po południu trąbka wezwała oficerów pod Nadziejewo, żeby omówić ćwiczebną bitwę.
+W poniedziałek 9 września 1912 roku na polach między Uniechowem a Czarnem ćwiczyło wojsko. Był z nim następca tronu Wilhelm. O drugiej po południu trąbka wezwała oficerów pod Nadziejewo, żeby omówić ćwiczebną bitwę. [255](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_214_166712/page/n1)
 
 Chciało to zobaczyć mnóstwo ludzi. Stało tam pełno wozów. Przyszli gimnastycy oraz dzieci ze szkół w Czarnem i okolicznych wsiach. Trzy razy musieli zmieniać miejsce, żeby zobaczyć księcia. Oficerowie czekali, aż umilkną okrzyki. Był zimny, wietrzny dzień, ale nie padało. Potem Wilhelm odjechał konno, a dalej automobilem przez Czarne. [255](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_214_166712/page/n1)
 
@@ -545,6 +547,8 @@ Przy Schülkem dopisano *Erbhofbauer*. Tak nazywano gospodarza zagrody, której 
 ### Dwa spisy, różne granice
 
 W 1910 roku w Nadziejewie spisano 155 mężczyzn i 179 kobiet, łącznie 334 osoby. W rubryce mieszkańców o niemieckim języku ojczystym widnieje również 334. Język zadeklarowany na użytek spisu nie wystarcza do ustalenia narodowości każdej rodziny. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+Ten sam spis podaje przy każdej wsi parafię. Do katolickiej parafii Hansfelde wpisano nie tylko Nadziejewo, lecz także Raciniewo, Wyczechy, Breńsk i dwór w Łoży. [28](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Kościół w Nadziejewie był jednak filią Czarnego i nie miał własnych ksiąg. Chrztów i ślubów katolików z tych miejscowości trzeba więc szukać w Czarnem.
 
 ![Numer 38 w powiecie Schlochau](assets/l62.jpg)
 
@@ -846,11 +850,17 @@ W 2005 roku turniej rozegrano podczas dożynek w Czarnem. Stanęło siedem druż
 
 We wrześniu 2006 roku pisano o dożynkach samego sołectwa. Rano była msza, po południu biesiada w świetlicy. Przyszli prawie wszyscy mieszkańcy i bawili się do północy. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81634)
 
+Jesienią 2008 roku gazeta upomniała się o ścieżkę rowerową z [Wyczech](https://adamzorib.github.io/wyczechy/) do Czarnego. To siedem kilometrów. Szosą jeździli na rowerach także mieszkańcy Nadziejewa i Wronkowa, do pracy, na zakupy i do urzędu. Burmistrz odpowiedział, że najpierw trzeba zrobić drogi w gminie. [279](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
+
 W 2009 roku Nadziejewo miało drużynę piłkarską. Wiosną grała w lidze powiatowej. [270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82351) Drużyna Związku Młodzieży Wiejskiej z Nadziejewa występowała też w halowej lidze w Czarnem. [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
+
+11 września 2010 roku Wyczechy świętowały 650 lat i gościły dwunasty turniej wsi. Stanęło dziewięć drużyn. Wygrało [Kijno](https://adamzorib.github.io/kijno/) przed Domisławiem. Trzecie miejsce zajęły razem Nadziejewo i Sokole. [278](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
 ### Janowiec zostaje w wykazie
 
 We wrześniu 2001 roku „Dziennik Człuchowski” zaliczył Nadziejewo i Wyczechy do wsi całkowicie skanalizowanych. To ocena podana w relacji z gminy. Osobną sprawą są daty przyłączenia poszczególnych domów i to, jak daleko poza zwartą zabudowę sięgała wówczas sieć. [77](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
+
+W 2010 roku Nadziejewo znów było na liście. Gmina ogłosiła wtedy budowę 27,69 kilometra kanalizacji dla siedmiu wsi, od Bińcza po Krzemieniewo, z oczyszczalnią w Wyczechach. Prace miały się skończyć we wrześniu 2011 roku. [280](https://bibliotekacyfrowa.eu/Content/82619/89614.pdf#page=9) Najpewniej chodziło o domy i osady, do których sieć jeszcze nie doszła. W lipcu 2010 roku nie miały jej Grabowiec i Wronkowo. [234](https://bibliotekacyfrowa.eu/Content/82636/89807.pdf#page=6)
 
 W statucie uchwalonym w listopadzie 2007 roku obok Nadziejewa znajdziemy Grabowiec, Wierzbnik, Wronkowo i Janowiec. Połóżmy obok siebie oba wykazy, z 1948 i 2007 roku. Z leśniczówek wymienionych tuż po wojnie powtarza się Janowiec. Wierzbnik i Wronkowo to dawne Frankowo i Idaszów z wykazu z 1948 roku. [114](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n2/mode/1up) Dzisiejszy czytelnik może w ten sposób prześledzić losy nazwy przez prawie sześćdziesiąt lat, choć zmieniły się zarówno sąsiednie pozycje w spisie, jak i zadania wiejskich władz. [67](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
 
@@ -980,7 +990,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1646** — Starostwo hamersztyńskie przechodzi na Michała Karola Radziwiłła. [124](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
 
-**1664** — Lustratorzy zastają pięciu gburów. Przed potopem było siedmiu. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Folwark według gminy nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
+**10 XI 1664** — Lustratorzy zastają pięciu gburów. Przed potopem było siedmiu. [212](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Folwark według gminy nadal nieodbudowany. [1](https://czarne.pl/solectwo-nadziejewo.html)
 
 **1695** — Wizytator zapisuje, że kościół w Hansfelde grozi ruiną. [216](https://archive.org/details/slownik-11/page/269/mode/1up)
 
@@ -1178,11 +1188,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 I 1960** — Urząd stanu cywilnego dla gromady w Czarnem. [181](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
-**1960** — Wpis do rejestru zabytków. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
+**5 IV 1960** — Wpis do rejestru zabytków. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [127](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up)
 
-**31 XII 1966** — Wronkowo w spisie dróg jeszcze jako PGR Idaszewo. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
+**ok. 1966** — Mieszkańcy budują świetlicę z salą telewizyjną i klubokawiarnią. [218](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
 
-**ok. 1966** — Mieszkańcy budują świetlicę z salą telewizyjną i klubokawiarnią. [218](https://bibliotekacyfrowa.eu/Content/68708/73440-0001.pdf#page=3)
+**31 XII 1966** — Wronkowo w spisie dróg jeszcze jako PGR Idaszewo. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
 **IV 1967** — LZS Nadziejewo drugi w kraju w konkursie na społeczną budowę boisk na wsi. [217](https://bibliotekacyfrowa.eu/Content/66458/PDF/72620.pdf#page=8)
 
@@ -1206,17 +1216,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1985** — Gospodynie z Nadziejewa śpiewają w zespole „Pomorzanki”. [223](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
 
-**1986** — Stoisko gospodyń na dożynkach w Bińczu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
-
 **II 1986** — Wiadomość o zebraniu kółka rolniczego. [71](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8)
+
+**IX 1986** — Stoisko gospodyń na dożynkach w Bińczu. [42](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
 **9 VI 1987** — Rozmowa z sołtysem nad rowem w czasie sianokosów. [72](https://bibliotekacyfrowa.eu/Content/6273/Image001.pdf#page=8)
 
 **11 VII 1988** — Dwie trasy przez Wronkowo w wykazie dróg. [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
-**1989** — Zapowiedź pokazu wideo dla dzieci. [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
+**30 IV 1989** — Turniej piłki, przegląd zespołów z gminy i zabawa na stadionie. [225](https://bibliotekacyfrowa.eu/Content/3979/Image001.pdf#page=7)
 
-**30 IV 1989** — Turniej piłki, przegląd zespołów z gminy i zabawa na stadionie. [225](https://bibliotekacyfrowa.eu/Content/3979/Image001.pdf#page=7)
+**31 V 1989** — Zapowiedź pokazu wideo dla dzieci. [44](https://bibliotekacyfrowa.eu/Content/4005/Image001.pdf#page=7)
 
 **X 1989** — Biblioteka wymienia punkt wypożyczania w Nadziejewie. [76](https://bibliotekacyfrowa.eu/Content/4403/Image0001.pdf#page=11)
 
@@ -1252,11 +1262,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2007** — Fermy w Nadziejewie i Wronkowie należą do firmy Wąsikowskich, która kończy czterdzieści lat. [229](https://bibliotekacyfrowa.eu/Content/82264/89388.pdf#page=7)
 
+**17 X 2008** — Gazeta upomina się o ścieżkę rowerową do Czarnego. [279](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
+
 **VII 2009** — Składowisko w Nadziejewie wśród piętnastu, które gminy chcą zamienić w las albo łąkę. [271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416)
 
 **XII 2009** — Plany budowy trzech wiatraków koło Grabowca i Nadziejewa. [232](https://bibliotekacyfrowa.eu/Content/82471/89601.pdf#page=6)
 
+**III 2010** — Gmina ogłasza budowę kanalizacji, także dla Nadziejewa. [280](https://bibliotekacyfrowa.eu/Content/82619/89614.pdf#page=9)
+
 **VII 2010** — Pierwszy fundusz sołecki. Wieś buduje za niego plac zabaw. [234](https://bibliotekacyfrowa.eu/Content/82636/89807.pdf#page=6)
+
+**11 IX 2010** — Trzecie miejsce w turnieju wsi, razem z Sokolem. [278](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
 **31 III 2011** — Spis powszechny: 316 osób, najpewniej z pobliskimi osadami. [154](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
@@ -1407,8 +1423,6 @@ W wykazie katolickich metryk z Czarnego są księgi chrztów, ślubów i pogrz
 Z księgami ewangelickimi jest gorzej. Według serwisu Westpreussen.de starsze spłonęły w 1755 roku, a późniejsze prawdopodobnie przepadły w czasie drugiej wojny światowej. [98](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=613)
 
 Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Wyczechy, do której należało Nadziejewo, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi miały być wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [181](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Wyczechy. [183](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
-
-W 1850 roku szkoła służyła też za miejsce modlitwy. Co dwa tygodnie i w święta rano nauczyciel prowadził w niej nabożeństwo dla ewangelików. Wieś należała do parafii w Czarnem. [197](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177)
 
 W Pile są trzy tropy do historii szkolnej. W zespole 55/907/0, w serii 2.1.2.5, znajdziesz teczki 5572 o szkole w latach 1844–1878, 5573 o budynkach z lat 1884–1930 i 5574 o organizacji nauki i nauczycielach z lat 1850–1927. W sieci sprawdzono opisy. Zawartość teczek wymaga odrębnej kwerendy. [20](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486208&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -2326,6 +2340,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 277. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
    S. 2, wiersz „Nadziejewo”: wykaz robót i zaawansowanie finansowe. — Odczyt dokumentu · XII 2026
+
+278. [„Dziennik Człuchowski”, Chleb już podzielony](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8) · PL  
+   17 IX 2010, nr 37, s. 8. Dożynki w gminach powiatu, turniej wsi w Wyczechach. — Odczyt ze skanu · XII 2026
+
+279. [„Dziennik Człuchowski”, Rowerzyści na ścieżkę jeszcze poczekają](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581) · PL  
+   17 X 2008, s. 6. O drodze z Wyczech do Czarnego. — Tekst rozpoznany maszynowo · XII 2026
+
+280. [„Dziennik Człuchowski”, Gmina Czarne realizuje projekt](https://bibliotekacyfrowa.eu/Content/82619/89614.pdf#page=9) · PL  
+   26 III 2010, s. 9. Płatne ogłoszenie gminy o kanalizacji: zakres, koszt i terminy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
