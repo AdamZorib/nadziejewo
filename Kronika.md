@@ -1287,7 +1287,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1772 | 168 | Policzone przez Georga Dabinnusa z odpisów katastru. [195](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141) |
 | 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up) |
 | 1858 | 366 | Rok wydania książki adresowej. Dobra i wieś, bez leśniczówki. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
-| przed 1867 | 357 | 41 budynków mieszkalnych. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
+| 1864 | 357 | 41 budynków mieszkalnych. Druk z 1868 roku, liczby ze spisu z 3 grudnia 1864 roku. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
 | 1867 | 368 | Spis powszechny. [253](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 416 | 47 domów. 231 osób urodziło się na miejscu. [253](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 421 | Spis 1 grudnia, 49 domów i 72 gospodarstwa. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
