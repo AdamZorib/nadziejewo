@@ -728,6 +728,8 @@ Po 1991 roku parafianie wyremontowali dzwonnicę w Nadziejewie. Wymieniono też 
 
 ### Dwie formy gospodarowania
 
+W maju 1969 roku gazeta wydrukowała list rolniczki z Nadziejewa. Długo starała się oddać państwu gospodarstwo w zamian za rentę. Na początku tego roku usłyszała, że rentę dostanie, jeśli wyprowadzi się z domu. „Nie mam przecież do kogo pójść”, napisała. Godziła się nawet na najniższą rentę, byle zostać u siebie. Udało się. Państwo wzięło 10 hektarów, a dom i budynki gospodarcze jej zostawiono. Gazeta wyjaśniła, dlaczego było to możliwe. Ziemia leżała między polami pegeeru, a pegeer nie potrzebował budynków. [282](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69845)
+
 6 października 1969 roku odbiorcy energii w Nadziejewie mogli przeczytać o planowanej na następny dzień przerwie od siódmej do piętnastej. Ten sam komunikat obejmował m.in. zabudowania przy stacji Domisław i gospodarstwo w Sokolu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
 Gminny opis dla 1970 roku podaje 437 mieszkańców, 717 ha w posiadaniu PGR i 333 ha w rękach indywidualnych rolników. W latach siedemdziesiątych działały szkoła, kółko rolnicze, koło Związku Młodzieży Wiejskiej oraz Ludowy Zespół Sportowy. Mieszkańcy z pomocą władz wybudowali stadion. [1](https://czarne.pl/solectwo-nadziejewo.html)
@@ -1201,6 +1203,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 XII 1966** — Wronkowo w spisie dróg jeszcze jako PGR Idaszewo. [129](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
 **IV 1967** — LZS Nadziejewo drugi w kraju w konkursie na społeczną budowę boisk na wsi. [217](https://bibliotekacyfrowa.eu/Content/66458/PDF/72620.pdf#page=8)
+
+**8 V 1969** — Gazeta drukuje list rolniczki, która chce oddać ziemię za rentę i zostać w swoim domu. [282](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69845)
 
 **6 X 1969** — Zapowiedź przerwy w dostawie prądu. [39](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
@@ -2360,6 +2364,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 281. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) · PL  
    S. 4: „Pogoń za dokumentami”, rozmowa z mieszkańcem Nadziejewa, który w 1941 roku został wywieziony na roboty. — Tekst rozpoznany maszynowo · XII 2026
+
+282. [„Głos Słupski”, list z Nadziejewa o rencie za ziemię](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69845) · PL  
+   8 V 1969, nr 114 (5157), s. 3. W artykule o starych rolnikach, którzy oddają gospodarstwa państwu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
