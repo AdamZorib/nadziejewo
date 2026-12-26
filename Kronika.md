@@ -486,7 +486,9 @@ Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Walte
 
 ### Dwaj gospodarze w jednym urzędzie
 
-Latem 1885 roku Viehstaedt, właściciel majątku w Hansfelde, został przełożonym okręgu Hammerstein. Taki *Amtsvorsteher* odpowiadał za porządek w okolicznych wsiach i majątkach. Jego zastępcą był Nankowitz, zarządca dóbr w Czarnem. [202](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1036) W lipcu 1891 roku dziennik urzędowy ogłosił, że po upływie kadencji Viehstaedt objął ten urząd znowu. W czerwcu 1896 roku zastępcą przełożonego mianowano Dogsa, też z Hansfelde. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
+W kwietniu 1875 roku berlińska gazeta podała zaręczyny właściciela dóbr G. Viehstaedta z Hansfelde z Marie Biensfeldt z Tylży, miasta nad Niemnem. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2OUSYU25WZ7EO2QUVWHNSL4MCM45Y6KR?issuepage=4)
+
+Latem 1885 roku Viehstaedt, właściciel majątku w Hansfelde, został przełożonym okręgu Hammerstein. Taki *Amtsvorsteher* odpowiadał za porządek w okolicznych wsiach i majątkach. Jego zastępcą był Nankowitz, zarządca dóbr w Czarnem. [202](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1036) W lipcu 1891 roku dziennik urzędowy ogłosił, że po upływie kadencji Viehstaedt objął ten urząd znowu. W czerwcu 1896 roku zastępcą przełożonego mianowano Dogsa, też z Hansfelde. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up)
 
 Obaj gospodarze prowadzili też koło rolnicze. Na początku 1889 roku towarzystwo rolnicze z Człuchowa podzieliło powiat na dziesięć kół, które miały razem kupować ziarno siewne i nawozy sztuczne. Jedno objęło dobra w Czarnem, Nadziejewo i Sokole. Przewodniczył mu Viehstaedt, a zastępował go Dogs. [236](https://bibliotekacyfrowa.eu/Content/84926/91880.pdf#page=2)
 
@@ -494,7 +496,11 @@ Obaj gospodarze prowadzili też koło rolnicze. Na początku 1889 roku towarzyst
 
 Rolnicy z okolicy mieli wtedy własne koło towarzystwa rolniczego z Człuchowa. Latem 1890 roku towarzystwo postanowiło kupić dla koła Hansfelde maszynę do czyszczenia ziarna. Wał pierścieniowy, do ugniatania roli, koło miało dostać później. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_162_232205/page/n2/mode/1up)
 
+Gospodarze z Hansfelde mieli dawne prawo zabierać z lasu pod Czarnem ściółkę i drobne drewno. Las należał już do państwa. W grudniu 1891 roku ogłoszono, że to prawo zamienia się na pieniądze. Na gospodarstwo Friedricha Erdmanna Dogsa przypadało 2799 marek i 60 fenigów, na gospodarstwo Johanna Klaggego 1287 marek i 60 fenigów. Oba były zadłużone, więc urząd wzywał też wierzycieli. [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QE65ETKB554EMIWTXO33AJB7PKPKITDS?issuepage=13)
+
 Jesienią 1897 roku hodowcy z powiatów człuchowskiego i chojnickiego zakładali spółdzielnię, która miała sprzedawać bydło opasowe. Do zarządu proponowano obu gospodarzy z Hansfelde. Zwierzęta miano odbierać w Człuchowie, Chojnicach i Czarnem. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_256_264783/page/n4/mode/1up)
+
+W maju 1902 roku Friedrich Dogs rzeczywiście zasiadał w zarządzie spółdzielni zbytu bydła opasowego w Chojnicach. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) W październiku 1907 roku dostał Order Korony czwartej klasy. Był wtedy przełożonym gminy Hansfelde i żył już z kapitału. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRD47SMCDFEEVITPQANUAMNRCEEAH42S?issuepage=1)
 
 ### Jeden punkt, trzy usługi
 
@@ -597,6 +603,14 @@ Podoficer Otto Dogs, urodzony 14 maja 1890 roku, zaginął 26 lutego 1915 roku p
 Lista z 6 VIII 1919 r. Zaginiony 26 II 1915 r. pod Przasnyszem, obecnie Hansfelde, Schlochau. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Przy szukaniu przydają się dwie wskazówki. Drukarz często mylił n z u i składał *Hausfelde*. Indeks przypisał też do naszej wsi siedem wpisów z nazwą *Nadziejewo*. Pominęliśmy je. Na wcześniejszych listach przy tych samych nazwiskach indeks podaje powiat Schroda albo Posen, chodzi więc o Nadziejewo koło Środy Wielkopolskiej. Nasza wieś nazywała się wtedy Hansfelde. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+W ostatnim dniu 1914 roku dziennik z Merseburga opisał przygodę gospodarza Johanna Langkawela z Hansfelde koło Hammersteinu. Rosjanie mieli go trzy razy pchnąć bagnetem i uderzyć kolbą w głowę. Nie poruszył się, więc uznali go za martwego. Potem leżał kilka godzin, bo wokół strzelano. Kiedy wreszcie podniósł głowę, uzbrojeni Rosjanie obok mieli rzucić karabiny i podnieść ręce. Ciężko ranny miał doprowadzić do swojej kompanii piętnastu jeńców. Gazeta przedrukowała to z Królewca i nie podała, kto był świadkiem. To wojenna propaganda. Ile jest w niej prawdy, nie wiemy. [261](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZNH5DDPPFMVCTSCCVQJCFU6DCMFAJ2Z2?issuepage=10)
+
+Rok po wojnie Viehstädt sprzedawał przez gazetę lekkiego konia do powozu, gniadego. Koń miał dziesięć lat i kosztował 5000 marek. Był łagodny jak baranek, a powoziły nim i jeździły na nim dzieci. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YFJETUQQJIY3URAUOYXHC36EQVC65I7P?issuepage=10)
+
+![Koń łagodny jak baranek](assets/konik1919.webp)
+
+Ogłoszenie Viehstädta z Hansfelde z 7 listopada 1919 roku. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YFJETUQQJIY3URAUOYXHC36EQVC65I7P?issuepage=10)
 
 ### Trzy wsie o tej samej nazwie
 
@@ -1062,6 +1076,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1891** — Viehstaedt znowu przełożonym okręgu Hammerstein. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up)
 
+**XII 1891** — Spłata dawnego prawa do ściółki i drewna z lasu. [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QE65ETKB554EMIWTXO33AJB7PKPKITDS?issuepage=13)
+
 **1892** — Franz Dogs na liście uczniów w Debrznie. [62](https://kpbc.umk.pl/Content/242982/1765_Programm_des_vollberechtiger_1892_001.pdf#page=8)
 
 **26 X 1892** — Płoną dwa gospodarstwa, najpewniej w Hansfelde. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_254_246010/page/n2/mode/1up)
@@ -1096,6 +1112,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1907** — Walter Dogs studiuje w Greifswaldzie. [93](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up)
 
+**X 1907** — Order dla przełożonego gminy Friedricha Dogsa. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRD47SMCDFEEVITPQANUAMNRCEEAH42S?issuepage=1)
+
 **1911** — Szkoła ma jednego nauczyciela. [104](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 **8 VI 1912** — Trąba powietrzna niszczy stodołę. [254](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_135_166620/page/n5)
@@ -1105,6 +1123,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1913** — Klarsen z Krummensee kupuje gospodarstwo z browarem. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
 
 **1914** — Telefon Viehstaedta, numer 33. [96](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+**31 XII 1914** — Gazeta opowiada o Johannie Langkawelu i piętnastu jeńcach. [261](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZNH5DDPPFMVCTSCCVQJCFU6DCMFAJ2Z2?issuepage=10)
 
 **1914–1919** — Na listach strat 70 wpisów z Hansfelde, w tym 19 o śmierci. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -2220,6 +2240,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 256. [„Der Gesellige”, Grudziądz, nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
    Ogłoszenie z Czarnego z 29 czerwca 1900 roku: ostre strzelanie 3 i 5 lipca. W wykazie miejscowości jest Hansfelde. — Odczyt ze skanu · XII 2026
+
+257. [Der Reichsbote, 15 IV 1875](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2OUSYU25WZ7EO2QUVWHNSL4MCM45Y6KR?issuepage=4) · DE  
+   S. 4, zaręczyny Marie Biensfeldt z Tylży z właścicielem dóbr G. Viehstaedtem z Hansfelde. — Odczyt ze skanu · XII 2026
+
+258. [Deutscher Reichsanzeiger, 11 XII 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QE65ETKB554EMIWTXO33AJB7PKPKITDS?issuepage=13) · DE  
+   S. 13, powiat człuchowski: spłata prawa mieszkańców Hansfelde do ściółki i drewna w lesie hamersztyńskim. — Odczyt ze skanu · XII 2026
+
+259. [Deutscher Reichsanzeiger, 2 IX 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) · DE  
+   S. 19: nowy zarząd spółdzielni zbytu bydła opasowego w Chojnicach, wpis z 22 V 1902. Nr 5: Friedrich Dogs, Hansfelde. — Odczyt ze skanu · XII 2026
+
+260. [Deutscher Reichsanzeiger, 3 X 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RRD47SMCDFEEVITPQANUAMNRCEEAH42S?issuepage=1) · DE  
+   S. 1: Order Korony czwartej klasy dla przełożonego gminy Friedricha Dogsa z Hansfelde. — Odczyt ze skanu · XII 2026
+
+261. [Merseburger Korrespondent, 31 XII 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZNH5DDPPFMVCTSCCVQJCFU6DCMFAJ2Z2?issuepage=10) · DE  
+   S. 10, opowieść o Johannie Langkawelu z Hansfelde koło Hammersteinu, przedruk za gazetą z Królewca. — Tekst rozpoznany maszynowo · XII 2026
+
+262. [Deutsche Tageszeitung, 7 XI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YFJETUQQJIY3URAUOYXHC36EQVC65I7P?issuepage=10) · DE  
+   S. 10, ogłoszenie Viehstädta z Hansfelde: dziesięcioletni koń za 5000 marek. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
