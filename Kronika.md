@@ -642,6 +642,12 @@ W czasie wojny w niemieckich gospodarstwach Nadziejewa pracowali robotnicy prz
 
 Jest jeden ślad, ale niepewny. Powojenna angielska kartoteka umieszcza w Hansfelde oddział roboczy jeńców numer 836. Dwa francuskie spisy dają jednak ten sam numer zakładowi Hansen w Pile, gdzie 272 jeńców pracowało przy samolotach. Najpewniej ktoś pomylił podobne nazwy. Dowodu na oddział jeńców w Nadziejewie więc nie mamy. [252](http://stalag2b.free.fr/leskommandos.htm) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
 
+### Wezwanie na kartce
+
+Inny robotnik przymusowy zamieszkał w Nadziejewie po wojnie. Pan Feliks pochodził z gminy Łubnice koło Połańca. W maju 1941 roku dostał na kartce wezwanie na roboty. Trafił do firmy budowlanej w Heydebreck, dzisiejszym Kędzierzynie. Po dwóch latach przeniesiono go do gazowni. Pracował tam do końca wojny. [281](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
+
+Od 1993 roku próbował zdobyć zaświadczenie, że tam był. Takich dowodów wymagano przy odszkodowaniach. Z Niemiec dwa razy odpisano, że niczego nie znaleziono. W Łubnicach usłyszał, że wszystko się spaliło, a w Połańcu, że papierów nie trzyma się przez pięćdziesiąt lat. Dwa razy pojechał do Warszawy. Nie miał już ani karty pracy, ani pierwszego powojennego dowodu. W sierpniu 2001 roku gazeta napisała, że wciąż szuka i że czas na składanie dokumentów przedłużono do końca roku. Czy mu się udało, nie wiemy. [281](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
+
 ### Zmiana mieszkańców
 
 W 1945 roku i w kolejnych latach ucieczki i wysiedlenia Niemców oraz osiedlanie się polskich rodzin zmieniły wieś. Dla samego Nadziejewa w wykorzystanych materiałach brakuje imiennej listy pierwszych powojennych mieszkańców. Zachowało się za to świadectwo zmiany w parafii. W spisie proboszczów Czarnego przy ks. Franciszku Rissie widnieje data 26 lutego 1945 roku, a przy ks. Alojzym Körnerze lata 1945–1947. W 1947 roku pojawiają się księża Teodor Jankowiak i Edmund Malich. [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw) [1](https://czarne.pl/solectwo-nadziejewo.html)
@@ -1245,6 +1251,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2000** — Ogłoszenie o sprzedaży działki 303/2. [46](https://bibliotekacyfrowa.eu/Content/32734/34349-0001.pdf#page=14)
 
 **2001–2004** — Turnieje od Krzemieniewa po własne dożynki. [47](https://bibliotekacyfrowa.eu/Content/67601/74105.pdf#page=4) [48](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8) [49](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=1) [50](https://bibliotekacyfrowa.eu/Content/78251/85396.pdf#page=5)
+
+**3 VIII 2001** — Gazeta o mieszkańcu, który nie może udowodnić, że był na robotach przymusowych. [281](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
 
 **14 IX 2001** — Prasowa informacja o kanalizacji. [77](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
 
@@ -2349,6 +2357,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 280. [„Dziennik Człuchowski”, Gmina Czarne realizuje projekt](https://bibliotekacyfrowa.eu/Content/82619/89614.pdf#page=9) · PL  
    26 III 2010, s. 9. Płatne ogłoszenie gminy o kanalizacji: zakres, koszt i terminy. — Odczyt ze skanu · XII 2026
+
+281. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) · PL  
+   S. 4: „Pogoń za dokumentami”, rozmowa z mieszkańcem Nadziejewa, który w 1941 roku został wywieziony na roboty. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
