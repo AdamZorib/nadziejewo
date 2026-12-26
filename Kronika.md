@@ -510,6 +510,16 @@ Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do s
 
 Dnia, w którym włączono tu prąd, nie znamy. Plan nie mówi też, czy docierał do domów, czy napędzał tylko maszyny. [101](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
+### Stodoła zdjęta z fundamentów
+
+8 czerwca 1912 roku nad Nadziejewem przeszła burza. Powstała trąba powietrzna i szybko ruszyła przez pola. Przewróciła cztery konie, które właśnie pracowały. Na jednym z gospodarstw pod wsią zerwała stodołę z fundamentów i roztrzaskała ją. Zabrała też górę obory i część dachówek z domu. Połamane drzewa owocowe zaniosła w zboże. Gazeta podała tylko pierwsze litery nazwisk gospodarzy: konie należały do Sch., stodoła do B. Czy ktoś ucierpiał, nie napisała. [254](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_135_166620/page/n5)
+
+### Trzy razy na nowe miejsce
+
+W poniedziałek 9 września 1912 roku na polach między Uniechowem a Czarnem ćwiczyło wojsko. Był z nim następca tronu Wilhelm. O drugiej po południu trąbka wezwała oficerów pod Nadziejewo, żeby omówić ćwiczebną bitwę.
+
+Chciało to zobaczyć mnóstwo ludzi. Stało tam pełno wozów. Przyszli gimnastycy oraz dzieci ze szkół w Czarnem i okolicznych wsiach. Trzy razy musieli zmieniać miejsce, żeby zobaczyć księcia. Oficerowie czekali, aż umilkną okrzyki. Był zimny, wietrzny dzień, ale nie padało. Potem Wilhelm odjechał konno, a dalej automobilem przez Czarne. [255](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_214_166712/page/n1)
+
 ### Gospodarstwo z browarem za 18 000 marek
 
 W październiku 1913 roku pismo mleczarskie podało, że Klarsen, właściciel mleczarni z Krummensee, kupił od Augusta Lobiga z Hansfelde w Prusach Zachodnich gospodarstwo z browarem. Zapłacił 18 000 marek. Chodzi najpewniej o Nadziejewo, bo Krummensee to niemiecka nazwa pobliskiego Krzemieniewa. Powiatu jednak nie podano, a wsi o nazwie Hansfelde było w prowincji kilka. Innego śladu browaru w Nadziejewie nie znamy. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
@@ -1079,6 +1089,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1907** — Walter Dogs studiuje w Greifswaldzie. [93](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66/mode/1up)
 
 **1911** — Szkoła ma jednego nauczyciela. [104](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+
+**8 VI 1912** — Trąba powietrzna niszczy stodołę. [254](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_135_166620/page/n5)
+
+**9 IX 1912** — Następca tronu na manewrach pod wsią. [255](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_214_166712/page/n1)
 
 **X 1913** — Klarsen z Krummensee kupuje gospodarstwo z browarem. [95](https://archive.org/details/molkereizeitung272unse/page/n615/mode/1up)
 
@@ -2189,6 +2203,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 253. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 38 „Hansfelde”: 416 osób, 47 domów, 231 urodzonych na miejscu; w 1867 roku 368 osób. — Odczyt ze skanu · XII 2026
+
+254. [„Die Presse”, Toruń, nr 135, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_135_166620/page/n5) · DE  
+   Wiadomość z 9 czerwca: trąba powietrzna w Hansfelde. — Odczyt ze skanu · XII 2026
+
+255. [„Die Presse”, Toruń, nr 214, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_214_166712/page/n1) · DE  
+   Relacja z manewrów w poniedziałek 9 września: zbiórka oficerów pod Hansfelde i widzowie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
