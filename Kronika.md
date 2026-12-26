@@ -562,7 +562,7 @@ Przy nazwisku podawano z reguły miejsce urodzenia. Nie wiemy więc, kto z tyc
 
 | Nazwisko i imię | Lista z dnia | Oddział | Zapis |
 |---|---|---|---|
-| Werner Bernhard | 6 II 1915 | 175. pułk piechoty | poległ |
+| Werner Bernhard | 6 II 1915 | 175. pułk piechoty | poległ, najpewniej pomyłka, zob. niżej |
 | Klagge Paul | 30 VI 1915 | 175. pułk piechoty | poległ |
 | Lüder Paul | 3 VII 1915 | 9. pułk grenadierów | poległ |
 | Werner Wilhelm | 9 IX 1915 | 61. rezerwowy pułk piechoty | poległ |
@@ -581,6 +581,8 @@ Przy nazwisku podawano z reguły miejsce urodzenia. Nie wiemy więc, kto z tyc
 | Hinkelmann Karl | 26 VI 1918 | — | poległ |
 | Spiecker Otto | 26 VI 1918 | — | poległ |
 | Küchan Richard | 27 XII 1918 | 2. batalion strzelców, oddział zapasowy | zmarł z powodu choroby 28 X 1918 |
+
+Bernhard Werner najpewniej przeżył. W październiku 1915 roku był na liście rannych, z tą samą wsią i tym samym 175. pułkiem piechoty. W lipcu 1918 roku był ranny jeszcze raz. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Richard Küchan urodził się 25 kwietnia 1900 roku i miał osiemnaście lat. Zmarł na dwa tygodnie przed końcem wojny. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -1743,7 +1745,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wykaz maturzystów, Wielkanoc 1888, nr 3. Hermann Dogs, urodzony w Hansfelde 10 II 1869 r. — Odczyt ze skanu · XII 2026
 
 100. [Deutsche Verlustlisten 1914–1919](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
-   Urzędowe listy strat. Indeks i skany Verein für Computergenealogie, CC0, doi 10.5281/zenodo.18330751. Szukaj Hansfelde i Hausfelde, powiat Schlochau. Obejrzano wszystkie 19 wpisów o śmierci i opisane losy. — Odczyt ze skanu · XII 2026
+   Urzędowe listy strat. Indeks i skany Verein für Computergenealogie, CC0, doi 10.5281/zenodo.18330751. Szukaj Hansfelde i Hausfelde, powiat Schlochau. Obejrzano wszystkie 19 wpisów o śmierci i opisane losy. Późniejsze wpisy Bernharda Wernera znamy tylko z indeksu. — Odczyt ze skanu · XII 2026
 
 101. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Hansfelde transformator 15 kW. — Odczyt ze skanu · XII 2026
