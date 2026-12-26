@@ -558,6 +558,8 @@ W czasie pierwszej wojny światowej armia ogłaszała listy żołnierzy zabityc
 
 Przy nazwisku podawano z reguły miejsce urodzenia. Nie wiemy więc, kto z tych ludzi nadal mieszkał we wsi. Data w tabeli to dzień wydania listy, a nie dzień śmierci. Od grudnia 1916 roku do listopada 1918 roku nie drukowano oddziałów. Nie jest to też na pewno pełny spis poległych. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
+W tabeli nie ma Roberta Gehrkego z 57. pułku piechoty. W październiku 1914 roku był na liście rannych z naszej wsi, a w listopadzie 1916 roku na liście zabitych. Za drugim razem wydrukowano samo „Hausfelde”, bez powiatu. Pułk jest ten sam, więc to najpewniej ten sam człowiek. Mniej pewni są Konstantin Werner, Gustav Flatow i Otto Langkawel. Też byli najpierw ranni, a potem wśród zabitych, przy samej nazwie Hansfelde. Pułk jest jednak inny albo go nie podano. Tych wpisów o śmierci nie oglądaliśmy na skanie. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 *Polegli i zmarli urodzeni w Hansfelde, według list strat*
 
 | Nazwisko i imię | Lista z dnia | Oddział | Zapis |
