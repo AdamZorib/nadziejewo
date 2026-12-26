@@ -868,6 +868,8 @@ W 2009 roku plan odnowy sąsiedniego Krzemieniewa podał już inne liczby. Skł
 
 Latem 2009 roku gmina Czarne była już wśród dziesięciu, które razem prosiły o unijne pieniądze na rekultywację piętnastu składowisk. Miały się zmienić w las albo łąkę. Na liście było Nadziejewo. Dwanaście z nich należało zamknąć jeszcze w tym samym roku. Dłużej mogły działać tylko trzy, a Nadziejewa wśród nich nie wymieniono. [271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416) Plan odnowy Krzemieniewa z tego samego roku podawał jednak termin 2014. [163](https://bip.czarne.pl/dokumenty/1610) Rok później wysypisko najpewniej nadal działało. W listopadzie 2010 roku, na debacie przed wyborami, pytano burmistrza o to, że kończy się na nim miejsce. Odpowiedzi gazeta nie podała. [275](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660)
 
+Pieniądze przyznano w 2010 roku. Cały wspólny projekt miał się skończyć w marcu 2015 roku. [276](https://czluchow.eu/print/pdf/node/445) W październiku 2014 roku roboty w Nadziejewie były na ukończeniu. Śmieci przesunięto, przykryto szczelną warstwą i żyzną ziemią, zrobiono też odprowadzanie gazu. [277](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf)
+
 Strategia z lutego 2016 roku mówi już o zamkniętym składowisku. Na jego terenie działał punkt, do którego mieszkańcy przywozili posegregowane odpady. Dnia zamknięcia nie znamy. [159](https://bip.czarne.pl/dokumenty/2813)
 
 W grudniu 2008 roku burmistrz zapowiadał trzy wiatraki koło Nadziejewa już na następny rok. Firma czekała na pozwolenie na budowę. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) Pod koniec 2009 roku nadal były to plany. Inwestor miał już decyzje dla trzech, koło Grabowca i Nadziejewa. Podpisał też umowy z właścicielami gruntów i liczył, że skończy budowę w 2010 roku. Inna firma chciała postawić aż trzydzieści wiatraków między Nadziejewem a Wyczechami. To były zamiary. Artykuł nie mówi o żadnym gotowym wiatraku. [232](https://bibliotekacyfrowa.eu/Content/82471/89601.pdf#page=6)
@@ -1257,6 +1259,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2010** — Pierwszy fundusz sołecki. Wieś buduje za niego plac zabaw. [234](https://bibliotekacyfrowa.eu/Content/82636/89807.pdf#page=6)
 
 **31 III 2011** — Spis powszechny: 316 osób, najpewniej z pobliskimi osadami. [154](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+**27 X 2014** — Roboty na składowisku w Nadziejewie są na ukończeniu. [277](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf)
 
 **24 II 2016** — Strategia gminy mówi o zamkniętym składowisku. [159](https://bip.czarne.pl/dokumenty/2813)
 
@@ -2315,7 +2319,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    9 VII 2010, nr 27, s. 3. Nagroda za nalewkę z aronii. — Tekst rozpoznany maszynowo · XII 2026
 
 275. [„Dziennik Człuchowski”, debata przedwyborcza w Czarnem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) · PL  
-   12 XI 2010, nr 45, s. 7. Pytanie o wysypisko w Nadziejewie. — Tekst rozpoznany maszynowo · XII 2026
+   12 XI 2010, nr 45, s. 7. Pytanie o wysypisko w Nadziejewie. — Tekst rozpoznany maszynowo · XII 2026
+
+276. [Rekultywacja 15 składowisk odpadów komunalnych, strona miasta Człuchowa](https://czluchow.eu/print/pdf/node/445) · PL  
+   Umowa z 29 IV 2010 r., lista gmin i składowisk, planowany koniec robót i koszt. Na liście „składowisko w Nadziejowie”. — Strona internetowa · XII 2026
+
+277. [„Rekultywacja 15 składowisk komunalnych”, stan prac z 27 października 2014 roku, strona miasta Człuchowa](https://czluchow.eu/sites/default/files/pliki/pages/import/notka_o_zaawansowaniu.pdf) · PL  
+   S. 2, wiersz „Nadziejewo”: wykaz robót i zaawansowanie finansowe. — Odczyt dokumentu · XII 2026
 
 ## O opracowaniu
 
