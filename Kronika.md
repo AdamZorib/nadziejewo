@@ -296,6 +296,8 @@ W 1891 roku do gminy Hansfelde przyłączono prawie 14 hektarów gospodarza Klag
 
 Blisko wsi ćwiczyła artyleria z poligonu w Hammersteinie. Na 19 lipca 1897 roku, od ósmej do dziesiątej rano, zapowiedziano ostre strzelanie. Gazeta wymieniła miejscowości na skraju zagrożonego terenu, a wśród nich Hansfelde i jego wybudowania. [208](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161_92787/page/n8/mode/2up) Taką samą zapowiedź wydrukowano na 15 sierpnia 1898 roku. Wtedy miano strzelać od piątej do jedenastej. [209](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188_95428/page/n9/mode/2up)
 
+Trzecia taka zapowiedź jest z 1900 roku. 3 i 5 lipca, od siódmej do dziesiątej rano, miały strzelać dwa pułki. Teren miały zamykać warty. Pocisków, które nie wybuchły, nie wolno było dotykać, bo mogły wybuchnąć nawet przy lekkim dotknięciu. Trzeba było je zgłosić. [256](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+
 ### Licytacje i pole bez budynków
 
 Jesienią 1824 roku sąd patrymonialny, czyli sąd właściciela dóbr Hammerstein, wystawił na sprzedaż dobytek dawnego dzierżawcy Franza Semeraua. Bydło, sprzęty domowe i narzędzia miano sprzedać 24 listopada o dziesiątej rano w samej wsi, za gotówkę. Latem 1837 roku ten sam sąd szukał kupca na parcelę numer 6 koło Hansfelde. Miała 257 mórg i należała do Gottlieba Heisego, ławnika sądowego z Czarnego. Termin 5 sierpnia był już kolejnym. Wyniku obu sprzedaży nie znamy. [84](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n546/mode/1up) [85](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n503/mode/1up)
@@ -1079,6 +1081,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **19 VII 1897** — Zapowiedziane ostre strzelanie artylerii koło wsi. [208](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161_92787/page/n8/mode/2up)
 
 **III 1900** — Wolna posada nauczyciela w Hansfelde. [111](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_062_163327/page/n2/mode/1up)
+
+**3 i 5 VII 1900** — Zapowiedziane ostre strzelanie dwóch pułków artylerii. [256](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
 **1 II 1902** — Walther Dogs i Hugo Nitz w składzie klasy UI. [64](https://kpbc.umk.pl/Content/235393/PDF/1684_Neustettin_programm_1902_001.pdf#page=60)
 
@@ -2213,6 +2217,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 255. [„Die Presse”, Toruń, nr 214, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_214_166712/page/n1) · DE  
    Relacja z manewrów w poniedziałek 9 września: zbiórka oficerów pod Hansfelde i widzowie. — Odczyt ze skanu · XII 2026
+
+256. [„Der Gesellige”, Grudziądz, nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
+   Ogłoszenie z Czarnego z 29 czerwca 1900 roku: ostre strzelanie 3 i 5 lipca. W wykazie miejscowości jest Hansfelde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
