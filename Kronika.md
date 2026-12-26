@@ -708,7 +708,7 @@ Do 1954 roku wieś znajdowała się w gminie Łoża z siedzibą w Biskupnicy.
 
 Wydruk uchwały nr 43/54. W punkcie 3 wyliczono wsie z dotychczasowej gminy Łoża. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
-W Nadziejewie działała spółdzielnia produkcyjna „Pokój”, w której ziemię uprawiano wspólnie. W marcu 1957 roku ogłoszono, że ogólne zebranie członków uchwaliło jej rozwiązanie i likwidację. Kiedy powstała, nie wiemy. [180](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912/page/n1/mode/1up)
+W Nadziejewie działała spółdzielnia produkcyjna „Pokój”, w której ziemię uprawiano wspólnie. W marcu 1957 roku ogłoszono, że ogólne zebranie członków uchwaliło jej rozwiązanie i likwidację. [180](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912/page/n1/mode/1up) Założono ją najpewniej na początku 1952 roku. 1 kwietnia 1952 roku partyjna gazeta z Koszalina podała, że w tym roku powstało w województwie 16 nowych spółdzielni. Jedną założyli chłopi z Nadziejewa. Nazwy spółdzielni nie wydrukowano. Znamy tę wiadomość z rubryki, która przypomniała ją piętnaście lat później. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66417) Była to propaganda. Czy ludzie wstępowali do spółdzielni z własnej woli, z gazety się nie dowiemy.
 
 5 kwietnia 1960 roku kościół wraz z otoczeniem wpisano do rejestru zabytków. Gminny wykaz pozwala połączyć dawny numer 85 z obecnym A-174. Dla wyposażenia świątyni istnieje osobny wpis z 25 lipca 1994 roku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [10](https://diecezjakoszalin.pl/parafia/szczegoly/44/czarne-wniebowziecia-najswietszej-maryi-panny-woj-cyw)
 
@@ -804,6 +804,10 @@ Remont świetlicy kosztował około 100 tysięcy złotych. Naprawiono dach i pod
 
 Wiosną 2008 roku gospodynie z Nadziejewa, Wyczech i Sokola pojechały na dwa dni na południe. Rano modliły się w Częstochowie, potem były w Oświęcimiu i w kopalni soli w Bochni. Nocowały w Krakowie. Jedna z uczestniczek mówiła, że ostatni raz widziała te miasta prawie trzydzieści lat wcześniej. [230](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=14)
 
+W lutym 2010 roku gmina pisała, że świetlicę wyposażono w jedenaście komputerów z internetem. Można było korzystać z nich za darmo i uczyć się na odległość. Sprzęt pochodził z programu „Wioska internetowa”, opłaconego z funduszy na lata 2004–2006. Był to płatny tekst gminy, więc chwalił jej dokonania. Ile osób z tego korzystało, nie podano. [273](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+
+Latem 2010 roku nalewka z aronii, którą zgłosiło koło gospodyń, zajęła trzecie miejsce w konkursie fundacji „Naszyjnik Północy”, w której działają okoliczne gminy. Komisja próbowała trzynastu nalewek. [274](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82634)
+
 ### Dwie drogi przez Wronkowo
 
 Kto pamięta, że do Wronkowa jeździło się do zakładu, a kto jeździł do fermy? W spisie dróg z 1988 roku pod numerem porządkowym 20 znajdziemy zakład rolny, do którego prowadziła droga od szosy nr 202 w stronę szosy nr 201. Dwa wiersze niżej figuruje inny odcinek. Zaczynał się przy szosie nr 201, biegł przez fermę i kończył się w Nadziejewie. [43](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
@@ -840,6 +844,10 @@ W 2002 roku organizację turnieju przejął Domisław. Grażyna Jastrzębowska 
 
 W 2005 roku turniej rozegrano podczas dożynek w Czarnem. Stanęło siedem drużyn. Nadziejewo wygrało trzeci raz z rzędu, przed Krzemieniewem i Sokolem. Wśród konkurencji były rodzinna jazda na hulajnodze i wieszanie prania przez mężczyzn. [227](https://bibliotekacyfrowa.eu/Content/81957/89192.pdf#page=9)
 
+We wrześniu 2006 roku pisano o dożynkach samego sołectwa. Rano była msza, po południu biesiada w świetlicy. Przyszli prawie wszyscy mieszkańcy i bawili się do północy. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81634)
+
+W 2009 roku Nadziejewo miało drużynę piłkarską. Wiosną grała w lidze powiatowej. [270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82351) Drużyna Związku Młodzieży Wiejskiej z Nadziejewa występowała też w halowej lidze w Czarnem. [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
+
 ### Janowiec zostaje w wykazie
 
 We wrześniu 2001 roku „Dziennik Człuchowski” zaliczył Nadziejewo i Wyczechy do wsi całkowicie skanalizowanych. To ocena podana w relacji z gminy. Osobną sprawą są daty przyłączenia poszczególnych domów i to, jak daleko poza zwartą zabudowę sięgała wówczas sieć. [77](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=3)
@@ -854,9 +862,15 @@ Załącznik nr 10 do uchwały z 21 listopada 2007 r. Zasięg sołectwa określa
 
 Od 1997 roku odpady komunalne i rolnicze zwożono na gminne składowisko w Nadziejewie. W 2005 roku było wypełnione w jednej piątej. Miało służyć do 2020 roku. Na miejscu ręcznie wybierano surowce wtórne, najwyżej pięć procent całości. [158](https://bip.czarne.pl/dokumenty/2096)
 
-Cztery lata później plan odnowy sąsiedniego Krzemieniewa podał już inne liczby. Składowisko zajmowało 10,61 hektara i było wypełnione w połowie. Termin jego użytkowania upływał w 2014 roku. [163](https://bip.czarne.pl/dokumenty/1610) Strategia z lutego 2016 roku mówi już o zamkniętym składowisku. Na jego terenie działał punkt, do którego mieszkańcy przywozili posegregowane odpady. Dnia zamknięcia nie znamy. [159](https://bip.czarne.pl/dokumenty/2813)
+W 2007 roku gmina zapisała w budżecie 60 tysięcy złotych na wagę dla wysypiska. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) Potem okoliczne gminy zaczęły szykować wspólny zakład odpadów w Nowym Dworze koło Chojnic. Burmistrz Czarnego Jan Zieniuk nie chciał się spieszyć. W styczniu 2008 roku mówił, że składowisko w Nadziejewie „może funkcjonować jeszcze wiele, wiele lat”. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478) W marcu dodał, że miejsca jest bardzo dużo. Do Nowego Dworu było blisko sześćdziesiąt kilometrów, a pod Szczecinek niewiele ponad dwadzieścia. [268](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82497)
 
-Pod koniec 2009 roku w okolicy planowano wiatraki. Inwestor miał już decyzje dla trzech, koło Grabowca i Nadziejewa. Podpisał też umowy z właścicielami gruntów i liczył, że skończy budowę w 2010 roku. Inna firma chciała postawić aż trzydzieści wiatraków między Nadziejewem a Wyczechami. To były zamiary. Artykuł nie mówi o żadnym gotowym wiatraku. [232](https://bibliotekacyfrowa.eu/Content/82471/89601.pdf#page=6)
+W 2009 roku plan odnowy sąsiedniego Krzemieniewa podał już inne liczby. Składowisko zajmowało 10,61 hektara i było wypełnione w połowie. Termin jego użytkowania upływał w 2014 roku. [163](https://bip.czarne.pl/dokumenty/1610)
+
+Latem 2009 roku gmina Czarne była już wśród dziesięciu, które razem prosiły o unijne pieniądze na rekultywację piętnastu składowisk. Miały się zmienić w las albo łąkę. Na liście było Nadziejewo. Dwanaście z nich należało zamknąć jeszcze w tym samym roku. Dłużej mogły działać tylko trzy, a Nadziejewa wśród nich nie wymieniono. [271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416) Plan odnowy Krzemieniewa z tego samego roku podawał jednak termin 2014. [163](https://bip.czarne.pl/dokumenty/1610) Rok później wysypisko najpewniej nadal działało. W listopadzie 2010 roku, na debacie przed wyborami, pytano burmistrza o to, że kończy się na nim miejsce. Odpowiedzi gazeta nie podała. [275](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660)
+
+Strategia z lutego 2016 roku mówi już o zamkniętym składowisku. Na jego terenie działał punkt, do którego mieszkańcy przywozili posegregowane odpady. Dnia zamknięcia nie znamy. [159](https://bip.czarne.pl/dokumenty/2813)
+
+W grudniu 2008 roku burmistrz zapowiadał trzy wiatraki koło Nadziejewa już na następny rok. Firma czekała na pozwolenie na budowę. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) Pod koniec 2009 roku nadal były to plany. Inwestor miał już decyzje dla trzech, koło Grabowca i Nadziejewa. Podpisał też umowy z właścicielami gruntów i liczył, że skończy budowę w 2010 roku. Inna firma chciała postawić aż trzydzieści wiatraków między Nadziejewem a Wyczechami. To były zamiary. Artykuł nie mówi o żadnym gotowym wiatraku. [232](https://bibliotekacyfrowa.eu/Content/82471/89601.pdf#page=6)
 
 ### Plan z 2018 roku
 
@@ -868,7 +882,7 @@ W lipcu 2010 roku całe sołectwo miało około 350 mieszkańców. W samym Nadzi
 
 W tym samym roku sołectwo po raz pierwszy wydawało własny fundusz, ponad 13 tysięcy złotych. Zebranie wybrało plac zabaw. Kosztował 25 tysięcy, resztę dołożyła gmina. Rok wcześniej pogłębiono staw. Brakowało dróg: asfalt leżał na jednej ulicy, i to dziurawy. Grabowiec i Wronkowo nie miały kanalizacji, a stadion prądu ani wody. [234](https://bibliotekacyfrowa.eu/Content/82636/89807.pdf#page=6)
 
-W 2010 roku pierwsze żurawie przyleciały do Nadziejewa 6 marca. Zdjęcie wysłał do gazety Marcin Adamiec. [233](https://bibliotekacyfrowa.eu/Content/82617/89612.pdf#page=2)
+W 2006 roku żurawie pojawiły się koło Nadziejewa 4 marca późnym wieczorem. [264](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81576) W 2010 roku pierwsze żurawie przyleciały do Nadziejewa 6 marca. Zdjęcie wysłał do gazety Marcin Adamiec. [233](https://bibliotekacyfrowa.eu/Content/82617/89612.pdf#page=2)
 
 21 września 2020 roku przy stawie wręczono wyróżnienia w Pomorskim Konkursie „Piękna Wieś”. Jedno dostało sołectwo Nadziejewo. [156](https://bip.czarne.pl/pobierz/9125)
 
@@ -1152,6 +1166,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 XI 1951** — Sołtys Nadziejewa odznaczony Brązowym Krzyżem Zasługi. [177](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up)
 
+**początek 1952** — W Nadziejewie powstaje spółdzielnia produkcyjna, najpewniej „Pokój”. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66417)
+
 **1954** — Telefon ma sołectwo i gospodarstwo Idaszewo. [178](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 **1954** — W gromadzie Wyczechy. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
@@ -1228,9 +1244,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 2006** — Z Kanady przychodzi prośba o zdjęcia wsi. [60](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
+**IX 2006** — Gazeta opisuje dożynki sołectwa Nadziejewo z biesiadą w świetlicy. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81634)
+
 **21 XI 2007** — W statucie sołectwa wymieniono pięć miejscowości. [78](https://www.uw.gda.pl/du/2008/Nr_34_08.pdf#page=77)
 
 **2007** — Fermy w Nadziejewie i Wronkowie należą do firmy Wąsikowskich, która kończy czterdzieści lat. [229](https://bibliotekacyfrowa.eu/Content/82264/89388.pdf#page=7)
+
+**VII 2009** — Składowisko w Nadziejewie wśród piętnastu, które gminy chcą zamienić w las albo łąkę. [271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416)
 
 **XII 2009** — Plany budowy trzech wiatraków koło Grabowca i Nadziejewa. [232](https://bibliotekacyfrowa.eu/Content/82471/89601.pdf#page=6)
 
@@ -2258,6 +2278,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 262. [Deutsche Tageszeitung, 7 XI 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YFJETUQQJIY3URAUOYXHC36EQVC65I7P?issuepage=10) · DE  
    S. 10, ogłoszenie Viehstädta z Hansfelde: dziesięcioletni koń za 5000 marek. — Odczyt ze skanu · XII 2026
+
+263. [„Głos Koszaliński”, rubryka „Przed 15 laty”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66417) · PL  
+   Początek IV 1967, nr 79, s. 6. Przypomniana wiadomość z 1 IV 1952 o spółdzielni w Nadziejewie. — Tekst rozpoznany maszynowo · XII 2026
+
+264. [„Dziennik Człuchowski”, Nawet dziki czekają…](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81576) · PL  
+   31 III 2006, nr 13, s. 5. Żurawie w okolicach Nadziejewa 4 III 2006. — Tekst rozpoznany maszynowo · XII 2026
+
+265. [„Dziennik Człuchowski”, Po mszy zabawa](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81634) · PL  
+   22 IX 2006, nr 38, s. 13. Dożynki sołectwa Nadziejewo. — Tekst rozpoznany maszynowo · XII 2026
+
+266. [„Dziennik Człuchowski”, Na drogi, chodniki i nie tylko](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82043) · PL  
+   9 III 2007, nr 10, s. 13. Budżet gminy Czarne na 2007 rok. Zakup wagi na wysypisko w Nadziejewie. — Tekst rozpoznany maszynowo · XII 2026
+
+267. [„Dziennik Człuchowski”, śmieci do Nowego Dworu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82478) · PL  
+   4 I 2008, s. 3. Burmistrz Czarnego o składowisku w Nadziejewie. — Tekst rozpoznany maszynowo · XII 2026
+
+268. [„Dziennik Człuchowski”, koszty wywozu śmieci do Nowego Dworu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82497) · PL  
+   7 III 2008, s. 3. Burmistrz Czarnego o wolnym miejscu w Nadziejewie. — Tekst rozpoznany maszynowo · XII 2026
+
+269. [„Dziennik Człuchowski”, Przyjdzie z wiatrem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) · PL  
+   24 XII 2008, nr 52, s. 4. Trzy wiatraki w okolicach Nadziejewa. — Tekst rozpoznany maszynowo · XII 2026
+
+270. [„Dziennik Człuchowski”, Liga już gra](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82351) · PL  
+   24 IV 2009, s. 15. Wyniki piłkarskiej ligi powiatowej. — Tekst rozpoznany maszynowo · XII 2026
+
+271. [„Dziennik Człuchowski”, Zamiast śmieci – las](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416) · PL  
+   3 VII 2009, s. 3. Wniosek dziesięciu gmin o pieniądze na rekultywację składowisk. — Tekst rozpoznany maszynowo · XII 2026
+
+272. [„Dziennik Człuchowski”, Weekend pod znakiem amatorskiego futbolu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
+   27 XI 2009, s. 15. Drużyny halowej ligi w Czarnem. — Tekst rozpoznany maszynowo · XII 2026
+
+273. [„Dziennik Człuchowski”, Miasto i Gmina Czarne. Dla lepszych warunków życia i rozwoju](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
+   26 II 2010, nr 8, dodatek, s. II. Płatny tekst gminy, między innymi o komputerach w świetlicy. — Tekst rozpoznany maszynowo · XII 2026
+
+274. [„Dziennik Człuchowski”, konkurs kulinarny „Naszyjnika Północy”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82634) · PL  
+   9 VII 2010, nr 27, s. 3. Nagroda za nalewkę z aronii. — Tekst rozpoznany maszynowo · XII 2026
+
+275. [„Dziennik Człuchowski”, debata przedwyborcza w Czarnem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82660) · PL  
+   12 XI 2010, nr 45, s. 7. Pytanie o wysypisko w Nadziejewie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
