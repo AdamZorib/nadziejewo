@@ -200,11 +200,11 @@ Pruska lista z 1775 roku wymienia w Hansfelde właściciela szlacheckiego, von
 
 ### Domy zapisane w pruskim katastrze
 
-Według gminnej historii w 1766 roku Stanisław August potwierdził przywileje mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html) Może chodzi o wpis z 18 lutego 1766 roku. Król potwierdził wtedy stary krzyżacki przywilej na sołectwo, czyli dokument, który dawał sołtysowi ziemię i prawa. To nasze przypuszczenie. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) Po pierwszym rozbiorze opis gminny wymienia po sześć gospodarstw czynszowych i szarwarkowych. Pierwsze płaciły czynsz, na drugich ciążyła praca na rzecz zwierzchności. Łukasz Sikorra podaje dla roku 1773 liczbę 210 mieszkańców, wszystkich wyznania ewangelickiego. Jest to informacja z opracowania, osobna od indeksu katastru. [1](https://czarne.pl/solectwo-nadziejewo.html) [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
+Według gminnej historii w 1766 roku Stanisław August potwierdził przywileje mieszkańców. [1](https://czarne.pl/solectwo-nadziejewo.html) Może chodzi o wpis z 18 lutego 1766 roku. Król potwierdził wtedy stary krzyżacki przywilej na sołectwo, czyli dokument, który dawał sołtysowi ziemię i prawa. To nasze przypuszczenie. [160](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0091.htm) Po pierwszym rozbiorze opis gminny wymienia po sześć gospodarstw czynszowych i szarwarkowych. Pierwsze płaciły czynsz, na drugich ciążyła praca na rzecz zwierzchności. Opis wsi w pruskim katastrze nosi datę 8 marca 1773 roku. Mówi, że mieszkańcy byli mieszani, ale luteranów było więcej niż katolików. Trzy włóki należały do miejscowej filii parafii w Czarnem. Tak podaje Łukasz Sikorra w swoim atlasie. [1](https://czarne.pl/solectwo-nadziejewo.html) [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html)
 
 W indeksie Reubena Drefsa wyszukanie samego słowa *Hansfelde* prowadzi również w okolice Wałcza. Dla naszej wsi muszą się zgadzać kolejne pola *Hammerstein* i *Schlochau*. W tak wybranym zestawie jest 41 wierszy. Powtarza się wpis Michel Werner, w dwóch miejscach zamiast imienia widnieje pytajnik. Liczba wierszy nie daje pewnej liczby gospodarstw. [13](https://www.odessa3.org/collections/land/wprussia/) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt)
 
-Georg Dabinnus policzył z odpisów katastru, że w Nadziejewie mieszkało 168 osób. To o 42 mniej niż u Sikorry. Skąd różnica, nie wiemy. Wieś miała 28 włók. Wolnym sołtysem był dawny polski pułkownik von Grudowski, najpewniej ten, który siedem lat wcześniej dostał sołtyskie włóki. [195](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
+Georg Dabinnus policzył z odpisów katastru, że w Nadziejewie mieszkało 168 osób. Wieś miała 28 włók. Wolnym sołtysem był dawny polski pułkownik von Grudowski, najpewniej ten, który siedem lat wcześniej dostał sołtyskie włóki. [195](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
 
 Wśród mieszkańców można odnaleźć Martina i Michela Dorau, Jacoba Ephraima, Catharinę Wernerin i wdowę zapisaną jako Fetkenauerin. Indeks informuje, że na mikrofilmie można szukać także rubryk dotyczących dzieci i służby. Tych rubryk w internetowym wykazie nazwisk nie zamieszczono. [14](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [15](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [13](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -1281,7 +1281,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1772 | 168 | Policzone przez Georga Dabinnusa z odpisów katastru. [195](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141) |
-| 1773 | 210 | Liczba podana w opracowaniu Łukasza Sikorry. [12](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) |
 | 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [103](https://archive.org/details/10000946bsb/page/n137/mode/1up) |
 | 1858 | 366 | Rok wydania książki adresowej. Dobra i wieś, bez leśniczówki. [107](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n346/mode/1up) |
 | przed 1867 | 357 | 41 budynków mieszkalnych. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [17](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=214) |
@@ -1527,7 +1526,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Fotografia z 28 V 2011 r., Wikimedia Commons, CC BY-SA 3.0 PL. W czytelni zmniejszona kopia WebP. Na jej podstawie powstała osobna ilustracja na okładkę. — Zdjęcie i licencja · XII 2026
 
 12. [Łukasz Sikorra, Hansfelde (Nadziejewo) – evangelischer Friedhof](https://poewangelicku.pl/przewodnik/dziedzictwo/de/nadziejewo-cmentarz.html) · DE  
-   Poewangelicku.pl. Dane dla roku 1773, szkoła, kościół i streszczenie karty cmentarza z września 1992 r. Dla średniowiecza pierwszeństwo ma edycja Panskego. — Opracowanie · XII 2026
+   Poewangelicku.pl. Dane dla roku 1773, szkoła, kościół i streszczenie karty cmentarza z września 1992 r. Stan z 26 XII 2026: opis z katastru z 8 marca 1773 r., bez liczby mieszkańców. Dla średniowiecza pierwszeństwo ma edycja Panskego. — Opracowanie · XII 2026
 
 13. [Reuben R. Drefs, West Prussian Land Register 1772/73](https://www.odessa3.org/collections/land/wprussia/) · DE  
    Odessa Digital Library. Angielski opis indeksu pruskiego katastru i pliki alfabetyczne. Kryterium wyboru to Hansfelde, Hammerstein, Schlochau. Mikrofilm 18113045, dalsze pola 6041, 50, 24. — Indeks · XII 2026
