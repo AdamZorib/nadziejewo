@@ -500,6 +500,8 @@ Strony 142 i 143. Hansfelde to drugi wiersz, pod majątkiem Hammerstein należą
 
 Nazwiska Dogs przy tym majątku nie ma, choć w szkolnym sprawozdaniu ojca Waltera zapisano właśnie jako właściciela majątku w Hansfelde. Najpewniej miał we wsi inny majątek. Dziennik urzędowy w latach dziewięćdziesiątych XIX wieku nazywa właścicielami majątków w Hansfelde ich obu, Viehstaedta i Dogsa. [88](https://archive.org/details/pbc.gda.pl.Nr_27_75242/page/n10/mode/1up) [89](https://archive.org/details/pbc.gda.pl.Nr_025_76626/page/n7/mode/1up) Osobny wiersz ma Idashof, wtedy jeszcze część obszaru dworskiego w Czarnem: 163 hektary, właściciel Otto Müller, 14 koni, 40 sztuk bydła, 60 owiec i 10 świń. [24](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) [79](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
+Jesienią 1918 roku Idashof kupił Viktor Fleiß, który miał farmę w Afryce Południowo-Zachodniej, dzisiejszej Namibii. Majątek liczył wtedy 650 mórg, czyli około 166 hektarów. W październiku gazeta podała cenę 150 000 marek, [283](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_237_170552/page/n0) a w listopadzie 350 000. [284](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_260_170575/page/n1) Która jest prawdziwa, nie wiemy.
+
 W listopadzie 1919 roku Viehstaedt, w druku Viehstädt, sprzedawał przez gazetę lekkiego konia do powozu, gniadego. Koń miał dziesięć lat i kosztował 5000 marek. Był łagodny jak baranek, a powoziły nim i jeździły na nim dzieci. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YFJETUQQJIY3URAUOYXHC36EQVC65I7P?issuepage=10)
 
 ![Koń łagodny jak baranek](assets/konik1919.webp)
@@ -1135,6 +1137,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 XII 1914** — Gazeta opowiada o Johannie Langkawelu i piętnastu jeńcach. [261](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZNH5DDPPFMVCTSCCVQJCFU6DCMFAJ2Z2?issuepage=10)
 
 **1914–1919** — Na listach strat 70 wpisów z Hansfelde, w tym 19 o śmierci. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+**X 1918** — Gazeta podaje, że majątek Idashof kupił Viktor Fleiß. [283](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_237_170552/page/n0)
 
 **VIII 1919** — Otto Dogs na liście jeńców, którzy wrócili. [100](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -2337,6 +2341,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 282. [„Głos Słupski”, list z Nadziejewa o rencie za ziemię](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69845) · PL  
    8 V 1969, nr 114 (5157), s. 3. W artykule o starych rolnikach, którzy oddają gospodarstwa państwu. — Tekst rozpoznany maszynowo · XII 2026
+
+283. [Die Presse (Toruń), nr 237, X 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_237_170552/page/n0) · DE  
+   Wiadomość z 3 października: Idashof kupił Viktor Fleiß za 150 000 marek. — Odczyt ze skanu · XII 2026
+
+284. [Die Presse (Toruń), nr 260, XI 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_260_170575/page/n1) · DE  
+   Wiadomość z Człuchowa z 31 października: ten sam zakup za 350 000 marek. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
