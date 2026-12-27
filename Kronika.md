@@ -16,6 +16,8 @@ Paul Panske, wydanie z 1921 r., s. 116. Pod nagłówkiem Hansfelde widnieje dat
 
 Na następnej stronie stoją obok siebie dawna nazwa wsi, *Hannusfelde*, i imię sołtysa, Petir. Według przypisu wydawcy pisarz dwukrotnie wpisał mu nazwisko *Hofemans*, dwukrotnie je skreślił i własną ręką poprawił na marginesie. Panske wydrukował warianty *Heynemans* i *Heyneman*. Czytelnik widzi wynik tej pracy i objaśnienie pod tekstem. Same skreślenia pozostały w rękopisie. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-102)
+
 ![Dwie poprawki na marginesie](assets/p135.jpg)
 
 Na początku strony nadanie 75 włók. Na dole przypis o nazwisku sołtysa. Tu kończy się dokument, dalej zaczyna się przywilej dla innej wsi. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -24,7 +26,7 @@ Wieś miała się urządzić na prawie chełmińskim. Z 75 włók cztery przezn
 
 O czterech włókach dla plebana komtur kazał napisać uroczyście. Ksiądz Stanisław Kujot przełożył to w 1903 roku tak: dajemy je „Bogu na chwałę i wszystkim wiernym duszom na pociechę”, a plebanowi „na pożytek i pomoc”. Kościoły w Nadziejewie, Sokolu i Sierpowie stały zaledwie kilka kilometrów od siebie. Który był najstarszy, Kujot nie umiał powiedzieć. [214](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70)
 
-Od włóki obciążonej czynszem należało oddać czternaście skojców oraz dwie kury, z możliwością rozliczenia ptaków w pieniądzu. Termin płatności przypadał na święto Matki Boskiej Gromnicznej. Sołtysowi przyznano część wpływów z karczem i sądu. Jednym ze świadków był Clawko z sąsiednich Wyczech. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Od włóki obciążonej czynszem należało oddać czternaście skojców oraz dwie kury, z możliwością rozliczenia ptaków w pieniądzu. Termin płatności przypadał na święto Matki Boskiej Gromnicznej. Sołtysowi przyznano trzecią część wpływów z karczem i sądu. Gdyby przy drodze we wsi stanęły kiedyś kramy, miał dostawać trzecią część także z nich. Jednym ze świadków był Clawko z sąsiednich Wyczech. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ### 70 czy 75 włók i starsze osady
 
@@ -88,7 +90,7 @@ Następnym starostą był Michał Konarski. Dostał starostwo na całe życie za
 
 ### Dwie karczmy i jeden rzemieślnik
 
-Po pokoju toruńskim z 1466 roku wieś należała do dóbr królewskich starostwa hamersztyńskiego. W XVI wieku mieszkańcy uprawiali len i zakładali sady wiśniowe. Sołtysi mieli przewozić miód do Gdańska. [1](https://czarne.pl/solectwo-nadziejewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+Po pokoju toruńskim z 1466 roku wieś należała do dóbr królewskich starostwa hamersztyńskiego. W drugiej połowie XVI wieku mieszkańcy uprawiali len i mieli dużo sadów wiśniowych. Sołtysi mieli przewozić miód do Gdańska. [1](https://czarne.pl/solectwo-nadziejewo.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 Około 1510 roku wieś płaciła dziesięcinę arcybiskupowi gnieźnieńskiemu. W spisie nazywa się Hansfeld i ma osiem łanów. Od każdego należało się sześć groszy, razem 48. Sąsiednie Sokole płaciło od dziewiętnastu, Czarne od jedenastu. [239](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) Sześćdziesiąt lat później w Nadziejewie było już 35 osiadłych łanów.
 
@@ -116,7 +118,7 @@ Wykaz ze Słupska w wydaniu Freytaga, s. 367 i 370. Zestawiono numery 48 i 72
 
 W 1578 roku Nadziejewo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [207](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki przydzielił kościół w Hansfelde do dekanatu w Czarnem. Według Ernsta Bahra ani w 1570, ani w 1653 roku nie wymieniano innych miejscowości, które należałyby do tego kościoła. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
-Wiosną 1623 roku w Czarnem spalono osiem osób oskarżonych o czary. Według wyciągu z akt niektóre z nich miały należeć do bractwa we wsi Hansfelde, „gdzie mają swojego bożka”. W październiku tego samego roku Barbara Blingkrähe zeznała przed sądem w Chojnicach, że co roku w noc Walpurgi, z 30 kwietnia na 1 maja, latała na Blocksberg, wysoką górę „w stronę Hansfelde”. Pytano ją także na torturach, a potem spalono. Te zeznania nie dowodzą, że bractwo istniało. Pokazują, jak ludzie z okolicy mówili wtedy o Nadziejewie. Nie wiemy, o które wzniesienie chodziło ani czy kogoś ze wsi też oskarżono. [201](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152)
+Wiosną 1623 roku w Czarnem spalono osiem osób oskarżonych o czary. Według wyciągu z akt niektóre z nich miały należeć do bractwa we wsi Hansfelde, „gdzie mają swojego bożka”. W październiku tego samego roku Barbara Blingkrähe zeznała przed sądem w Chojnicach, że co roku w noc Walpurgi, z 30 kwietnia na 1 maja, latała na Blocksberg, wysoką górę „w stronę Hansfelde”. Pytano ją także na torturach, a potem spalono. Te zeznania nie dowodzą, że bractwo istniało. Pokazują, jak ludzie z okolicy mówili wtedy o Nadziejewie. Nie wiemy, o które wzniesienie chodziło ani czy kogoś ze wsi też oskarżono. W 1694 roku oskarżona kobieta mówiła o Blocksbergu [koło Pakotulska](https://adamzorib.github.io/pakotulsko/#czary). [201](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=152)
 
 W kwietniu 1627 roku pod Czarnem wojska Stanisława Koniecpolskiego pokonały oddziały zaciągnięte dla Szwecji. Pogląd, że walczono na dzisiejszych gruntach Nadziejewa, zapisał w naszych czasach Jerzy Terechów. Dwie relacje z epoki, które przeczytaliśmy, tego nie potwierdzają, ale też wprost nie wykluczają. Opisują walki pod samym miastem i potyczkę w nienazwanej wiosce w połowie drogi z Człuchowa. Nadziejewa nie wymieniają. [81](https://cbdu.ijppan.pl/id/eprint/3760/1/Z376.pdf) [82](https://archive.org/details/pamitnikiokonie00konigoog) O wspomnieniach Terechowa piszemy pod koniec kroniki. [8](https://www.wimbp.gorzow.pl/files/image/Zeszyty_Naukowe/nowa-marchia-12.pdf#page=77) [53](https://dziendobrypomorze.pl/pl/707_samorzad/55850_terechow-w-czarnem-pomnik-w-nadziejewie-tablica-zdjecia-.html)
 
@@ -976,7 +978,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1585** — Christoph Crüger, pierwszy znany pastor. [80](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n370/mode/1up)
 
-**1591** — Joachim Fabricius dla Nadziejewa i Domisławia. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
+**1591** — Ordynacja Joachima Fabriciusa na pastora Nadziejewa i Domisławia. [7](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
 **1617** — Kościół w Hansfelde w dekanacie czarneńskim. [125](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
@@ -2350,4 +2352,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Ilustracja na okładce powstała z pomocą AI na podstawie zdjęcia Andrzeja Remusa z 2011 roku. Krajobraz i postać są wyobrażone. Fotografia i ilustracja są dostępne na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Zobacz zdjęcie źródłowe. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Ilustracja na okładce powstała z pomocą AI na podstawie zdjęcia Andrzeja Remusa z 2011 roku. Krajobraz i postać są wyobrażone. Fotografia i ilustracja są dostępne na licencji [CC BY-SA 3.0 PL](https://creativecommons.org/licenses/by-sa/3.0/pl/). Zobacz zdjęcie źródłowe. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Nadziejewa, w: Ziemia Czarne, https://adamzorib.github.io/nadziejewo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
