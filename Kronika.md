@@ -708,7 +708,7 @@ Nazwy osad z wykazu z 1948 roku przetrwały krótko. Od stycznia 1950 roku Frank
 
 Przed wyborami do Sejmu w 1952 roku mieszkańcom Nadziejewa wyznaczono lokal w Wyczechach, w siedzibie zespołu PGR. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
-W spisie telefonów na 1954 rok są dwa numery z Nadziejewa i okolicy, oba w sieci Czarne. Numer 5 miało sołectwo Nadziejewo. Numer 9 należał do państwowego gospodarstwa Idaszewo, dzisiejszego Wronkowa. Było ono częścią zespołu PGR Wyczechy. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [178](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
+W spisie telefonów na 1954 rok są dwa numery z Nadziejewa i okolicy, oba w sieci Czarne. Numer 5 miało sołectwo Nadziejewo. Numer 9 należał do państwowego gospodarstwa Idaszewo, najpewniej dzisiejszego Wronkowa. Było ono częścią zespołu PGR Wyczechy. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [178](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 Do 1954 roku wieś znajdowała się w gminie Łoża z siedzibą w Biskupnicy. Po reformie nowa gromada Wyczechy złączyła pięć dotychczasowych gromad. Oprócz Nadziejewa i Wyczech znalazły się w niej Raciniewo, Łoża i Zalesie. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
